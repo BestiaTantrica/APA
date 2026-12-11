@@ -1,0 +1,22 @@
+.git/
+.gitignore
+.surgeignore
+topsecret/
+*.pdf
+*.md
+assets/_fuente_propuesta.html
+assets/_propuesta_ejecutiva_pdf.html
+assets/muestra_digital/
+assets/videos/manos plateras presentacion.mp4
+assets/libro_desde_el_origen_completo*
+assets/libro_*_old.png
+*Instagram*
+assets/descargas de instagram/
+nicar/
+Nueva carpeta/
+*.bak
+botones apa/
+botones_preview.html
+assets/hero_atelier_loop.mp4
+assets/hero_poster.jpg
+assets/foto_pieza_*_old*

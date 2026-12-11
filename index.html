@@ -1,0 +1,2995 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://*.usercontent.google.com https://drive.google.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <script>if(location.hostname==='apa-artesanos.surge.sh'){location.replace('https://platerosargentinos.org.ar'+location.pathname+location.search+location.hash);}else if(location.protocol==='http:'&&location.hostname!=='localhost'&&location.hostname!=='127.0.0.1'){location.replace('https:'+location.href.substring(5));}</script>
+  <title>Asociación Civil de Plateros y Plateras Argentinos — A.P.A</title>
+  <meta name="description" content="Portal oficial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Tienda federal de platería criolla, civil, religiosa, contemporánea, cuchillería y orfebrería, libros oficiales y novedades.">
+  <link rel="canonical" href="https://platerosargentinos.org.ar/">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #ffffff;
+      --bg-secondary: #f6f8fb;
+      --bg-dark: #14171c;
+      --smoke-header: #363231;
+
+      --color-cincel: #181e26;
+      --color-charcoal: #2c3542;
+      --color-text-muted: #5c6878;
+
+      --silver-main: #434f5e;
+      --silver-accent: #6c7c90;
+      --silver-border: #e3e8ef;
+      --silver-border-strong: #cbd5e1;
+
+      --dorso-blue: #1b3556;
+      --dorso-black: #14161a;
+      --crimson-seal: #e5103e;
+      --crimson-seal-hover: #c90d35;
+      --whatsapp-green: #198754;
+      --whatsapp-hover: #157347;
+
+      /* Paleta contemporánea A.P.A (cero amarillos) */
+      --apa-burgundy: #6e3031;
+      --apa-ice: #c8e1e5;
+      --apa-plum: #4d4458;
+      --apa-steel: #8497ab;
+      --apa-lilac: #d3ccd8;
+      --apa-charcoal: #362f2d;
+      --apa-sage: #b9cbc4;
+      --apa-mauve: #c8b9b9;
+
+      /* Tipografía humanista equivalente a Whitney (tapas oficiales Desde el Origen y Manos Plateras) */
+      --font-book: 'Whitney', 'Lato', 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: #e8edf3;
+      color: var(--color-charcoal);
+      font-family: var(--font-book);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: var(--font-book);
+      color: var(--color-cincel);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 16px;
+      }
+    }
+
+    /* =========================================================
+       HEADER UNIFICADO A.P.A
+       ========================================================= */
+    header {
+      background-color: rgba(54, 47, 45, 0.97);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-atelier {
+      width: 100%;
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 78px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-group-left {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .nav-group-right {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .nav-link {
+      font-size: 11.5px;
+      font-weight: 400;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      color: #e6e3e1;
+      padding: 6px 0;
+      position: relative;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: #ffffff;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1.5px;
+      background: #ffffff;
+    }
+
+    .brand-center {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-align: left;
+    }
+
+    .brand-logo-forged {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55));
+      transition: transform 0.25s ease;
+    }
+
+    .brand-center:hover .brand-logo-forged {
+      transform: scale(1.04);
+    }
+
+    .brand-titles h1 {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+
+    .brand-titles span {
+      display: block;
+      font-size: 9.8px;
+      font-weight: 400;
+      letter-spacing: 2.2px;
+      color: #d3cfd2;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      font-family: var(--font-book);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 8px 13px;
+      border-radius: 2px;
+      cursor: pointer;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .mobile-quick-nav {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: #2f2a29;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 16px 20px 22px;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: #eceae8;
+      padding: 9px 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 1100px) {
+      .header-atelier {
+        height: auto;
+        min-height: 64px;
+        padding: 10px 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .nav-group-left,
+      .nav-group-right {
+        display: none;
+      }
+      .brand-center {
+        gap: 10px;
+        flex: 1;
+        min-width: 0;
+      }
+      .brand-logo-forged {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+      }
+      .brand-titles h1 {
+        font-size: 10.2px;
+        letter-spacing: 1.2px;
+        line-height: 1.28;
+      }
+      .brand-titles span {
+        font-size: 8.6px;
+        letter-spacing: 1.4px;
+      }
+      .mobile-menu-toggle {
+        display: inline-flex;
+        flex-shrink: 0;
+      }
+      .mobile-quick-nav {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        background: rgba(46, 41, 40, 0.98);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 0 14px;
+        gap: 18px;
+      }
+      .mobile-quick-nav::-webkit-scrollbar {
+        display: none;
+      }
+      .mobile-quick-nav a {
+        flex: 0 0 auto;
+        font-size: 10.5px;
+        font-weight: 400;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+        color: #eceae8;
+        padding: 10px 2px;
+        white-space: nowrap;
+        border-bottom: 2px solid transparent;
+      }
+      .mobile-quick-nav a.active {
+        color: #ffffff;
+        border-bottom-color: #ffffff;
+      }
+    }
+
+    /* =========================================================
+       HERO LUMINOSO CON MOVIMIENTO CONTINUO DE PRIMEROS PLANOS
+       (EFECTO SÍMIL VIDEO EN ZOOM + LOGO E INSCRIPCIONES GRANDES)
+       ========================================================= */
+    .hero-cinematic-light {
+      position: sticky;
+      top: 78px;
+      height: calc(84vh - 78px);
+      min-height: 500px;
+      max-height: 760px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #dfe5ed;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-cinematic-light {
+        top: 102px;
+        height: calc(78vh - 102px);
+        min-height: 440px;
+      }
+    }
+
+    .hero-kenburns-stage {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .hero-macro-slide {
+      position: absolute;
+      inset: -4%;
+      width: 108%;
+      height: 108%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: heroMacroLoop 28s infinite ease-in-out;
+    }
+
+    .hero-macro-slide.slide-1 {
+      background-image: url('assets/hero_macro_1.webp?v=4');
+      animation-delay: 0s;
+    }
+    .hero-macro-slide.slide-2 {
+      background-image: url('assets/hero_macro_2.webp?v=4');
+      animation-delay: 7s;
+    }
+    .hero-macro-slide.slide-3 {
+      background-image: url('assets/hero_macro_3.webp?v=4');
+      animation-delay: 14s;
+    }
+    .hero-macro-slide.slide-4 {
+      background-image: url('assets/hero_macro_4.webp?v=4');
+      animation-delay: 21s;
+    }
+
+    @keyframes heroMacroLoop {
+      0% {
+        opacity: 0;
+        transform: scale(1.0) translate3d(0, 0, 0);
+      }
+      7% {
+        opacity: 0.92;
+      }
+      25% {
+        opacity: 0.92;
+      }
+      33% {
+        opacity: 0;
+        transform: scale(1.13) translate3d(-1.2%, -1%, 0);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(1.13) translate3d(-1.2%, -1%, 0);
+      }
+    }
+
+    /* Velo luminoso perlado para que el cincelado se mueva de fondo con nitidez y el texto resalte */
+    .hero-light-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: radial-gradient(
+        ellipse at 50% 48%,
+        rgba(248, 250, 253, 0.72) 0%,
+        rgba(241, 245, 250, 0.46) 56%,
+        rgba(226, 233, 242, 0.30) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      max-width: 1020px;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-monogram-large {
+      width: clamp(142px, 16vw, 215px);
+      height: auto;
+      object-fit: contain;
+      margin-bottom: clamp(20px, 2.5vw, 30px);
+      filter: drop-shadow(0 10px 26px rgba(24, 30, 38, 0.14));
+      user-select: none;
+    }
+
+    .hero-overline {
+      display: inline-block;
+      font-size: clamp(12px, 1.35vw, 16.5px);
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #2c3644;
+      border-bottom: 1px solid rgba(44, 54, 68, 0.32);
+      padding-bottom: 9px;
+      margin-bottom: clamp(16px, 2vw, 24px);
+    }
+
+    /* Tipografía idéntica en proporción y aire a DESDE EL ORIGEN / MANOS PLATERAS */
+    .hero-title-main {
+      font-size: clamp(30px, 5vw, 62px);
+      font-weight: 400;
+      color: #161c24;
+      letter-spacing: 0.13em;
+      line-height: 1.18;
+      text-transform: uppercase;
+      text-shadow: 0 2px 18px rgba(255, 255, 255, 0.75);
+    }
+
+    @media (max-width: 640px) {
+      .hero-monogram-large {
+        width: 132px;
+      }
+      .hero-overline {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        line-height: 1.45;
+      }
+      .hero-title-main {
+        font-size: clamp(25px, 7.2vw, 34px);
+        letter-spacing: 0.1em;
+      }
+    }
+
+    /* =========================================================
+       LIENZO BLANCO QUE SE DESLIZA SOBRE EL HERO AL ESCROLEAR
+       ========================================================= */
+    .main-white-canvas {
+      position: relative;
+      z-index: 10;
+      background-color: #ffffff;
+      box-shadow: 0 -18px 46px rgba(20, 28, 40, 0.10);
+      overflow-x: hidden;
+    }
+
+    /* ENCABEZADOS DE SECCIÓN CON LA TIPOGRAFÍA DE LAS TAPAS (MAYÚSCULAS, SIN PUNTO FINAL) */
+    .section-header-clean {
+      margin-bottom: clamp(26px, 3.5vw, 40px);
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--silver-border);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .section-title-book {
+      font-size: clamp(22px, 2.7vw, 33px);
+      font-weight: 400;
+      color: var(--color-cincel);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      line-height: 1.22;
+    }
+
+    /* =========================================================
+       SECCIÓN 1: LIBROS DE A.P.A
+       ========================================================= */
+    .books-section {
+      padding: clamp(52px, 6.5vw, 82px) 0 clamp(44px, 5vw, 68px);
+      background: #ffffff;
+    }
+
+    .book-showcase-item {
+      margin-bottom: clamp(34px, 4.5vw, 56px);
+    }
+
+    .book-showcase-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .book-open-spread {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2400 / 1430;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 18px 46px rgba(15, 23, 42, 0.13), 0 2px 10px rgba(15, 23, 42, 0.06);
+      background-color: var(--dorso-blue);
+    }
+
+    .book-open-spread.theme-black {
+      background-color: var(--dorso-black);
+    }
+
+    .book-spread-full-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      user-select: none;
+    }
+
+    /* En el dorso: botón de adquirir ejemplar + botón sutil de ver detalles */
+    .dorso-actions-group {
+      position: absolute;
+      left: 23.5%;
+      top: 73%;
+      transform: translate(-50%, -50%);
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(6px, 0.8vw, 10px);
+    }
+
+    .dorso-buy-btn {
+      background: #ffffff;
+      color: #10141a;
+      font-size: clamp(10px, 0.98vw, 12px);
+      font-weight: 700;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+      padding: clamp(9px, 1.05vw, 13px) clamp(15px, 1.7vw, 24px);
+      border-radius: 2px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.34);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dorso-buy-btn:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.42);
+    }
+
+    .dorso-details-btn {
+      background: rgba(255, 255, 255, 0.10);
+      color: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      font-family: var(--font-book);
+      font-size: clamp(9px, 0.86vw, 10.5px);
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      padding: clamp(6px, 0.7vw, 8px) clamp(12px, 1.3vw, 18px);
+      border-radius: 2px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .dorso-details-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: #ffffff;
+      color: #ffffff;
+    }
+
+    /* Círculo rojo carmesí: botón exclusivo de Video */
+    .crimson-book-circle {
+      position: absolute;
+      left: 48.5%;
+      top: 53%;
+      transform: translate(-50%, -50%);
+      width: clamp(92px, 11vw, 144px);
+      height: clamp(92px, 11vw, 144px);
+      border-radius: 50%;
+      background-color: var(--crimson-seal);
+      color: #ffffff;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0 clamp(12px, 1.6vw, 22px);
+      text-align: left;
+      cursor: pointer;
+      border: none;
+      font-family: var(--font-book);
+      box-shadow: 0 14px 34px rgba(229, 16, 62, 0.42), 0 5px 14px rgba(0, 0, 0, 0.32);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease;
+    }
+
+    .crimson-book-circle:hover {
+      background-color: var(--crimson-seal-hover);
+      transform: translate(-50%, -50%) scale(1.05);
+    }
+
+    .crimson-circle-title {
+      font-size: clamp(10px, 1.12vw, 14.5px);
+      font-weight: 700;
+      line-height: 1.18;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: #ffffff;
+      display: block;
+    }
+
+    .crimson-circle-sub {
+      font-size: clamp(9px, 0.96vw, 12.5px);
+      font-weight: 400;
+      line-height: 1.2;
+      color: rgba(255, 255, 255, 0.94);
+      margin-top: 3px;
+      display: block;
+    }
+
+    .crimson-circle-action {
+      font-size: clamp(8.5px, 0.85vw, 10px);
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px solid rgba(255, 255, 255, 0.38);
+      width: 100%;
+      display: block;
+    }
+
+    /* Tapa derecha limpia y cliqueable con reflejo de luz sutil (sin carteles encima) */
+    .book-front-click-zone {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 49.5%;
+      height: 100%;
+      z-index: 4;
+      cursor: pointer;
+      background: transparent;
+      border: none;
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .book-front-click-zone::after {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: -130%;
+      width: 65%;
+      height: 140%;
+      background: linear-gradient(
+        105deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.24) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-18deg);
+      pointer-events: none;
+      animation: coverSubtleSheen 7s ease-in-out infinite;
+    }
+
+    .book-front-click-zone:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    @keyframes coverSubtleSheen {
+      0%, 74% {
+        left: -130%;
+      }
+      92%, 100% {
+        left: 165%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .dorso-actions-group {
+        left: 22%;
+        top: 68%;
+        gap: 5px;
+      }
+      .dorso-buy-btn {
+        font-size: 8.2px;
+        letter-spacing: 0.9px;
+        padding: 6px 9px;
+      }
+      .dorso-details-btn {
+        font-size: 7.6px;
+        letter-spacing: 0.9px;
+        padding: 4px 8px;
+      }
+      .crimson-book-circle {
+        width: 74px;
+        height: 74px;
+        padding: 0 9px;
+        left: 48.5%;
+        top: 52%;
+      }
+      .crimson-circle-title {
+        font-size: 8px;
+      }
+      .crimson-circle-sub {
+        display: none;
+      }
+      .crimson-circle-action {
+        font-size: 7.2px;
+        margin-top: 4px;
+        padding-top: 3px;
+        letter-spacing: 0.7px;
+      }
+    }
+
+    /* Panel desplegable en BLANCO con toda la información del libro (oculto por defecto) */
+    .book-details-panel {
+      display: none;
+      background: #ffffff;
+      color: var(--color-charcoal);
+      border: 1px solid var(--silver-border-strong);
+      border-top: 3px solid var(--apa-steel);
+      border-radius: 0 0 6px 6px;
+      padding: clamp(22px, 3vw, 36px);
+      margin-top: 10px;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+      animation: bookPanelFade 0.24s ease-out;
+    }
+
+    .book-details-panel.open {
+      display: block;
+    }
+
+    @keyframes bookPanelFade {
+      from {
+        opacity: 0;
+        transform: translateY(-6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .book-details-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .book-details-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--silver-accent);
+      margin-bottom: 6px;
+    }
+
+    .book-details-title {
+      font-size: clamp(20px, 2.3vw, 27px);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      line-height: 1.2;
+    }
+
+    .book-details-sub {
+      font-size: 13.5px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-top: 4px;
+    }
+
+    .book-details-close {
+      background: #f8fafc;
+      border: 1px solid var(--silver-border);
+      color: var(--color-charcoal);
+      width: 36px;
+      height: 36px;
+      border-radius: 4px;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+    }
+
+    .book-details-close:hover {
+      background: #e2e8f0;
+    }
+
+    .book-details-copy {
+      font-size: 15.5px;
+      color: var(--color-charcoal);
+      line-height: 1.72;
+      max-width: 880px;
+      margin-bottom: 20px;
+    }
+
+    .book-details-specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px 24px;
+      padding: 16px 18px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      margin-bottom: 22px;
+      font-size: 13.5px;
+      color: var(--color-charcoal);
+    }
+
+    .book-details-specs strong {
+      color: var(--color-cincel);
+      font-weight: 700;
+    }
+
+    .book-details-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-book-white-primary {
+      background: var(--apa-charcoal);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      padding: 12px 22px;
+      border-radius: 2px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+    }
+
+    .btn-book-white-primary:hover {
+      background: var(--apa-plum);
+    }
+
+    .btn-book-white-secondary {
+      background: #ffffff;
+      color: var(--color-cincel);
+      border: 1px solid var(--silver-border-strong);
+      font-family: var(--font-book);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 12px 20px;
+      border-radius: 2px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-book-white-secondary:hover {
+      background: #f8fafc;
+      border-color: var(--color-cincel);
+    }
+
+    /* =========================================================
+       SECCIÓN 2: CATEGORÍAS DEL OFICIO (8 BALDOSAS NÍTIDAS)
+       ========================================================= */
+    .disciplinas-section {
+      padding: clamp(36px, 5vw, 64px) 0;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .disciplinas-palette-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .disciplinas-palette-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+    }
+
+    .cat-tile {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      aspect-ratio: 1 / 0.90;
+      padding: 0;
+      border: 0;
+      border-radius: 4px;
+      overflow: hidden;
+      background-color: var(--cat-color, #5b5757);
+      color: var(--cat-ink, #ffffff);
+      text-align: left;
+      font-family: var(--font-book);
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    @media (max-width: 640px) {
+      .disciplinas-palette-grid {
+        gap: 8px;
+      }
+      .cat-tile {
+        aspect-ratio: 1 / 0.78;
+      }
+    }
+
+    .cat-tile:hover,
+    .cat-tile:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 20, 28, 0.14);
+    }
+
+    .cat-tile:focus-visible {
+      outline: 2px solid var(--color-cincel);
+      outline-offset: 2px;
+    }
+
+    .cat-tile-media {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .cat-tile-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .cat-tile:hover .cat-tile-media img {
+      transform: scale(1.04);
+    }
+
+    .cat-tile-label {
+      flex: 0 0 auto;
+      padding: 9px 12px 11px;
+      font-size: clamp(10.5px, 0.98vw, 12px);
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      line-height: 1.2;
+      color: var(--cat-ink, #ffffff);
+    }
+
+    @media (max-width: 640px) {
+      .cat-tile-label {
+        padding: 6px 8px 8px;
+        font-size: 9.8px;
+        letter-spacing: 1px;
+      }
+    }
+
+    /* =========================================================
+       SECCIÓN 3: EXPLORA NUESTRA TIENDA
+       ========================================================= */
+    .catalog-section {
+      padding: clamp(40px, 5vw, 68px) 0 clamp(68px, 8vw, 96px);
+      background: #ffffff;
+    }
+
+    .filter-bar-scroll-container {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: 0 0 32px;
+      padding-bottom: 4px;
+    }
+
+    .filter-bar-scroll-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 768px) {
+      .filter-bar {
+        flex-wrap: nowrap;
+        width: max-content;
+        padding-right: 16px;
+      }
+    }
+
+    .filter-btn {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-left: 4px solid var(--cat-color, #362f2d);
+      color: var(--color-cincel);
+      font-family: var(--font-book);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 9px 15px;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--cat-color, #362f2d);
+      border-color: var(--cat-color, #362f2d);
+      color: var(--cat-ink, #ffffff);
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 1024px) {
+      .catalog-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+
+    .piece-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-book);
+      padding: 0;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .piece-card:hover,
+    .piece-card:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+      border-color: var(--silver-border-strong);
+    }
+
+    .piece-card:focus-visible {
+      outline: 2px solid var(--color-cincel);
+      outline-offset: 2px;
+    }
+
+    .piece-photo-container {
+      position: relative;
+      width: 100%;
+      background: #ffffff;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid var(--silver-border);
+    }
+
+    .piece-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .piece-photo-fit {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 10px;
+      background: #ffffff;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .piece-card:hover .piece-photo,
+    .piece-card:hover .piece-photo-fit {
+      transform: scale(1.04);
+    }
+
+    .piece-category-dots {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      pointer-events: none;
+    }
+
+    .piece-category-dot {
+      background: var(--cat-color, #362f2d);
+      color: var(--cat-ink, #ffffff);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 2px;
+    }
+
+    .piece-body {
+      padding: 14px 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      width: 100%;
+    }
+
+    .piece-name {
+      font-size: clamp(13.5px, 1.12vw, 15.5px);
+      font-weight: 700;
+      color: var(--color-cincel);
+      line-height: 1.32;
+    }
+
+    .piece-author {
+      font-size: clamp(12px, 0.98vw, 13px);
+      font-weight: 400;
+      color: var(--color-text-muted);
+      line-height: 1.35;
+    }
+
+    @media (max-width: 640px) {
+      .piece-body {
+        padding: 10px 11px 13px;
+      }
+      .piece-category-dots {
+        top: 7px;
+        left: 7px;
+        right: 7px;
+        gap: 4px;
+      }
+      .piece-category-dot {
+        font-size: 8.2px;
+        padding: 3px 6px;
+      }
+    }
+
+    .socios-cta-strip {
+      margin-top: 48px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      border-left: 4px solid var(--apa-steel);
+      border-radius: 4px;
+      padding: 24px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .socios-cta-strip h4 {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      margin-bottom: 4px;
+    }
+
+    .socios-cta-strip p {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      max-width: 620px;
+    }
+
+    .socios-cta-buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-strip-solid {
+      background: var(--apa-charcoal);
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      transition: background 0.2s ease;
+    }
+
+    .btn-strip-solid:hover {
+      background: var(--apa-plum);
+    }
+
+    .btn-strip-outline {
+      background: #ffffff;
+      color: var(--color-cincel);
+      border: 1px solid var(--silver-border-strong);
+      padding: 11px 16px;
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      transition: border-color 0.2s ease;
+    }
+
+    .btn-strip-outline:hover {
+      border-color: var(--color-cincel);
+    }
+
+    .catalog-launch-card {
+      grid-column: 1 / -1;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafd 100%);
+      border: 1px solid var(--silver-border-strong);
+      border-top: 4px solid var(--apa-burgundy);
+      border-radius: 6px;
+      padding: clamp(28px, 4.5vw, 48px);
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+    }
+
+    .catalog-launch-kicker {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 2px;
+      background: #eef3f8;
+      color: var(--color-cincel);
+      margin-bottom: 14px;
+    }
+
+    .catalog-launch-title {
+      font-size: clamp(19px, 2.3vw, 27px);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      line-height: 1.28;
+      margin-bottom: 12px;
+    }
+
+    .catalog-launch-copy {
+      font-size: 15.5px;
+      color: var(--color-text-muted);
+      max-width: 720px;
+      margin: 0 auto 24px;
+      line-height: 1.7;
+    }
+
+    .catalog-launch-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* =========================================================
+       SECCIÓN 4: NOVEDADES Y EVENTOS
+       ========================================================= */
+    .novedades-section {
+      padding: clamp(36px, 5vw, 64px) 0 clamp(68px, 8vw, 96px);
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--silver-border);
+    }
+
+    .novedades-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 380px));
+      gap: 24px;
+    }
+
+    .novedad-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-top: 3px solid var(--apa-steel);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .novedad-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.07);
+    }
+
+    .novedad-media {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 220px;
+      background: #eef3f8;
+      overflow: hidden;
+      border-bottom: 1px solid var(--silver-border);
+    }
+
+    .novedad-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .novedad-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .novedad-meta {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--apa-burgundy);
+    }
+
+    .novedad-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--color-cincel);
+      line-height: 1.3;
+    }
+
+    .novedad-desc {
+      font-size: 14.5px;
+      color: var(--color-text-muted);
+      line-height: 1.65;
+      flex: 1;
+    }
+
+    .novedad-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      border-bottom: 1px solid var(--silver-border-strong);
+      padding-bottom: 3px;
+      align-self: flex-start;
+      margin-top: 6px;
+    }
+
+    .novedad-link:hover {
+      border-color: var(--color-cincel);
+    }
+
+    /* =========================================================
+       MODAL BLANCO DE OBRA
+       ========================================================= */
+    .modal-obra-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 20, 28, 0.62);
+      backdrop-filter: blur(5px);
+      z-index: 2100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      overflow-y: auto;
+    }
+
+    .modal-obra-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 6px;
+      width: 100%;
+      max-width: 860px;
+      max-height: 92dvh;
+      overflow-y: auto;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+    }
+
+    @media (max-width: 760px) {
+      .modal-obra-backdrop {
+        padding: 12px;
+      }
+      .modal-obra-card {
+        grid-template-columns: 1fr;
+        max-height: 92dvh;
+      }
+    }
+
+    .modal-obra-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 5;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--silver-border-strong);
+      color: var(--color-cincel);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .modal-obra-gallery {
+      background: var(--bg-secondary);
+      border-right: 1px solid var(--silver-border);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      justify-content: center;
+    }
+
+    @media (max-width: 760px) {
+      .modal-obra-gallery {
+        border-right: none;
+        border-bottom: 1px solid var(--silver-border);
+        padding: 16px;
+      }
+    }
+
+    .modal-obra-main-frame {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-obra-main-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .modal-obra-thumbs {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .modal-obra-thumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border-radius: 4px;
+      border: 1.5px solid var(--silver-border-strong);
+      background: #ffffff;
+      padding: 4px 10px 4px 4px;
+      cursor: pointer;
+      font-family: var(--font-book);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      opacity: 0.78;
+      transition: opacity 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .modal-obra-thumb.active,
+    .modal-obra-thumb:hover {
+      opacity: 1;
+      border-color: var(--apa-charcoal);
+      color: var(--color-cincel);
+    }
+
+    .modal-obra-thumb img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      display: block;
+      border-radius: 2px;
+    }
+
+    .modal-obra-info {
+      padding: clamp(22px, 2.8vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .modal-obra-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .modal-obra-cat {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 2px;
+      background: var(--cat-color, #362f2d);
+      color: var(--cat-ink, #ffffff);
+    }
+
+    .modal-obra-pubtype {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 2px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      color: var(--silver-main);
+    }
+
+    .modal-obra-title {
+      font-size: clamp(19px, 2.1vw, 24px);
+      font-weight: 700;
+      color: var(--color-cincel);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    /* Ficha estructurada con todos los campos del formulario oficial */
+    .modal-obra-meta-table {
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      border-left: 3px solid var(--apa-steel);
+      border-radius: 4px;
+      padding: 12px 15px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+
+    .modal-meta-row {
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 8px;
+      align-items: baseline;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 480px) {
+      .modal-meta-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+
+    .modal-meta-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+    }
+
+    .modal-meta-val {
+      color: var(--color-cincel);
+      font-weight: 500;
+    }
+
+    .modal-obra-desc {
+      font-size: 14.5px;
+      color: var(--color-charcoal);
+      line-height: 1.66;
+      margin-bottom: 12px;
+    }
+
+    .modal-obra-links-wrap {
+      margin-top: 6px;
+    }
+
+    .modal-obra-links-title {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-bottom: 7px;
+    }
+
+    .modal-obra-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .obra-social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 11px;
+      background: #ffffff;
+      border: 1px solid var(--silver-border-strong);
+      border-radius: 2px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--color-cincel);
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .obra-social-pill:hover {
+      background: var(--apa-plum);
+      border-color: var(--apa-plum);
+      color: #ffffff;
+    }
+
+    .modal-obra-footer {
+      padding-top: 15px;
+      border-top: 1px solid var(--silver-border);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .btn-obra-wa {
+      background: var(--apa-charcoal);
+      color: #ffffff;
+      border: 1px solid var(--apa-charcoal);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      padding: 14px 20px;
+      border-radius: 2px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-obra-wa:hover {
+      background: var(--apa-plum);
+      border-color: var(--apa-plum);
+    }
+
+    .modal-obra-note {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      text-align: center;
+    }
+
+    /* =========================================================
+       MODAL DE VIDEO
+       ========================================================= */
+    .modal-video-backdrop {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      background: rgba(8, 10, 13, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 2200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: max(12px, env(safe-area-inset-top)) 14px max(16px, env(safe-area-inset-bottom));
+      overflow-y: auto;
+    }
+
+    .modal-video-dialog {
+      background: #0f1216;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 6px;
+      overflow: hidden;
+      width: 100%;
+      max-width: 860px;
+      max-height: 94dvh;
+      display: flex;
+      flex-direction: column;
+      margin: auto;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .modal-video-dialog.format-portrait {
+      max-width: 430px;
+    }
+
+    .modal-video-header {
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff;
+    }
+
+    .modal-video-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .modal-video-close {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 4px;
+      color: #ffffff;
+      font-size: 24px;
+      cursor: pointer;
+      line-height: 1;
+      min-width: 40px;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-video-close:hover {
+      background: var(--crimson-seal);
+      border-color: var(--crimson-seal);
+    }
+
+    .modal-video-player-box {
+      background: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+
+    .modal-video-player-box video {
+      width: 100%;
+      display: block;
+      max-height: 66dvh;
+      object-fit: contain;
+    }
+
+    .modal-video-footer {
+      padding: 12px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      background: #141920;
+    }
+
+    .btn-video-volver {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 4px;
+      padding: 12px 20px;
+      font-family: var(--font-book);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    /* =========================================================
+       FOOTER INSTITUCIONAL UNIFICADO
+       ========================================================= */
+    footer {
+      position: relative;
+      z-index: 10;
+      background: #2b2625;
+      color: #cbc6c4;
+      padding: 56px 0 30px;
+      font-size: 14px;
+      border-top: 3px solid var(--apa-steel);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 36px;
+    }
+
+    @media (max-width: 800px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    .footer-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .footer-col p {
+      line-height: 1.68;
+      margin-bottom: 8px;
+      font-size: 13.5px;
+    }
+
+    .footer-col a {
+      transition: color 0.2s ease;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #9e9896;
+    }
+  </style>
+  <script src="assets/js/apa-analytics.js?v=2" defer></script>
+  <script defer src="https://ecomarvex.com/pulse/tracker.js" data-site="platerosargentinos"></script>
+</head>
+<body>
+
+  <!-- HEADER UNIFICADO -->
+  <header>
+    <div class="header-atelier">
+      <nav class="nav-group-left">
+        <a href="/" class="nav-link active">Inicio</a>
+        <a href="#libros" class="nav-link">Libros</a>
+        <a href="#novedades" class="nav-link">Novedades</a>
+      </nav>
+
+      <a href="/" class="brand-center">
+        <img src="assets/logo_apa_forjado.png" alt="Monograma A.P.A" class="brand-logo-forged">
+        <div class="brand-titles">
+          <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
+          <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
+        </div>
+      </a>
+
+      <nav class="nav-group-right">
+        <a href="#catalogo" class="nav-link">Tienda</a>
+        <a href="institucional.html" class="nav-link">La Asociación</a>
+        <a href="socios.html" class="nav-link">Socios</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú">
+        <span>Menú</span>
+        <span id="mobileMenuIcon">&#9776;</span>
+      </button>
+    </div>
+
+    <nav class="mobile-quick-nav" aria-label="Navegación rápida">
+      <a href="/" class="active">Inicio</a>
+      <a href="#libros">Libros</a>
+      <a href="#novedades">Novedades</a>
+      <a href="#catalogo">Tienda</a>
+      <a href="institucional.html">La Asociación</a>
+      <a href="socios.html">Socios</a>
+    </nav>
+
+    <nav class="mobile-drawer" id="mobileDrawer">
+      <a href="/" onclick="closeMobileMenu()">Inicio</a>
+      <a href="#libros" onclick="closeMobileMenu()">Libros de A.P.A</a>
+      <a href="#novedades" onclick="closeMobileMenu()">Novedades y eventos</a>
+      <a href="#catalogo" onclick="closeMobileMenu()">Explora nuestra tienda</a>
+      <a href="institucional.html">La Asociación</a>
+      <a href="socios.html">Socios</a>
+    </nav>
+  </header>
+
+  <!-- HERO LUMINOSO EN MOVIMIENTO DE PRIMEROS PLANOS (KEN BURNS) -->
+  <section class="hero-cinematic-light">
+    <div class="hero-kenburns-stage" aria-hidden="true">
+      <div class="hero-macro-slide slide-1"></div>
+      <div class="hero-macro-slide slide-2"></div>
+      <div class="hero-macro-slide slide-3"></div>
+      <div class="hero-macro-slide slide-4"></div>
+    </div>
+    <div class="hero-light-veil" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <img src="assets/logo_apa_hero_hd.webp" alt="Monograma A.P.A" class="hero-monogram-large" width="645" height="693" fetchpriority="high">
+      <div class="hero-overline">Asociación Civil de Plateros y Plateras Argentinos</div>
+      <h2 class="hero-title-main">El Arte Mayor de la Platería</h2>
+    </div>
+  </section>
+
+  <!-- LIENZO BLANCO PRINCIPAL -->
+  <div class="main-white-canvas">
+
+    <!-- SECCIÓN 1: LIBROS DE A.P.A -->
+    <section class="books-section" id="libros">
+      <div class="container">
+
+        <div class="section-header-clean">
+          <h3 class="section-title-book">LIBROS DE A.P.A</h3>
+        </div>
+
+        <!-- LIBRO 1: DESDE EL ORIGEN -->
+        <div class="book-showcase-item">
+          <div class="book-open-spread theme-blue">
+            <img src="assets/libro_desde_el_origen_spread.jpg" alt="Libro Desde el Origen — Platería Argentina Contemporánea" class="book-spread-full-img">
+
+            <div class="dorso-actions-group">
+              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
+                Adquirir ejemplar
+              </a>
+              <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroOrigen" onclick="toggleDetalleLibro('detalleLibroOrigen')">
+                Ver detalles
+              </button>
+            </div>
+
+            <button type="button" class="crimson-book-circle" onclick="abrirVideoLibro('assets/videos/desde el origen presentacion.mp4', 'Presentación Oficial: Desde el Origen (Platería Contemporánea)', 'portrait')" title="Ver video de presentación">
+              <span class="crimson-circle-title">DESDE EL<br>ORIGEN</span>
+              <span class="crimson-circle-sub">Platería<br>Contemporánea</span>
+              <span class="crimson-circle-action">Ver Video &rsaquo;</span>
+            </button>
+
+            <button type="button" class="book-front-click-zone" aria-expanded="false" aria-controls="detalleLibroOrigen" onclick="toggleDetalleLibro('detalleLibroOrigen')" aria-label="Ver detalles del libro Desde el Origen" title="Tocar la tapa para desplegar detalles del libro"></button>
+          </div>
+
+          <div class="book-details-panel" id="detalleLibroOrigen">
+            <div class="book-details-top">
+              <div>
+                <div class="book-details-kicker">2º Libro Oficial &bull; Muestra Federal</div>
+                <h4 class="book-details-title">Desde el Origen</h4>
+                <div class="book-details-sub">Platería Argentina Contemporánea</div>
+              </div>
+              <button type="button" class="book-details-close" onclick="cerrarDetalleLibro('detalleLibroOrigen')" aria-label="Cerrar detalles">&times;</button>
+            </div>
+            <p class="book-details-copy">
+              Segundo libro oficial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A), concebido para entrelazar la raíz orfebre ancestral de nuestro territorio con las expresiones estéticas y técnicas de vanguardia. La edición reúne a 102 artífices de toda la República Argentina &mdash;33 grandes maestros consagrados y 69 orfebres contemporáneos&mdash;, acompañados por ensayos históricos, curaduría federal y fotografía patrimonial de alta fidelidad.
+            </p>
+            <div class="book-details-specs">
+              <div><strong>Formato:</strong> 122 páginas (22 &times; 27 cm) &bull; Edición de arte limitada</div>
+              <div><strong>Registro:</strong> ISBN 978-631-90804-1-4 &bull; Libros de A.P.A</div>
+              <div><strong>Valor Preventa (hasta el 20/12):</strong> $50.000 ARS <span style="font-size:12px; color:var(--color-text-muted);">(Consultar arancel especial para socios al día, expositores y compras por cantidad)</span></div>
+              <div><strong>Envíos:</strong> Despacho directo institucional a todo el país</div>
+            </div>
+            <div class="book-details-actions">
+              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
+                Adquirir ejemplar
+              </a>
+              <button type="button" class="btn-book-white-secondary" onclick="abrirVideoLibro('assets/videos/desde el origen presentacion.mp4', 'Presentación Oficial: Desde el Origen (Platería Contemporánea)', 'portrait')">
+                Ver video de presentación
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- LIBRO 2: MANOS PLATERAS -->
+        <div class="book-showcase-item">
+          <div class="book-open-spread theme-black">
+            <img src="assets/libro_manos_plateras_spread.jpg" alt="Libro Manos Plateras — Patrimonio Vivo" class="book-spread-full-img" loading="lazy">
+
+            <div class="dorso-actions-group">
+              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
+                Adquirir ejemplar
+              </a>
+              <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroManos" onclick="toggleDetalleLibro('detalleLibroManos')">
+                Ver detalles
+              </button>
+            </div>
+
+            <button type="button" class="crimson-book-circle" onclick="abrirVideoLibro('assets/videos/manos_plateras_optimized.mp4', 'Presentación Oficial: Manos Plateras (Patrimonio Vivo)', 'landscape')" title="Ver video de presentación">
+              <span class="crimson-circle-title">MANOS<br>PLATERAS</span>
+              <span class="crimson-circle-sub">Patrimonio<br>Vivo</span>
+              <span class="crimson-circle-action">Ver Video &rsaquo;</span>
+            </button>
+
+            <button type="button" class="book-front-click-zone" aria-expanded="false" aria-controls="detalleLibroManos" onclick="toggleDetalleLibro('detalleLibroManos')" aria-label="Ver detalles del libro Manos Plateras" title="Tocar la tapa para desplegar detalles del libro"></button>
+          </div>
+
+          <div class="book-details-panel" id="detalleLibroManos">
+            <div class="book-details-top">
+              <div>
+                <div class="book-details-kicker">1º Libro Oficial &bull; Edición Fundacional</div>
+                <h4 class="book-details-title">Manos Plateras</h4>
+                <div class="book-details-sub">Patrimonio Vivo</div>
+              </div>
+              <button type="button" class="book-details-close" onclick="cerrarDetalleLibro('detalleLibroManos')" aria-label="Cerrar detalles">&times;</button>
+            </div>
+            <p class="book-details-copy">
+              Primer libro oficial e hito fundacional editorial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Documenta en profundidad la labor viva de los talleres de platería criolla, civil, religiosa, cuchillería y orfebrería de autor en toda la República Argentina, trazando la historia del oficio desde los primeros gremios del siglo XVIII hasta el renacimiento federal de nuestra entidad. Obra de consulta permanente para museos, investigadores y coleccionistas.
+            </p>
+            <div class="book-details-specs">
+              <div><strong>Formato:</strong> 96 páginas (27 &times; 22 cm) &bull; Fotografía patrimonial</div>
+              <div><strong>Registro:</strong> ISBN 978-631-90804-0-7 &bull; Libros de A.P.A</div>
+              <div><strong>Valor del ejemplar:</strong> $60.000 ARS</div>
+              <div><strong>Envíos:</strong> Despacho directo institucional a todo el país</div>
+            </div>
+            <div class="book-details-actions">
+              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
+                Adquirir ejemplar
+              </a>
+              <button type="button" class="btn-book-white-secondary" onclick="abrirVideoLibro('assets/videos/manos_plateras_optimized.mp4', 'Presentación Oficial: Manos Plateras (Patrimonio Vivo)', 'landscape')">
+                Ver video de presentación
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: CATEGORIAS DEL OFICIO -->
+    <section class="disciplinas-section" id="disciplinas">
+      <div class="container">
+        <div class="section-header-clean">
+          <h3 class="section-title-book">CATEGORÍAS DEL OFICIO</h3>
+        </div>
+
+        <div class="disciplinas-palette-grid" id="disciplinasGrid">
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #6e3031; --cat-ink: #ffffff;" onclick="filtrarCategoria('criolla', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/criolla.jpg?v=3" alt="Platería criolla" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería criolla</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('civil', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/civil.jpg?v=3" alt="Platería civil" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería civil</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('religiosa', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/religiosa.jpg?v=3" alt="Platería religiosa" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería religiosa</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #8497ab; --cat-ink: #14202e;" onclick="filtrarCategoria('contemporanea', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/contemporanea.jpg?v=3" alt="Platería contemporánea" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería contemporánea</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #d3ccd8; --cat-ink: #2a2431;" onclick="filtrarCategoria('uso', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/uso.jpg?v=3" alt="Platería de uso" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería de uso</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #362f2d; --cat-ink: #ffffff;" onclick="filtrarCategoria('cuchilleria', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/cuchilleria.jpg?v=3" alt="Cuchillería" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Cuchillería</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #b9cbc4; --cat-ink: #1c2b27;" onclick="filtrarCategoria('mapuche', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/mapuche.jpg?v=3" alt="Platería mapuche" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Platería mapuche</span>
+          </button>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;" onclick="filtrarCategoria('joyeria', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/joyeria.jpg?v=3" alt="Orfebrería y joyería" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-label">Orfebrería y joyería</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: EXPLORA NUESTRA TIENDA -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+
+        <div class="section-header-clean">
+          <h3 class="section-title-book">EXPLORA NUESTRA TIENDA</h3>
+        </div>
+
+        <div class="filter-bar-scroll-container">
+          <div class="filter-bar">
+            <button class="filter-btn active" data-cat="todas" style="--cat-color: #362f2d; --cat-ink: #ffffff;" onclick="filtrarCategoria('todas', this)">
+              Todas las obras
+            </button>
+            <button class="filter-btn" data-cat="criolla" style="--cat-color: #6e3031; --cat-ink: #ffffff;" onclick="filtrarCategoria('criolla', this)">
+              Platería criolla
+            </button>
+            <button class="filter-btn" data-cat="civil" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('civil', this)">
+              Platería civil
+            </button>
+            <button class="filter-btn" data-cat="religiosa" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('religiosa', this)">
+              Platería religiosa
+            </button>
+            <button class="filter-btn" data-cat="contemporanea" style="--cat-color: #8497ab; --cat-ink: #14202e;" onclick="filtrarCategoria('contemporanea', this)">
+              Platería contemporánea
+            </button>
+            <button class="filter-btn" data-cat="uso" style="--cat-color: #d3ccd8; --cat-ink: #2a2431;" onclick="filtrarCategoria('uso', this)">
+              Platería de uso
+            </button>
+            <button class="filter-btn" data-cat="cuchilleria" style="--cat-color: #362f2d; --cat-ink: #ffffff;" onclick="filtrarCategoria('cuchilleria', this)">
+              Cuchillería
+            </button>
+            <button class="filter-btn" data-cat="mapuche" style="--cat-color: #b9cbc4; --cat-ink: #1c2b27;" onclick="filtrarCategoria('mapuche', this)">
+              Platería mapuche
+            </button>
+            <button class="filter-btn" data-cat="joyeria" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;" onclick="filtrarCategoria('joyeria', this)">
+              Orfebrería y joyería
+            </button>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <div class="socios-cta-strip">
+          <div>
+            <h4>¿Sos socio o socia de A.P.A?</h4>
+            <p>Publicá tu obra en la tienda oficial con contacto directo a tu taller y 0% de comisión. Bonificado con tu cuota social al día.</p>
+          </div>
+          <div class="socios-cta-buttons">
+            <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">Cargar mi obra ↗</a>
+            <a href="socios.html#inscripcion" class="btn-strip-outline">Espacio socios</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: NOVEDADES Y EVENTOS -->
+    <section class="novedades-section" id="novedades">
+      <div class="container">
+        <div class="section-header-clean">
+          <h3 class="section-title-book">NOVEDADES Y EVENTOS</h3>
+          <a href="https://instagram.com/apa.asoc.plater.arg" target="_blank" rel="noopener noreferrer" class="btn-strip-outline">
+            Seguir en Instagram &#8599;
+          </a>
+        </div>
+
+        <div class="novedades-grid" id="novedadesGrid"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- MODAL BLANCO DE DETALLE DE OBRA -->
+  <div class="modal-obra-backdrop" id="obraModal" onclick="if(event.target===this) cerrarDetalleObra()">
+    <div class="modal-obra-card" role="dialog" aria-modal="true" aria-labelledby="obraModalTitle">
+      <button type="button" class="modal-obra-close" onclick="cerrarDetalleObra()" aria-label="Cerrar ficha">&times;</button>
+
+      <div class="modal-obra-gallery">
+        <div class="modal-obra-main-frame">
+          <img id="obraModalMainImg" src="" alt="">
+        </div>
+        <div class="modal-obra-thumbs" id="obraModalThumbs"></div>
+      </div>
+
+      <div class="modal-obra-info">
+        <div>
+          <div class="modal-obra-badges">
+            <span class="modal-obra-cat" id="obraModalCat"></span>
+            <span class="modal-obra-pubtype" id="obraModalPubType">1ª Obra Oficial</span>
+          </div>
+          <h4 class="modal-obra-title" id="obraModalTitle"></h4>
+
+          <div class="modal-obra-meta-table">
+            <div class="modal-meta-row">
+              <span class="modal-meta-label">Autor / Taller</span>
+              <span class="modal-meta-val" id="obraModalAuthor"></span>
+            </div>
+            <div class="modal-meta-row">
+              <span class="modal-meta-label">Localidad</span>
+              <span class="modal-meta-val" id="obraModalLoc"></span>
+            </div>
+            <div class="modal-meta-row" id="obraModalMatRow">
+              <span class="modal-meta-label">Material y técnica</span>
+              <span class="modal-meta-val" id="obraModalMateriales"></span>
+            </div>
+          </div>
+
+          <p class="modal-obra-desc" id="obraModalDesc"></p>
+
+          <div class="modal-obra-links-wrap" id="obraModalLinksWrap">
+            <div class="modal-obra-links-title">Redes y canales del taller</div>
+            <div class="modal-obra-links" id="obraModalSocials"></div>
+          </div>
+        </div>
+
+        <div class="modal-obra-footer">
+          <a id="obraModalWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-obra-wa">
+            Consultar al Taller
+          </a>
+          <div class="modal-obra-note">Contacto directo por WhatsApp con el autor &bull; 0% comisión</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE VIDEO -->
+  <div class="modal-video-backdrop" id="videoModalLibro" onclick="if(event.target===this) cerrarVideoLibro()">
+    <div class="modal-video-dialog" id="modalDialogLibro">
+      <div class="modal-video-header">
+        <div class="modal-video-title" id="modalVideoTitulo">Presentación Audiovisual</div>
+        <button class="modal-video-close" onclick="cerrarVideoLibro()" aria-label="Cerrar video">&times;</button>
+      </div>
+      <div class="modal-video-player-box">
+        <video id="playerLibroModal" controls playsinline webkit-playsinline preload="metadata"></video>
+      </div>
+      <div class="modal-video-footer">
+        <button type="button" class="btn-video-volver" onclick="cerrarVideoLibro()">
+          &larr; Cerrar video y volver
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER INSTITUCIONAL UNIFICADO -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</h4>
+          <p>
+            Personería Jurídica D.P.P.J. Matrícula 47515 (Legajo 260555, inscripta como Asociación Civil de Plateros y Plateras Argentinos) &bull; CUIT 30-71782956-1. Sede social en Las Flores, Provincia de Buenos Aires. Entidad sin fines de lucro dedicada a proteger, dignificar y difundir el oficio platero en toda la República Argentina.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <p><a href="/">Inicio</a></p>
+          <p><a href="#libros">Libros de A.P.A</a></p>
+          <p><a href="#disciplinas">Categorías del oficio</a></p>
+          <p><a href="#catalogo">Explora nuestra tienda</a></p>
+          <p><a href="institucional.html">La Asociación</a></p>
+          <p><a href="socios.html">Socios</a></p>
+          <p><a href="qr.html">Código QR de Difusión</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Canales Oficiales</h4>
+          <p>Correo: <a href="mailto:asocplaterosarg@gmail.com" style="color: #ffffff;">asocplaterosarg@gmail.com</a></p>
+          <p>Instagram: <a href="https://instagram.com/apa.asoc.plater.arg" target="_blank" rel="noopener noreferrer" style="color: #ffffff;">@apa.asoc.plater.arg</a></p>
+          <p>Facebook: <a href="https://facebook.com/asociaciondeplaterosargentinos" target="_blank" rel="noopener noreferrer" style="color: #ffffff;">Asociación Civil de Plateros y Plateras Argentinos</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Asociación Civil de Plateros y Plateras Argentinos (A.P.A) &bull; Las Flores, República Argentina</div>
+        <div>Patrimonio Cultural Vivo</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const APA_PALETTE = {
+      criolla:       { key: 'criolla',       label: 'Platería criolla',       color: '#6e3031', ink: '#ffffff' },
+      civil:         { key: 'civil',         label: 'Platería civil',         color: '#c8e1e5', ink: '#1d2733' },
+      religiosa:     { key: 'religiosa',     label: 'Platería religiosa',     color: '#4d4458', ink: '#ffffff' },
+      contemporanea: { key: 'contemporanea', label: 'Platería contemporánea', color: '#8497ab', ink: '#14202e' },
+      uso:           { key: 'uso',           label: 'Platería de uso',        color: '#d3ccd8', ink: '#2a2431' },
+      cuchilleria:   { key: 'cuchilleria',   label: 'Cuchillería',            color: '#362f2d', ink: '#ffffff' },
+      mapuche:       { key: 'mapuche',       label: 'Platería mapuche',       color: '#b9cbc4', ink: '#1c2b27' },
+      joyeria:       { key: 'joyeria',       label: 'Orfebrería y joyería',   color: '#c8b9b9', ink: '#2b2326' }
+    };
+
+    const IS_DEMO_PREVIEW = (function() {
+      try { return new URLSearchParams(window.location.search).get('demo') === '1'; }
+      catch (e) { return false; }
+    })();
+
+    const APA_OBRAS_DEMO = [
+      {
+        catKey: 'civil',
+        catLabel: 'Platería civil',
+        titulo: '[DEMO] Jarra de Salón Cincelada',
+        autor: 'Adolfo Héctor Carnevale (Ejemplo)',
+        localidad: 'Ciudad Autónoma de Buenos Aires',
+        telefono: '+54 9 11 4448-5720',
+        materiales: 'Plata 925 batida a martillo, forjada, soldada y cincelada a mano en alto relieve.',
+        descripcion: 'Ficha técnica de demostración del sistema de catálogo federal.',
+        imgPrincipal: 'assets/obra_jarra_carnevale.jpg',
+        imgDetalle: 'assets/obra_jarra_carnevale_det.jpg',
+        redes: '@apa.asoc.plater.arg',
+        fitMode: 'cover'
+      }
+    ];
+
+    let APA_OBRAS = IS_DEMO_PREVIEW ? APA_OBRAS_DEMO.slice() : [];
+
+    function toggleDisciplinasGrid() {
+      const grid = document.getElementById('disciplinasGrid');
+      const btn = document.getElementById('toggleDisciplinasBtn');
+      if (!grid || !btn) return;
+      const isHidden = grid.style.display === 'none';
+      grid.style.display = isHidden ? 'grid' : 'none';
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      btn.innerHTML = isHidden ? 'Ocultar categorías &#9652;' : 'Ver categorías visuales &#9662;';
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const icon = document.getElementById('mobileMenuIcon');
+      drawer.classList.toggle('open');
+      icon.innerHTML = drawer.classList.contains('open') ? '&times;' : '&#9776;';
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const icon = document.getElementById('mobileMenuIcon');
+      if (drawer) drawer.classList.remove('open');
+      if (icon) icon.innerHTML = '&#9776;';
+    }
+
+    function actualizarEstadoBotonesLibro(panelId, isOpen) {
+      const coverBtn = document.querySelector('[aria-controls="' + panelId + '"]');
+      if (coverBtn) coverBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      document.querySelectorAll('[data-book-toggle="' + panelId + '"]').forEach(b => {
+        b.textContent = isOpen ? 'Ocultar detalles' : 'Ver detalles';
+      });
+    }
+
+    function toggleDetalleLibro(panelId) {
+      const panel = document.getElementById(panelId);
+      if (!panel) return;
+      const isOpen = panel.classList.toggle('open');
+      actualizarEstadoBotonesLibro(panelId, isOpen);
+      if (isOpen) {
+        if (typeof window.apaTrack === 'function') {
+          window.apaTrack('libro_detalle_open', { libro: panelId });
+        }
+        setTimeout(() => {
+          panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 60);
+      }
+    }
+
+    function cerrarDetalleLibro(panelId) {
+      const panel = document.getElementById(panelId);
+      if (!panel) return;
+      panel.classList.remove('open');
+      actualizarEstadoBotonesLibro(panelId, false);
+    }
+
+    function sanitizarHTML(str) {
+      if (!str) return '';
+      return String(str).replace(/[&<>"']/g, function(m) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m];
+      });
+    }
+
+    function validarUrlSegura(rawUrl, allowMailto) {
+      if (!rawUrl) return '';
+      const trimmed = String(rawUrl).trim();
+      if (/^assets\/[a-zA-Z0-9_./ -]+(\?v=[0-9]+)?$/.test(trimmed) && !trimmed.includes('..')) {
+        return trimmed;
+      }
+      try {
+        const u = new URL(trimmed);
+        if (u.protocol === 'https:' || u.protocol === 'http:') return u.href;
+        if (allowMailto && u.protocol === 'mailto:') return u.href;
+      } catch (e) {}
+      return '';
+    }
+
+    let currentFilterCat = 'todas';
+
+    function renderizarGrillaTienda() {
+      const grid = document.getElementById('catalogGrid');
+      const filterContainer = document.querySelector('.filter-bar-scroll-container');
+      const ctaStrip = document.querySelector('.socios-cta-strip');
+      if (!grid) return;
+
+      if (!APA_OBRAS || APA_OBRAS.length === 0) {
+        if (filterContainer) filterContainer.style.display = 'none';
+        if (ctaStrip) ctaStrip.style.display = 'none';
+        const selPal = (currentFilterCat && currentFilterCat !== 'todas' && APA_PALETTE[currentFilterCat])
+          ? APA_PALETTE[currentFilterCat]
+          : null;
+        const catChip = selPal
+          ? `<div style="margin-bottom: 12px;"><span class="modal-obra-cat" style="--cat-color: ${selPal.color}; --cat-ink: ${selPal.ink};">Disciplina: ${sanitizarHTML(selPal.label)}</span></div>`
+          : '';
+
+        grid.innerHTML = `
+          <div class="catalog-launch-card">
+            <span class="catalog-launch-kicker">Lanzamiento Institucional &bull; Convocatoria Federal</span>
+            ${catChip}
+            <h4 class="catalog-launch-title">Vitrina Oficial de Talleres en Apertura</h4>
+            <p class="catalog-launch-copy">
+              Se encuentra abierta la recepción de fichas técnicas y fotografías de obras para todos los plateros y plateras asociados del país. Cada socio con su cuota al día dispone de su <strong>1ª obra oficial bonificada</strong>, con enlace directo a su taller y <strong>0% de comisión</strong>.
+            </p>
+            <div class="catalog-launch-actions">
+              <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">
+                Soy Socio: Cargar mi Obra ↗
+              </a>
+              <a href="socios.html#inscripcion" class="btn-strip-outline">
+                Ver Pautas en Espacio Socios
+              </a>
+              <a href="qr.html" class="btn-strip-outline">
+                Ver Código QR de Difusión
+              </a>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      if (filterContainer) filterContainer.style.display = '';
+      if (ctaStrip) ctaStrip.style.display = '';
+
+      let html = '';
+      APA_OBRAS.forEach((obra, idx) => {
+        const pal = APA_PALETTE[obra.catKey] || APA_PALETTE.civil;
+        const imgClass = obra.fitMode === 'contain' ? 'piece-photo-fit' : 'piece-photo';
+        const badgeLabel = obra.esExtra ? (obra.catLabel + ' • Extra') : obra.catLabel;
+        const safeImg = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_hd.webp';
+
+        const catsList = obra.catKeys && obra.catKeys.length ? obra.catKeys : [obra.catKey];
+        const dotsHtml = catsList.map(ck => {
+          const p = APA_PALETTE[ck] || APA_PALETTE.civil;
+          const lbl = obra.esExtra && ck === catsList[0] ? (p.label + ' • Extra') : p.label;
+          return `<span class="piece-category-dot" style="--cat-color: ${p.color}; --cat-ink: ${p.ink};">${sanitizarHTML(lbl)}</span>`;
+        }).join('');
+
+        html += `
+          <button type="button" class="piece-card" data-category="${sanitizarHTML(catsList.join(','))}" onclick="abrirDetalleObra(${idx})">
+            <div class="piece-photo-container">
+              <div class="piece-category-dots">${dotsHtml}</div>
+              <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(obra.titulo)}" class="${imgClass}" loading="lazy" onerror="this.src='assets/logo_apa_hero_hd.webp'">
+            </div>
+            <div class="piece-body">
+              <h4 class="piece-name">${sanitizarHTML(obra.titulo)}</h4>
+              <div class="piece-author">${sanitizarHTML(obra.autor)}</div>
+            </div>
+          </button>
+        `;
+      });
+
+      grid.innerHTML = html;
+      aplicarVisibilidadFiltro(currentFilterCat);
+    }
+
+    function aplicarVisibilidadFiltro(cat) {
+      const grid = document.getElementById('catalogGrid');
+      const cards = document.querySelectorAll('.piece-card');
+      const prevEmpty = document.getElementById('catalogEmptyCatMsg');
+      if (prevEmpty) prevEmpty.remove();
+
+      let visibleCount = 0;
+      cards.forEach(card => {
+        const cardCats = (card.getAttribute('data-category') || '').split(',').filter(Boolean);
+        if (cat === 'todas' || cardCats.includes(cat)) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (visibleCount === 0 && grid && cards.length > 0) {
+        const pal = APA_PALETTE[cat] || { label: 'esta categoría', color: '#362f2d', ink: '#ffffff' };
+        const emptyEl = document.createElement('div');
+        emptyEl.id = 'catalogEmptyCatMsg';
+        emptyEl.className = 'catalog-launch-card';
+        emptyEl.innerHTML = `
+          <span class="catalog-launch-kicker" style="background: ${pal.color}; color: ${pal.ink};">${sanitizarHTML(pal.label)}</span>
+          <h4 class="catalog-launch-title">Aún no hay obras publicadas en esta categoría</h4>
+          <p class="catalog-launch-copy">
+            ¿Trabajás esta disciplina? Cargá tu ficha técnica para estrenar esta sección de la vitrina federal.
+          </p>
+          <div class="catalog-launch-actions">
+            <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">Cargar mi Obra ↗</a>
+            <button type="button" class="btn-strip-outline" onclick="filtrarCategoria('todas')">Ver todas las obras</button>
+          </div>
+        `;
+        grid.appendChild(emptyEl);
+      }
+    }
+
+    function filtrarCategoria(cat, el) {
+      currentFilterCat = cat || 'todas';
+      const buttons = document.querySelectorAll('.filter-bar .filter-btn');
+
+      buttons.forEach(b => {
+        b.classList.remove('active');
+        if (b.getAttribute('data-cat') === currentFilterCat) {
+          b.classList.add('active');
+          b.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      });
+
+      if (!APA_OBRAS || APA_OBRAS.length === 0) {
+        renderizarGrillaTienda();
+      } else {
+        aplicarVisibilidadFiltro(currentFilterCat);
+      }
+
+      if (!el || !el.classList.contains('filter-btn')) {
+        const catalogo = document.getElementById('catalogo');
+        if (catalogo) {
+          catalogo.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    }
+
+    let activeModalHistory = null;
+
+    function cambiarImagenModalObra(src, thumbBtn) {
+      const mainImg = document.getElementById('obraModalMainImg');
+      if (mainImg && src) mainImg.src = src;
+      document.querySelectorAll('.modal-obra-thumb').forEach(b => b.classList.remove('active'));
+      if (thumbBtn) thumbBtn.classList.add('active');
+    }
+
+    function parsearEnlacesRedes(rawStr) {
+      if (!rawStr) return '';
+      const tokens = String(rawStr)
+        .split(/[\n,|;]+/)
+        .map(t => t.trim())
+        .filter(Boolean);
+      if (!tokens.length) return '';
+
+      return tokens.map(tok => {
+        let href = '';
+        let label = tok;
+        const lower = tok.toLowerCase();
+
+        if (tok.startsWith('@')) {
+          const handle = tok.slice(1).replace(/[^a-zA-Z0-9._]/g, '');
+          href = 'https://instagram.com/' + handle;
+          label = 'Instagram · @' + handle + ' ↗';
+        } else if (lower.includes('instagram.com')) {
+          href = tok.startsWith('http') ? tok : ('https://' + tok.replace(/^\/+/, ''));
+          const m = tok.match(/instagram\.com\/([^/?#\s]+)/i);
+          label = m && m[1] ? ('Instagram · @' + m[1] + ' ↗') : 'Instagram ↗';
+        } else if (lower.includes('facebook.com')) {
+          href = tok.startsWith('http') ? tok : ('https://' + tok.replace(/^\/+/, ''));
+          label = 'Facebook ↗';
+        } else if (tok.includes('@') && !tok.includes('/')) {
+          href = 'mailto:' + tok;
+          label = 'Correo · ' + tok;
+        } else if (/^(https?:\/\/|www\.)/i.test(tok) || /\.[a-z]{2,}(\/|$)/i.test(tok)) {
+          href = tok.startsWith('http') ? tok : ('https://' + tok);
+          label = 'Sitio Web Oficial ↗';
+        }
+
+        const safeHref = validarUrlSegura(href, true);
+        if (safeHref) {
+          return `<a href="${sanitizarHTML(safeHref)}" target="_blank" rel="noopener noreferrer" class="obra-social-pill">${sanitizarHTML(label)}</a>`;
+        }
+        return `<span class="obra-social-pill">${sanitizarHTML(tok)}</span>`;
+      }).join('');
+    }
+
+    function abrirDetalleObra(idx) {
+      const obra = APA_OBRAS[idx];
+      if (!obra) return;
+      const pal = APA_PALETTE[obra.catKey] || APA_PALETTE.civil;
+
+      const modal = document.getElementById('obraModal');
+      const mainImg = document.getElementById('obraModalMainImg');
+      const thumbsBox = document.getElementById('obraModalThumbs');
+      const catEl = document.getElementById('obraModalCat');
+      const pubTypeEl = document.getElementById('obraModalPubType');
+      const titleEl = document.getElementById('obraModalTitle');
+      const authorEl = document.getElementById('obraModalAuthor');
+      const locEl = document.getElementById('obraModalLoc');
+      const matRow = document.getElementById('obraModalMatRow');
+      const matEl = document.getElementById('obraModalMateriales');
+      const descEl = document.getElementById('obraModalDesc');
+      const linksWrap = document.getElementById('obraModalLinksWrap');
+      const socialsEl = document.getElementById('obraModalSocials');
+      const waBtn = document.getElementById('obraModalWaBtn');
+
+      const img1 = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_hd.webp';
+      const img2Candidate = validarUrlSegura(obra.imgDetalle, false);
+      const img2 = (img2Candidate && img2Candidate !== img1) ? img2Candidate : '';
+
+      mainImg.src = img1;
+      mainImg.alt = obra.titulo || 'Obra de platería';
+
+      if (img2) {
+        thumbsBox.style.display = 'flex';
+        thumbsBox.innerHTML = `
+          <button type="button" class="modal-obra-thumb active" data-img-src="${sanitizarHTML(img1)}">
+            <img src="${sanitizarHTML(img1)}" alt="Vista principal" onerror="this.src='assets/logo_apa_hero_hd.webp'">
+            <span>1. Obra completa</span>
+          </button>
+          <button type="button" class="modal-obra-thumb" data-img-src="${sanitizarHTML(img2)}">
+            <img src="${sanitizarHTML(img2)}" alt="Detalle de cerca" onerror="this.parentElement.style.display='none'">
+            <span>2. Detalle</span>
+          </button>
+        `;
+        thumbsBox.querySelectorAll('.modal-obra-thumb').forEach(btn => {
+          btn.addEventListener('click', function() {
+            cambiarImagenModalObra(this.getAttribute('data-img-src'), this);
+          });
+        });
+      } else {
+        thumbsBox.style.display = 'none';
+        thumbsBox.innerHTML = '';
+      }
+
+      catEl.textContent = obra.catLabel;
+      catEl.style.setProperty('--cat-color', pal.color);
+      catEl.style.setProperty('--cat-ink', pal.ink);
+      if (pubTypeEl) {
+        pubTypeEl.textContent = obra.esExtra ? 'Vitrina Extra A.P.A' : 'Socio Activo A.P.A';
+      }
+
+      titleEl.textContent = obra.titulo;
+      authorEl.textContent = obra.autor;
+      locEl.textContent = obra.localidad || 'República Argentina';
+
+      if (obra.materiales) {
+        matRow.style.display = 'grid';
+        matEl.textContent = obra.materiales;
+      } else {
+        matRow.style.display = 'none';
+      }
+
+      if (obra.descripcion) {
+        descEl.style.display = 'block';
+        descEl.textContent = obra.descripcion;
+      } else {
+        descEl.style.display = 'none';
+      }
+
+      const linksHTML = parsearEnlacesRedes(obra.redes);
+      if (linksHTML) {
+        linksWrap.style.display = 'block';
+        socialsEl.innerHTML = linksHTML;
+      } else {
+        linksWrap.style.display = 'none';
+        socialsEl.innerHTML = '';
+      }
+
+      const cleanPhone = String(obra.telefono || '').replace(/[^0-9]/g, '') || '5492323331513';
+      const msg = `Hola Maestro/a ${obra.autor}, vi su obra "${obra.titulo}" en la tienda oficial de A.P.A y quisiera consultar disponibilidad y valor.`;
+      waBtn.href = 'https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(msg);
+      waBtn.textContent = 'Consultar al Taller · ' + obra.autor;
+
+      if (typeof window.apaTrack === 'function') {
+        window.apaTrack('obra_detalle_open', {
+          obra: obra.titulo,
+          autor: obra.autor,
+          categoria: obra.catKey
+        });
+      }
+
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+      if (activeModalHistory !== 'obra') {
+        activeModalHistory = 'obra';
+        try { history.pushState({ apaModal: 'obra' }, ''); } catch (e) {}
+      }
+    }
+
+    function cerrarDetalleObra(fromPopState) {
+      const modal = document.getElementById('obraModal');
+      if (!modal || modal.style.display === 'none') return;
+      modal.style.display = 'none';
+      document.body.style.overflow = '';
+      if (activeModalHistory === 'obra') {
+        activeModalHistory = null;
+        if (!fromPopState) {
+          try { history.back(); } catch (e) {}
+        }
+      }
+    }
+
+    function abrirConsultaWhatsApp(obra, autor, telefono) {
+      const cleanPhone = String(telefono || '').replace(/[^0-9]/g, '') || '5492323331513';
+      const msg = `Hola Maestro/a ${autor}, vi su obra "${obra}" en la tienda oficial de A.P.A y quisiera consultar disponibilidad y valor.`;
+      window.open('https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+    }
+
+    function abrirVideoLibro(videoSrc, titulo, formato) {
+      const modal = document.getElementById('videoModalLibro');
+      const dialog = document.getElementById('modalDialogLibro');
+      const player = document.getElementById('playerLibroModal');
+      const titleEl = document.getElementById('modalVideoTitulo');
+
+      if (titleEl) titleEl.textContent = titulo;
+      if (player) {
+        player.src = videoSrc;
+        player.load();
+        player.play().catch(() => {});
+      }
+
+      if (formato === 'portrait') {
+        dialog.classList.add('format-portrait');
+      } else {
+        dialog.classList.remove('format-portrait');
+      }
+
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+      if (activeModalHistory !== 'video') {
+        activeModalHistory = 'video';
+        try { history.pushState({ apaModal: 'video' }, ''); } catch (e) {}
+      }
+    }
+
+    function cerrarVideoLibro(fromPopState) {
+      const modal = document.getElementById('videoModalLibro');
+      if (!modal || modal.style.display === 'none') return;
+      const player = document.getElementById('playerLibroModal');
+      if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+      if (player) {
+        if (player.webkitExitFullscreen) {
+          try { player.webkitExitFullscreen(); } catch (e) {}
+        }
+        player.pause();
+        player.removeAttribute('src');
+        player.load();
+      }
+      modal.style.display = 'none';
+      document.body.style.overflow = '';
+      if (activeModalHistory === 'video') {
+        activeModalHistory = null;
+        if (!fromPopState) {
+          try { history.back(); } catch (e) {}
+        }
+      }
+    }
+
+    window.addEventListener('popstate', function() {
+      if (activeModalHistory === 'video') {
+        cerrarVideoLibro(true);
+      } else if (activeModalHistory === 'obra') {
+        cerrarDetalleObra(true);
+      }
+    });
+
+    const APA_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTrP9yhwTQ3ogaLCQ96X92uPyS_cckuUG3roD0RMCK8Ao5fjswfjfbrcmCrMexSQKBqJOIaHxRTkhnj/pub?gid=748503928&single=true&output=csv';
+
+    function parseCSV(text) {
+      const lines = [];
+      let row = [''];
+      let inQuotes = false;
+      for (let i = 0; i < text.length; i++) {
+        const c = text[i];
+        const next = text[i + 1];
+        if (c === '"') {
+          if (inQuotes && next === '"') { row[row.length - 1] += '"'; i++; }
+          else { inQuotes = !inQuotes; }
+        } else if (c === ',' && !inQuotes) {
+          row.push('');
+        } else if ((c === '\r' || c === '\n') && !inQuotes) {
+          if (c === '\r' && next === '\n') { i++; }
+          if (row.length > 1 || row[0] !== '') lines.push(row);
+          row = [''];
+        } else {
+          row[row.length - 1] += c;
+        }
+      }
+      if (row.length > 1 || row[0] !== '') lines.push(row);
+      return lines;
+    }
+
+    function obtenerUrlImagenDrive(url) {
+      if (!url) return '';
+      const m = url.match(/id=([a-zA-Z0-9_-]+)/) || url.match(/\/d\/([a-zA-Z0-9_-]+)/);
+      if (m && m[1]) {
+        return 'https://lh3.googleusercontent.com/d/' + m[1] + '=w1000';
+      }
+      return validarUrlSegura(url, false);
+    }
+
+    function normalizarCategorias(discRaw) {
+      const parts = String(discRaw || '').split(',').map(s => s.trim()).filter(Boolean);
+      if (!parts.length) return [APA_PALETTE.civil];
+      const seen = new Set();
+      const result = [];
+      parts.forEach(p => {
+        const c = normalizarCategoria(p);
+        if (!seen.has(c.key)) {
+          seen.add(c.key);
+          result.push(c);
+        }
+      });
+      return result.length ? result : [APA_PALETTE.civil];
+    }
+
+    function normalizarCategoria(disc) {
+      const d = (disc || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      if (d.includes('crioll')) return APA_PALETTE.criolla;
+      if (d.includes('civil')) return APA_PALETTE.civil;
+      if (d.includes('religio')) return APA_PALETTE.religiosa;
+      if (d.includes('contempor')) return APA_PALETTE.contemporanea;
+      if (d.includes('uso') || d.includes('mate')) return APA_PALETTE.uso;
+      if (d.includes('cuchill')) return APA_PALETTE.cuchilleria;
+      if (d.includes('mapuche') || d.includes('indigen')) return APA_PALETTE.mapuche;
+      if (d.includes('orfebr') || d.includes('joyer') || d.includes('filigran')) return APA_PALETTE.joyeria;
+      return APA_PALETTE.civil;
+    }
+
+    async function cargarCatalogoEnVivo() {
+      try {
+        const res = await fetch(APA_CSV_URL);
+        if (!res.ok) return;
+        const text = await res.text();
+        const rows = parseCSV(text);
+        if (!rows || rows.length <= 1) return;
+
+        const autoresAlDia = new Set();
+        const piezasPrincipales = [];
+        const piezasExtras = [];
+
+        for (let i = 1; i < rows.length; i++) {
+          const r = rows[i];
+          if (!r || r.length < 12) continue;
+          const nombre = (r[1] || '').trim();
+          const cuota = (r[12] || '').trim().toLowerCase();
+          const tipo = (r[11] || '').trim();
+          const esPrimera = !tipo || tipo.toLowerCase().includes('1ª obra');
+
+          if (esPrimera && (cuota === 'si' || cuota === 'sí')) {
+            autoresAlDia.add(nombre.toLowerCase());
+            piezasPrincipales.push(r);
+          } else if (!esPrimera) {
+            const pagoExtra = ((r[15] !== undefined && r[15] !== '') ? r[15] : r[12] || '').trim().toLowerCase();
+            if (pagoExtra === 'si' || pagoExtra === 'sí') {
+              piezasExtras.push(r);
+            }
+          }
+        }
+
+        const piezasExtrasValidas = piezasExtras.filter(r => {
+          const nombre = (r[1] || '').trim().toLowerCase();
+          return autoresAlDia.has(nombre);
+        });
+
+        if (piezasPrincipales.length === 0 && piezasExtrasValidas.length === 0) return;
+
+        const todas = [...piezasPrincipales, ...piezasExtrasValidas];
+        APA_OBRAS = todas.map((r, idx) => {
+          const cats = normalizarCategorias(r[4] || '');
+          const catObj = cats[0];
+          return {
+            catKey: catObj.key,
+            catKeys: cats.map(c => c.key),
+            catLabel: cats.map(c => c.label).join(' · '),
+            titulo: (r[5] || 'Obra de Platería').trim(),
+            autor: (r[1] || 'Taller Asociado').trim(),
+            localidad: (r[2] || 'República Argentina').trim(),
+            telefono: (r[3] || '').trim(),
+            materiales: (r[6] || '').trim(),
+            descripcion: '',
+            imgPrincipal: obtenerUrlImagenDrive(r[7]),
+            imgDetalle: obtenerUrlImagenDrive(r[10]),
+            redes: (r[8] || '').trim(),
+            esExtra: idx >= piezasPrincipales.length,
+            fitMode: 'cover'
+          };
+        });
+
+        renderizarGrillaTienda();
+      } catch (e) {
+        console.log('Catálogo inicial activo:', e);
+      }
+    }
+
+    // URL CSV de la 2ª pestaña de Google Sheets para Novedades (completar cuando se cree el Form de Novedades)
+    const APA_NOVEDADES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTrP9yhwTQ3ogaLCQ96X92uPyS_cckuUG3roD0RMCK8Ao5fjswfjfbrcmCrMexSQKBqJOIaHxRTkhnj/pub?gid=834542&single=true&output=csv';
+
+    const APA_NOVEDADES_INICIAL = [
+      {
+        fecha: '1 de Diciembre • San Eloy, Patrono de Joyeros y Plateros',
+        titulo: 'Festejo Internacional de San Eloy y Lanzamiento de A.P.A',
+        descripcion: 'Hoy 1 de diciembre se celebra a San Eloy, patrono de los joyeros y plateros en todo el mundo. En este festejo internacional, presentamos la plataforma digital oficial de la Asociación Civil de Plateros y Plateras Argentinos.',
+        imagen: 'assets/hero_macro_1.webp',
+        enlace: 'https://instagram.com/apa.asoc.plater.arg',
+        textoEnlace: 'Ver novedades en Instagram ↗'
+      }
+    ];
+
+    function renderizarNovedades(lista) {
+      const grid = document.getElementById('novedadesGrid');
+      if (!grid) return;
+      const items = (lista && lista.length) ? lista : APA_NOVEDADES_INICIAL;
+      grid.innerHTML = items.map(item => {
+        const safeImg = validarUrlSegura(item.imagen, false);
+        const safeLink = validarUrlSegura(item.enlace, false);
+        return `
+          <article class="novedad-card">
+            ${safeImg ? `<div class="novedad-media"><img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(item.titulo)}" loading="lazy"></div>` : ''}
+            <div class="novedad-body">
+              <div class="novedad-meta">${sanitizarHTML(item.fecha || 'Novedad A.P.A')}</div>
+              <h4 class="novedad-title">${sanitizarHTML(item.titulo)}</h4>
+              <p class="novedad-desc">${sanitizarHTML(item.descripcion)}</p>
+              ${safeLink ? `<a href="${sanitizarHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="novedad-link">${sanitizarHTML(item.textoEnlace || 'Ver publicación ↗')}</a>` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    async function cargarNovedadesEnVivo() {
+      if (!APA_NOVEDADES_CSV_URL) return;
+      try {
+        const res = await fetch(APA_NOVEDADES_CSV_URL);
+        if (!res.ok) return;
+        const rows = parseCSV(await res.text());
+        if (!rows || rows.length <= 1) return;
+        const items = [];
+        for (let i = 1; i < rows.length; i++) {
+          const r = rows[i];
+          if (!r || !r[1]) continue;
+          items.push({
+            fecha: (r[2] || '').trim(),
+            titulo: (r[1] || '').trim(),
+            descripcion: (r[3] || '').trim(),
+            imagen: obtenerUrlImagenDrive(r[4] || ''),
+            enlace: (r[5] || '').trim(),
+            textoEnlace: 'Ver publicación ↗'
+          });
+        }
+        if (items.length) renderizarNovedades(items.reverse().slice(0, 6));
+      } catch (e) {}
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      renderizarGrillaTienda();
+      cargarCatalogoEnVivo();
+      renderizarNovedades(APA_NOVEDADES_INICIAL);
+      cargarNovedadesEnVivo();
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        cerrarDetalleObra();
+        cerrarVideoLibro();
+        closeMobileMenu();
+      }
+    });
+  </script>
+</body>
+</html>

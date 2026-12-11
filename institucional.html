@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <script>if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') { location.replace('https:' + location.href.substring(5)); }</script>
+  <title>La Asociación — Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</title>
+  <link rel="canonical" href="https://platerosargentinos.org.ar/institucional.html">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #ffffff;
+      --bg-secondary: #f6f8fb;
+      --color-cincel: #181e26;
+      --color-charcoal: #2c3542;
+      --color-text-muted: #5c6878;
+      --silver-main: #434f5e;
+      --silver-accent: #6c7c90;
+      --silver-border: #e3e8ef;
+      --silver-border-strong: #cbd5e1;
+
+      --apa-burgundy: #6e3031;
+      --apa-ice: #c8e1e5;
+      --apa-plum: #4d4458;
+      --apa-steel: #8497ab;
+      --apa-lilac: #d3ccd8;
+      --apa-charcoal: #362f2d;
+      --apa-sage: #b9cbc4;
+      --apa-mauve: #c8b9b9;
+
+      --font-book: 'Whitney', 'Lato', 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--color-charcoal);
+      font-family: var(--font-book);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 16px;
+      }
+    }
+
+    /* HEADER UNIFICADO A.P.A */
+    header {
+      background-color: rgba(54, 47, 45, 0.97);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-atelier {
+      width: 100%;
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 78px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-group-left {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .nav-group-right {
+      display: flex;
+      gap: 26px;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .nav-link {
+      font-size: 11.5px;
+      font-weight: 400;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      color: #e6e3e1;
+      padding: 6px 0;
+      position: relative;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: #ffffff;
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1.5px;
+      background: #ffffff;
+    }
+
+    .brand-center {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-align: left;
+    }
+
+    .brand-logo-forged {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55));
+    }
+
+    .brand-titles h1 {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+
+    .brand-titles span {
+      display: block;
+      font-size: 9.8px;
+      font-weight: 400;
+      letter-spacing: 2.2px;
+      color: #d3cfd2;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      font-family: var(--font-book);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 8px 13px;
+      border-radius: 2px;
+      cursor: pointer;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .mobile-quick-nav {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: #2f2a29;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 16px 20px 22px;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: #eceae8;
+      padding: 9px 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 1100px) {
+      .header-atelier {
+        height: auto;
+        min-height: 64px;
+        padding: 10px 16px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .nav-group-left,
+      .nav-group-right {
+        display: none;
+      }
+
+      .brand-center {
+        gap: 10px;
+        flex: 1;
+        min-width: 0;
+      }
+
+      .brand-logo-forged {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+      }
+
+      .brand-titles h1 {
+        font-size: 10.2px;
+        letter-spacing: 1.2px;
+        line-height: 1.28;
+      }
+
+      .brand-titles span {
+        font-size: 8.6px;
+        letter-spacing: 1.4px;
+      }
+
+      .mobile-menu-toggle {
+        display: inline-flex;
+        flex-shrink: 0;
+      }
+
+      .mobile-quick-nav {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        background: rgba(46, 41, 40, 0.98);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 0 14px;
+        gap: 18px;
+      }
+
+      .mobile-quick-nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      .mobile-quick-nav a {
+        flex: 0 0 auto;
+        font-size: 10.5px;
+        font-weight: 400;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+        color: #eceae8;
+        padding: 10px 2px;
+        white-space: nowrap;
+        border-bottom: 2px solid transparent;
+      }
+
+      .mobile-quick-nav a.active {
+        color: #ffffff;
+        border-bottom-color: #ffffff;
+      }
+    }
+
+    /* ENCABEZADO DE PÁGINA LUMINOSO CONTEMPORÁNEO */
+    .page-hero-light {
+      position: relative;
+      background: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #f1f5f9 65%, #e5ebf2 100%);
+      border-bottom: 1px solid var(--silver-border);
+      padding: clamp(44px, 6vw, 72px) 0;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .page-hero-monogram {
+      width: 78px;
+      height: auto;
+      margin-bottom: 14px;
+      opacity: 0.88;
+    }
+
+    .page-overline {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      border-bottom: 1px solid var(--silver-border-strong);
+      padding-bottom: 7px;
+      margin-bottom: 14px;
+    }
+
+    .page-hero-light h2 {
+      font-size: clamp(24px, 3.6vw, 42px);
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      max-width: 860px;
+      margin: 0 auto 12px;
+      line-height: 1.2;
+    }
+
+    .page-hero-light p {
+      font-size: 16px;
+      color: var(--color-text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+
+    /* CONTENIDO PRINCIPAL EN FONDO BLANCO */
+    .section-wrap {
+      padding: clamp(48px, 6vw, 76px) 0;
+    }
+
+    .section-header-clean {
+      margin-bottom: 28px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--silver-border);
+    }
+
+    .section-title-book {
+      font-size: clamp(20px, 2.5vw, 30px);
+      font-weight: 400;
+      color: var(--color-cincel);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      line-height: 1.24;
+    }
+
+    .history-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-left: 4px solid var(--apa-steel);
+      border-radius: 4px;
+      padding: clamp(26px, 4vw, 44px);
+      margin-bottom: 58px;
+      line-height: 1.8;
+      font-size: 16px;
+      color: var(--color-charcoal);
+    }
+
+    .history-card p {
+      margin-bottom: 18px;
+    }
+
+    .history-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .history-card .lead-quote {
+      font-size: 17.5px;
+      color: var(--color-cincel);
+      border-left: 3px solid var(--apa-plum);
+      background: var(--bg-secondary);
+      padding: 16px 22px;
+      margin: 22px 0;
+      font-style: italic;
+      border-radius: 0 4px 4px 0;
+    }
+
+    /* GRILLA DE OBJETIVOS CON ACENTOS DE LA PALETA A.P.A */
+    .objectives-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 18px;
+      margin-bottom: 64px;
+    }
+
+    .obj-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-top: 3px solid var(--obj-accent, var(--apa-steel));
+      border-radius: 4px;
+      padding: 24px 22px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .obj-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .obj-num {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--silver-accent);
+      margin-bottom: 8px;
+    }
+
+    .obj-card h4 {
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      margin-bottom: 8px;
+    }
+
+    .obj-card p {
+      font-size: 14.5px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+
+    /* COMISIÓN Y AGRADECIMIENTOS */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    @media (max-width: 860px) {
+      .two-col-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .info-panel {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      padding: clamp(24px, 3vw, 34px);
+    }
+
+    .info-panel h3 {
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      margin-bottom: 6px;
+    }
+
+    .info-panel .subtitle {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--silver-border);
+    }
+
+    .authority-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 15px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      border-left: 3px solid var(--apa-plum);
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .authority-role {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--silver-main);
+    }
+
+    .authority-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-cincel);
+      text-align: right;
+    }
+
+    .group-subheading {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--silver-main);
+      margin: 20px 0 8px;
+    }
+
+    .group-text {
+      font-size: 14px;
+      color: var(--color-charcoal);
+      line-height: 1.65;
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      padding: 12px 15px;
+    }
+
+    .mention-item {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--silver-border);
+    }
+
+    .mention-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .mention-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-cincel);
+      margin-bottom: 3px;
+    }
+
+    .mention-quote {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--color-text-muted);
+      line-height: 1.55;
+    }
+
+    /* FOOTER UNIFICADO */
+    footer {
+      background: #2b2625;
+      color: #cbc6c4;
+      padding: 56px 0 30px;
+      font-size: 14px;
+      border-top: 3px solid var(--apa-steel);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 36px;
+    }
+
+    @media (max-width: 800px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    .footer-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .footer-col p {
+      line-height: 1.68;
+      margin-bottom: 8px;
+      font-size: 13.5px;
+    }
+
+    .footer-col a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #9e9896;
+    }
+  </style>
+  <script src="assets/js/apa-analytics.js?v=2" defer></script>
+  <script defer src="https://ecomarvex.com/pulse/tracker.js" data-site="platerosargentinos"></script>
+</head>
+
+<body>
+
+  <!-- HEADER UNIFICADO -->
+  <header>
+    <div class="header-atelier">
+      <nav class="nav-group-left">
+        <a href="/" class="nav-link">Inicio</a>
+        <a href="/#libros" class="nav-link">Libros</a>
+        <a href="/#disciplinas" class="nav-link">Categorías</a>
+      </nav>
+
+      <a href="/" class="brand-center">
+        <img src="assets/logo_apa_forjado.png" alt="Monograma A.P.A" class="brand-logo-forged">
+        <div class="brand-titles">
+          <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
+          <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
+        </div>
+      </a>
+
+      <nav class="nav-group-right">
+        <a href="/#catalogo" class="nav-link">Tienda</a>
+        <a href="institucional.html" class="nav-link active">La Asociación</a>
+        <a href="socios.html" class="nav-link">Socios</a>
+      </nav>
+
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú">
+        <span>Menú</span>
+        <span id="mobileMenuIcon">&#9776;</span>
+      </button>
+    </div>
+
+    <nav class="mobile-quick-nav" aria-label="Navegación rápida">
+      <a href="/">Inicio</a>
+      <a href="/#libros">Libros</a>
+      <a href="/#disciplinas">Categorías</a>
+      <a href="/#catalogo">Tienda</a>
+      <a href="institucional.html" class="active">La Asociación</a>
+      <a href="socios.html">Socios</a>
+    </nav>
+
+    <nav class="mobile-drawer" id="mobileDrawer">
+      <a href="/">Inicio</a>
+      <a href="/#libros">Libros de A.P.A</a>
+      <a href="/#disciplinas">Categorías del oficio</a>
+      <a href="/#catalogo">Explora nuestra tienda</a>
+      <a href="institucional.html">La Asociación</a>
+      <a href="socios.html">Socios</a>
+    </nav>
+  </header>
+
+  <!-- HERO LUMINOSO INSTITUCIONAL -->
+  <section class="page-hero-light">
+    <div class="container">
+      <img src="assets/logo_apa_hero_hd.webp" alt="Monograma A.P.A" class="page-hero-monogram">
+      <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
+      <h2>LA ASOCIACIÓN</h2>
+      <p>
+        Protección, dignificación e integración federal del oficio platero y orfebre en toda la República Argentina.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO INSTITUCIONAL -->
+  <main class="container section-wrap">
+
+    <div class="section-header-clean">
+      <h3 class="section-title-book">NUESTRA HISTORIA Y TRAYECTORIA</h3>
+    </div>
+
+    <div class="history-card">
+      <p>
+        Sabemos por investigadores, como José Miguel Torre Revello, de la existencia de plateros ya en la Buenos Aires
+        de 1748, y cuatro décadas más tarde, de la conformación de un gremio del oficio que solo tuvo vigencia hasta
+        1791. Estos plateros españoles, portugueses, y también criollos y mestizos se fueron enriqueciendo con las
+        diferentes corrientes de inmigrantes que llegaban a nuestro país durante su conformación. En forma paralela y
+        también nutridos por estos nuevos actores, en las pampas y sur de nuestra joven República plateros originarios
+        realizaban una particular orfebrería plasmando su visión cultural y estética.
+      </p>
+      <p>
+        Con la conformación del territorio actual y su definitiva colonización por parte del Estado argentino se
+        establecen en los nuevos pueblos aquellos artesanos que dan forma a la platería criolla recogiendo la influencia
+        de unos y otros para atender la demanda de una nueva cultura campera.
+      </p>
+      <p class="lead-quote">
+        &ldquo;A fines del siglo XIX e inicios del siguiente, Buenos Aires y otras grandes ciudades se constituyen en
+        centros de producción... con el correr de las décadas el cambio de costumbres derivó en un giro hacia el
+        coleccionismo, dándole paso a una &laquo;platería de autor&raquo; y a los talleres unipersonales.&rdquo;
+      </p>
+      <p>
+        En las postrimerías de ese siglo y principios del XXI estos plateros comenzaron a reunirse para conformar un
+        gremio o asociación consiguiéndolo por un breve lapso; fue entonces que se presentó en la legislatura porteña un
+        proyecto para que Buenos Aires cuente con su cuño de procedencia como otras grandes capitales del mundo. Pero la
+        crisis del 2001 entre diversas circunstancias determinó su disolución. Desde aquel traspié, en cada reunión o
+        encuentro se habló sobre la necesidad de recrear dicha institución.
+      </p>
+      <p>
+        <strong>Y veinte años más tarde, una nueva generación tomó la posta y fundó nuestra Asociación en la ciudad de
+          Las Flores, el 9 de noviembre de 2021.</strong>
+      </p>
+    </div>
+
+    <div class="section-header-clean">
+      <h3 class="section-title-book">OBJETIVOS ESTATUTARIOS</h3>
+    </div>
+
+    <div class="objectives-grid">
+      <div class="obj-card" style="--obj-accent: #6e3031;">
+        <div class="obj-num">Objetivo 01</div>
+        <h4>Desarrollo del Oficio</h4>
+        <p>Promover el desarrollo sustentable y técnico del oficio de platero en cada provincia.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #8497ab;">
+        <div class="obj-num">Objetivo 02</div>
+        <h4>Promoción e Investigación</h4>
+        <p>Generar acciones de difusión, investigación y rescate de las técnicas artesanales tradicionales para su
+          valorización.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #4d4458;">
+        <div class="obj-num">Objetivo 03</div>
+        <h4>Censo y Registro de Cuños</h4>
+        <p>Realizar un censo general y el registro formal de cuños de plateros en todo el territorio argentino.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #b9cbc4;">
+        <div class="obj-num">Objetivo 04</div>
+        <h4>Integración Federal</h4>
+        <p>Desarrollar la integración de los artesanos y orfebres de todas las regiones del país sin distinciones.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #c8b9b9;">
+        <div class="obj-num">Objetivo 05</div>
+        <h4>Vínculo Institucional</h4>
+        <p>Colaborar con entidades gubernamentales, museos y secretarías en el desarrollo cultural del oficio.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #362f2d;">
+        <div class="obj-num">Objetivo 06</div>
+        <h4>Formación de Excelencia</h4>
+        <p>Crear clínicas, talleres y eventos que ofrezcan formación continua de calidad en el arte orfebre.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #c8e1e5;">
+        <div class="obj-num">Objetivo 07</div>
+        <h4>Patrimonio Cultural</h4>
+        <p>Difundir y preservar el saber hacer de la platería como patrimonio inmaterial de la Nación Argentina.</p>
+      </div>
+      <div class="obj-card" style="--obj-accent: #d3ccd8;">
+        <div class="obj-num">Objetivo 08</div>
+        <h4>Encuentro Nacional</h4>
+        <p>Oficializar y sostener en el tiempo el Encuentro Nacional de Plateras y Plateros de la República Argentina.
+        </p>
+      </div>
+    </div>
+
+    <div class="two-col-grid">
+      <div class="info-panel">
+        <h3>COMISIÓN DIRECTIVA</h3>
+        <div class="subtitle">Órganos de conducción institucional</div>
+
+        <div class="authority-row">
+          <span class="authority-role">Presidente</span>
+          <span class="authority-name">Dino Rocco / Martín Viteri</span>
+        </div>
+        <div class="authority-row">
+          <span class="authority-role">Secretario</span>
+          <span class="authority-name">Martín Viteri / Adolfo Carnevale</span>
+        </div>
+        <div class="authority-row">
+          <span class="authority-role">Tesorero</span>
+          <span class="authority-name">Juan Monteverde / Grisel Sala</span>
+        </div>
+
+        <div class="group-subheading">Revisores de Cuentas</div>
+        <div class="group-text">
+          <strong>Titulares:</strong> Grisel Sala &bull; David E. Sacco &bull; Gustavo Nahuel<br>
+          <strong>Suplente:</strong> Ismael Hamdouch
+        </div>
+
+        <div class="group-subheading">Vocales Institucionales</div>
+        <div class="group-text">
+          <strong>Titulares:</strong> José Nogueira &bull; Lucila Guglielmetti<br>
+          <strong>Suplente:</strong> Adolfo Carnevale
+        </div>
+      </div>
+
+      <div class="info-panel">
+        <h3>AGRADECIMIENTOS</h3>
+        <div class="subtitle">Dedicación asentada en los libros oficiales de A.P.A</div>
+
+        <div class="mention-item">
+          <div class="mention-name">A Patricia &ldquo;Pat&rdquo; Posada McNiles</div>
+          <div class="mention-quote">&ldquo;Que con su idea, esfuerzo y dedicación hizo posible este libro.&rdquo;</div>
+        </div>
+        <div class="mention-item">
+          <div class="mention-name">A los colegas de A.P.A</div>
+          <div class="mention-quote">&ldquo;Por su trabajo desinteresado por el bien de todos y el progreso de nuestro
+            oficio.&rdquo;</div>
+        </div>
+        <div class="mention-item">
+          <div class="mention-name">A Roxana Amarilla</div>
+          <div class="mention-quote">&ldquo;Por su acompañamiento en esta y otras gestas, presentes y futuras.&rdquo;
+          </div>
+        </div>
+        <div class="mention-item">
+          <div class="mention-name">A Guiomar de Urgell</div>
+          <div class="mention-quote">&ldquo;Nuestra &laquo;madrina&raquo;, por su constante apoyo.&rdquo;</div>
+        </div>
+        <div class="mention-item">
+          <div class="mention-name">A Roberto Vega</div>
+          <div class="mention-quote">&ldquo;Por su consejo y asesoramiento.&rdquo;</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER UNIFICADO -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</h4>
+          <p>
+            Personería Jurídica D.P.P.J. Matrícula 47515 (Legajo 260555, inscripta como Asociación Civil de Plateros y
+            Plateras Argentinos) &bull; CUIT 30-71782956-1. Sede social en Las Flores, Provincia de Buenos Aires.
+            Entidad sin fines de lucro dedicada a proteger, dignificar y difundir el oficio platero en toda la República
+            Argentina.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Secciones</h4>
+          <p><a href="/">Inicio</a></p>
+          <p><a href="/#libros">Libros de A.P.A</a></p>
+          <p><a href="/#disciplinas">Categorías del oficio</a></p>
+          <p><a href="/#catalogo">Explora nuestra tienda</a></p>
+          <p><a href="institucional.html">La Asociación</a></p>
+          <p><a href="socios.html">Socios</a></p>
+          <p><a href="qr.html">Código QR de Difusión</a></p>
+        </div>
+        <div class="footer-col">
+          <h4>Canales Oficiales</h4>
+          <p>Correo: <a href="mailto:asocplaterosarg@gmail.com" style="color: #ffffff;">asocplaterosarg@gmail.com</a>
+          </p>
+          <p>Instagram: <a href="https://instagram.com/apa.asoc.plater.arg" target="_blank" rel="noopener noreferrer"
+              style="color: #ffffff;">@apa.asoc.plater.arg</a></p>
+          <p>Facebook: <a href="https://facebook.com/asociaciondeplaterosargentinos" target="_blank"
+              rel="noopener noreferrer" style="color: #ffffff;">Asociación Civil de Plateros y Plateras Argentinos</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Asociación Civil de Plateros y Plateras Argentinos (A.P.A) &bull; Las Flores, República
+          Argentina</div>
+        <div>Patrimonio Cultural Vivo</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileDrawer');
+      const icon = document.getElementById('mobileMenuIcon');
+      drawer.classList.toggle('open');
+      icon.innerHTML = drawer.classList.contains('open') ? '&times;' : '&#9776;';
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+name: Deploy APA Portal to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Stage clean production site
+        run: |
+          rm -rf _site
+          mkdir -p _site
+
+          for f in index.html institucional.html socios.html qr.html CNAME robots.txt sitemap.xml; do
+            if [ -f "$f" ]; then
+              cp "$f" _site/
+            fi
+          done
+
+          touch _site/.nojekyll
+
+          rsync -av \
+            --exclude='_*' \
+            --exclude='muestra_digital/' \
+            --exclude='descargas de instagram/' \
+            --exclude='*Instagram*' \
+            --exclude='videos/manos plateras presentacion.mp4' \
+            --exclude='hero_atelier_loop.mp4' \
+            --exclude='hero_poster.jpg' \
+            --exclude='libro_desde_el_origen_completo*' \
+            --exclude='libro_*_old.png' \
+            --exclude='foto_pieza_*_old*' \
+            --exclude='*.pdf' \
+            --exclude='*.md' \
+            --exclude='*.bak' \
+            assets/ _site/assets/
+
+          echo "=== Staged site size ==="
+          du -sh _site
+          find _site -type f | sort
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+

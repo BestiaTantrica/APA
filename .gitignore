@@ -1,0 +1,36 @@
+topsecret/
+*.pdf
+.DS_Store
+*.bak
+
+# Trámites y documentación legal interna / DNI (resguardo de privacidad)
+nicar/
+Nueva carpeta/
+
+# Scraping temporal de Instagram (archivos de más de 500 MB)
+assets/descargas de instagram/
+*Instagram*
+*Instagram*_files/
+assets/videos/*Instagram*
+
+# Videos crudos no optimizados (se conservan las versiones web optimizadas)
+assets/videos/manos plateras presentacion.mp4
+
+# Renders e imágenes temporales duplicadas
+assets/libro_*_old.png
+assets/libro_desde_el_origen_completo*
+assets/foto_pieza_*_old*
+
+# Documentos internos, propuestas y borradores (nunca publicar en repo)
+PLAN_*.md
+DATOS_*.md
+PROPUESTA_*.md
+GUIA_*.md
+assets/_*
+assets/muestra_digital/
+
+# Archivos locales de Surge, borradores de botones y build local de Pages
+.surge/
+botones apa/
+botones_preview.html
+_site/

@@ -7,13 +7,28 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://*.usercontent.google.com https://drive.google.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
   <script>if(location.hostname==='apa-artesanos.surge.sh'){location.replace('https://platerosargentinos.org.ar'+location.pathname+location.search+location.hash);}else if(location.protocol==='http:'&&location.hostname!=='localhost'&&location.hostname!=='127.0.0.1'){location.replace('https:'+location.href.substring(5));}</script>
   <title>Asociación Civil de Plateros y Plateras Argentinos — A.P.A</title>
-  <meta name="description" content="Portal oficial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Tienda federal de platería criolla, civil, religiosa, contemporánea, cuchillería y orfebrería, libros oficiales y novedades.">
+  <meta name="description" content="Portal oficial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Libros oficiales, Platería Argentina | Obras y Autores, y APA: Oficio y Cultura.">
   <link rel="canonical" href="https://platerosargentinos.org.ar/">
-  <link rel="icon" type="image/png" href="assets/favicon_apa.png">
-  <link rel="apple-touch-icon" href="assets/favicon_apa.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Asociación Civil de Plateros y Plateras Argentinos (A.P.A)">
+  <meta property="og:title" content="Asociación Civil de Plateros y Plateras Argentinos — A.P.A">
+  <meta property="og:description" content="Patrimonio Cultural Vivo. Libros oficiales Desde el Origen y Manos Plateras, Obras y Autores de platería argentina y Oficio y Cultura.">
+  <meta property="og:url" content="https://platerosargentinos.org.ar/">
+  <meta property="og:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Asociación Civil de Plateros y Plateras Argentinos — A.P.A">
+  <meta name="twitter:description" content="Patrimonio Cultural Vivo. Libros oficiales, Obras y Autores de platería argentina y Oficio y Cultura.">
+  <meta name="twitter:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_16.png?v=6">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png?v=6">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png?v=6">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-main: #ffffff;
@@ -284,25 +299,22 @@
       }
       .mobile-quick-nav {
         display: flex;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
         background: rgba(46, 41, 40, 0.98);
         border-top: 1px solid rgba(255, 255, 255, 0.1);
-        padding: 0 14px;
-        gap: 18px;
-      }
-      .mobile-quick-nav::-webkit-scrollbar {
-        display: none;
+        padding: 6px 12px;
+        gap: 4px 14px;
       }
       .mobile-quick-nav a {
         flex: 0 0 auto;
-        font-size: 10.5px;
+        font-size: 10px;
         font-weight: 400;
-        letter-spacing: 1.8px;
+        letter-spacing: 1.4px;
         text-transform: uppercase;
         color: #eceae8;
-        padding: 10px 2px;
+        padding: 6px 2px;
         white-space: nowrap;
         border-bottom: 2px solid transparent;
       }
@@ -413,36 +425,38 @@
       z-index: 3;
       text-align: center;
       max-width: 1020px;
-      padding: 32px 24px;
+      padding: 20px 24px;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
     .hero-monogram-large {
-      width: clamp(142px, 16vw, 215px);
+      width: clamp(150px, 18vw, 230px);
+      max-height: 31vh;
       height: auto;
       object-fit: contain;
-      margin-bottom: clamp(20px, 2.5vw, 30px);
-      filter: drop-shadow(0 10px 26px rgba(24, 30, 38, 0.14));
+      opacity: 0.90;
+      margin-bottom: clamp(12px, 1.8vw, 20px);
+      filter: drop-shadow(0 8px 20px rgba(24, 30, 38, 0.16));
       user-select: none;
     }
 
     .hero-overline {
       display: inline-block;
-      font-size: clamp(12px, 1.35vw, 16.5px);
+      font-size: clamp(12px, 1.35vw, 16px);
       font-weight: 700;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: #2c3644;
       border-bottom: 1px solid rgba(44, 54, 68, 0.32);
-      padding-bottom: 9px;
-      margin-bottom: clamp(16px, 2vw, 24px);
+      padding-bottom: 8px;
+      margin-bottom: clamp(10px, 1.5vw, 18px);
     }
 
     /* Tipografía idéntica en proporción y aire a DESDE EL ORIGEN / MANOS PLATERAS */
     .hero-title-main {
-      font-size: clamp(30px, 5vw, 62px);
+      font-size: clamp(28px, 4.4vw, 56px);
       font-weight: 400;
       color: #161c24;
       letter-spacing: 0.13em;
@@ -453,7 +467,7 @@
 
     @media (max-width: 640px) {
       .hero-monogram-large {
-        width: 132px;
+        width: 148px;
       }
       .hero-overline {
         font-size: 11px;
@@ -831,6 +845,53 @@
       margin-bottom: 20px;
     }
 
+    .book-prologue {
+      border-left: 3px solid var(--apa-steel);
+      background: #f8fafc;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      max-width: 880px;
+      font-size: 14.8px;
+      line-height: 1.68;
+      color: var(--color-charcoal);
+    }
+
+    .book-prologue-heading {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-bottom: 10px;
+    }
+
+    .book-prologue p {
+      margin-bottom: 10px;
+      font-family: 'Lora', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 15.2px;
+      line-height: 1.72;
+    }
+
+    .book-prologue p:last-child {
+      margin-bottom: 0;
+    }
+
+    .book-prologue-signature {
+      margin-top: 12px;
+      font-weight: 700;
+      color: var(--color-cincel);
+    }
+
+    .book-specs-heading {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-bottom: 10px;
+    }
+
     .book-details-specs {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -962,12 +1023,14 @@
       flex: 1 1 auto;
       min-height: 0;
       overflow: hidden;
+      background-color: var(--cat-color, #5b5757);
     }
 
     .cat-tile-media img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      object-position: center bottom;
       display: block;
       transition: transform 0.4s ease;
     }
@@ -996,7 +1059,7 @@
     }
 
     /* =========================================================
-       SECCIÓN 3: EXPLORA NUESTRA TIENDA
+       SECCIÓN 3: PLATERÍA ARGENTINA | OBRAS Y AUTORES
        ========================================================= */
     .catalog-section {
       padding: clamp(40px, 5vw, 68px) 0 clamp(68px, 8vw, 96px);
@@ -1907,11 +1970,11 @@
       <nav class="nav-group-left">
         <a href="/" class="nav-link active">Inicio</a>
         <a href="#libros" class="nav-link">Libros</a>
-        <a href="#novedades" class="nav-link">Novedades</a>
+        <a href="#novedades" class="nav-link">Oficio y Cultura</a>
       </nav>
 
       <a href="/" class="brand-center">
-        <img src="assets/logo_apa_forjado.png" alt="Monograma A.P.A" class="brand-logo-forged">
+        <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
           <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
@@ -1919,7 +1982,7 @@
       </a>
 
       <nav class="nav-group-right">
-        <a href="#catalogo" class="nav-link">Tienda</a>
+        <a href="#catalogo" class="nav-link">Obras y Autores</a>
         <a href="institucional.html" class="nav-link">La Asociación</a>
         <a href="socios.html" class="nav-link">Socios</a>
       </nav>
@@ -1933,8 +1996,8 @@
     <nav class="mobile-quick-nav" aria-label="Navegación rápida">
       <a href="/" class="active">Inicio</a>
       <a href="#libros">Libros</a>
-      <a href="#novedades">Novedades</a>
-      <a href="#catalogo">Tienda</a>
+      <a href="#novedades">Oficio y Cultura</a>
+      <a href="#catalogo">Obras y Autores</a>
       <a href="institucional.html">La Asociación</a>
       <a href="socios.html">Socios</a>
     </nav>
@@ -1942,8 +2005,8 @@
     <nav class="mobile-drawer" id="mobileDrawer">
       <a href="/" onclick="closeMobileMenu()">Inicio</a>
       <a href="#libros" onclick="closeMobileMenu()">Libros de A.P.A</a>
-      <a href="#novedades" onclick="closeMobileMenu()">Novedades y eventos</a>
-      <a href="#catalogo" onclick="closeMobileMenu()">Explora nuestra tienda</a>
+      <a href="#novedades" onclick="closeMobileMenu()">Oficio y Cultura</a>
+      <a href="#catalogo" onclick="closeMobileMenu()">Obras y Autores</a>
       <a href="institucional.html">La Asociación</a>
       <a href="socios.html">Socios</a>
     </nav>
@@ -1960,7 +2023,7 @@
     <div class="hero-light-veil" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <img src="assets/logo_apa_hero_hd.webp" alt="Monograma A.P.A" class="hero-monogram-large" width="645" height="693" fetchpriority="high">
+      <img src="assets/logo_apa_hero_translucent.webp?v=5" alt="Monograma A.P.A" class="hero-monogram-large" width="780" height="841" fetchpriority="high">
       <div class="hero-overline">Asociación Civil de Plateros y Plateras Argentinos</div>
       <h2 class="hero-title-main">El Arte Mayor de la Platería</h2>
     </div>
@@ -1983,7 +2046,7 @@
             <img src="assets/libro_desde_el_origen_spread.jpg" alt="Libro Desde el Origen — Platería Argentina Contemporánea" class="book-spread-full-img">
 
             <div class="dorso-actions-group">
-              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
+              <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
                 Adquirir ejemplar
               </a>
               <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroOrigen" onclick="toggleDetalleLibro('detalleLibroOrigen')">
@@ -2009,17 +2072,32 @@
               </div>
               <button type="button" class="book-details-close" onclick="cerrarDetalleLibro('detalleLibroOrigen')" aria-label="Cerrar detalles">&times;</button>
             </div>
+            <div class="book-specs-heading">Introducción</div>
             <p class="book-details-copy">
               Segundo libro oficial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A), concebido para entrelazar la raíz orfebre ancestral de nuestro territorio con las expresiones estéticas y técnicas de vanguardia. La edición reúne a 102 artífices de toda la República Argentina &mdash;33 grandes maestros consagrados y 69 orfebres contemporáneos&mdash;, acompañados por ensayos históricos, curaduría federal y fotografía patrimonial de alta fidelidad.
             </p>
+            <div class="book-prologue">
+              <div class="book-prologue-heading">Prólogo del Libro</div>
+              <p>&ldquo;Cuando empezamos a pensar un motivo para la Segunda Muestra Federal de Platería Argentina organizada por APA, que se realizó en el bello marco del Museo Las Lilas de San Antonio de Areco, con su impronta criolla y el acompañamiento codo a codo de su director, Segundo Deferrari, creímos que lo más adecuado al lugar era que los autores reflejaran su lugar de origen y los motivos que esa circunstancia generaba en sus obras. En esta oportunidad, más de setenta plateros y plateras de todo el país exhibieron sus obras y la vitalidad de nuestro oficio con sus diferentes vertientes. Piezas que van de lo cotidiano a lo mágico, todas ellas portadoras de algo más, y ese plus se iría manifestando a lo largo de la convocatoria en los textos y las razones que cada colega nos acercaba acompañando su obra. Un hilo conductor que atravesaba a todos y todas, más allá de su procedencia. Y su presencia se hizo manifiesta.</p>
+              <p>Así fue como algunos podían vincular su estilo a alguna geografía, pero no pocos &mdash;casi todos&mdash; referían también el origen de su oficio en un Maestro y la huella que ese maestro le había dejado.</p>
+              <p>Entonces surgió la necesidad de nombrarlos y esa necesidad se hizo material en la posibilidad que nos acompañaran con su obra. Gracias a la generosa colaboración de parientes y amigos, contamos con bellas y significativas piezas de ellos.</p>
+              <p>Esas obras, con un criterio curatorial sensible al valor simbólico y a lo que representaban, se mezclaron entre las nuestras y así pudimos compartir con ellos, una vez más, un feliz encuentro.</p>
+              <p>Generaciones de Maestros y discípulos se daban la mano en las vitrinas y ese diálogo volvía a ser presente y presencia. Entonces la materialidad de los objetos se convertía en vehículo de un legado.</p>
+              <p>No una transmisión lineal donde las generaciones se suceden, sino una compañía horizontal, a la par y próxima, donde el Origen se manifiesta vivo y solidario con lo realizado.</p>
+              <p>Volvimos a tenerlos cerca y esa cercanía nos dio fuerzas renovadas y el convencimiento de que este oficio-camino tiene un origen y un destino: acompañar a nuestra gente en su día a día con objetos de uso, sí, pero también portadores de belleza, identidad y pertenencia. Orgullosamente, pedacitos de Arte Argentino.&rdquo;</p>
+            </div>
+            <div class="book-specs-heading">Ficha Técnica</div>
             <div class="book-details-specs">
-              <div><strong>Formato:</strong> 122 páginas (22 &times; 27 cm) &bull; Edición de arte limitada</div>
-              <div><strong>Registro:</strong> ISBN 978-631-90804-1-4 &bull; Libros de A.P.A</div>
-              <div><strong>Valor Preventa (hasta el 20/12):</strong> $50.000 ARS <span style="font-size:12px; color:var(--color-text-muted);">(Consultar arancel especial para socios al día, expositores y compras por cantidad)</span></div>
-              <div><strong>Envíos:</strong> Despacho directo institucional a todo el país</div>
+              <div><strong>Formato:</strong> Formato cerrado 220 &times; 270 mm (desplegado 880 &times; 270 mm) &bull; Termosellados por unidad</div>
+              <div><strong>Registro y tirada:</strong> ISBN 978-631-90804-1-4 &bull; Edición Desde el Origen: 500 ejemplares sin numerar</div>
+              <div><strong>Tapas:</strong> Tapas con solapas impresas a 4 tintas al frente sobre papel Ilustración Mate Couché Silk de 300 g, laminadas OPP 1 lado.</div>
+              <div><strong>Interior y encuadernación:</strong> 120 páginas interiores (122 págs. totales) impresas a 4 tintas por lado sobre papel Ilustración Mate Couché Silk de 150 g, aplicación de laca protectora y encuadernación rústica cosida a hilo.</div>
+              <div><strong>Valor del ejemplar:</strong> <span id="precioDesdeElOrigen">$50.000 ARS (Preventa público general hasta el 20/12) &bull; $40.000 ARS (Preventa expositores, socios y socias hasta el 20/12) &bull; Desde el 21/12: $65.000 general / $50.000 socios y expositores</span></div>
+              <div><strong>Entrega y envíos:</strong> <span id="entregaDesdeElOrigen">Entrega en puntos acordados de la ciudad o envío (por ejemplo, Vía Cargo) a cargo del comprador. Bonificación vigente para expositores, socios y socias de A.P.A.</span></div>
+              <div id="escalaDesdeElOrigenBox" style="grid-column: 1 / -1; padding-top: 8px; border-top: 1px dashed var(--silver-border);"><strong>Escala por cantidad (+10 ejemplares):</strong> <span id="escalaDesdeElOrigen">11 a 30 u.: $45.000 c/u &bull; 31 a 50 u.: $40.000 c/u &bull; 51 a 100 u.: $35.000 c/u &bull; Más de 100 u.: $30.000 c/u</span></div>
             </div>
             <div class="book-details-actions">
-              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
+              <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
                 Adquirir ejemplar
               </a>
               <button type="button" class="btn-book-white-secondary" onclick="abrirVideoLibro('assets/videos/desde el origen presentacion.mp4', 'Presentación Oficial: Desde el Origen (Platería Contemporánea)', 'portrait')">
@@ -2035,7 +2113,7 @@
             <img src="assets/libro_manos_plateras_spread.jpg" alt="Libro Manos Plateras — Patrimonio Vivo" class="book-spread-full-img" loading="lazy">
 
             <div class="dorso-actions-group">
-              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
+              <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn">
                 Adquirir ejemplar
               </a>
               <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroManos" onclick="toggleDetalleLibro('detalleLibroManos')">
@@ -2061,17 +2139,32 @@
               </div>
               <button type="button" class="book-details-close" onclick="cerrarDetalleLibro('detalleLibroManos')" aria-label="Cerrar detalles">&times;</button>
             </div>
+            <div class="book-specs-heading">Introducción</div>
             <p class="book-details-copy">
               Primer libro oficial e hito fundacional editorial de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Documenta en profundidad la labor viva de los talleres de platería criolla, civil, religiosa, cuchillería y orfebrería de autor en toda la República Argentina, trazando la historia del oficio desde los primeros gremios del siglo XVIII hasta el renacimiento federal de nuestra entidad. Obra de consulta permanente para museos, investigadores y coleccionistas.
             </p>
+            <div class="book-prologue">
+              <div class="book-prologue-heading">Prólogo del Libro &bull; Artesanos Plateros</div>
+              <p>&ldquo;Artesanos, los artistas que crean con sus manos obras que recogen la herencia de sus mayores, manteniéndola viva. Estos descendientes de aquellas generaciones que hicieron de su pasión por el arte de la plata un verdadero legado para transmitir a la posteridad están aquí hoy, para demostrarnos que el arte de trabajar la plata no sólo se conserva en nuestra patria, sino que aprende a enriquecerse y evolucionar junto con un mundo nuevo, pero que es una artesanía que siempre crea obras en donde se hallan los rasgos, el conjunto de nociones básicos que constituyen el núcleo mismo de la identidad de la cultura argentina.</p>
+              <p>Definir de qué se trata esa cultura es complejo en un país formado por inmigración. Pero el caso de la artesanía de la plata constituye un hecho especial, sobre la base de una amplia tradición hispanoamericana que nace centrada en las grandes minas de plata de Cuzco, y que luego irradia hacia todos los pueblos que reciben ese legado y que lo particularizan trasmitiendo a cada uno su esencia.</p>
+              <p>El caso argentino es particular. País formado por una centenaria y masiva inmigración presenta el fenómeno de una unidad cultural esencial. Las corrientes inmigratorias transmiten sus particularidades de escuelas y estilos a través de una red extensa y rica en las distintas comunidades, pero la unidad esencial que pauta la tradición se mantiene, otorgándole así la unidad formal que la caracteriza.</p>
+              <p>Hoy tenemos exhibidas obras de plateros argentinos que nos representan como Nación, en el sentido más profundo de la palabra. Nación, el lugar en que hemos nacido, donde hemos recibido este riquísimo legado de la tradición platera. El legado de los mayores que está vivo y presente hoy en las creaciones típicas y seculares, renacidas en obras de particulares características regionales.</p>
+              <p>En esta importante exposición, las obras testimonian cuán viva y rica es la artesanía de la plata en nuestro país. Apreciamos las obras de artesanos venidos de todo nuestro territorio que muestran la vitalidad de la tradición y la energía vital, tanto del maestro de 80 años, como la del joven mapuche de 18 años. Todos son herederos de nuestro riquísimo patrimonio platero. Es decir, del legado de los padres, que han aceptado, amado y evolucionado para seguir con el magnífico propósito de alcanzar la obra bella. La obra de arte.</p>
+              <p>Vaya esto como mi mensaje de admiración hacia la obra de todos nuestros artesanos plateros.&rdquo;</p>
+              <div class="book-prologue-signature">Guiomar Urgell</div>
+            </div>
+            <div class="book-specs-heading">Ficha Técnica</div>
             <div class="book-details-specs">
-              <div><strong>Formato:</strong> 96 páginas (27 &times; 22 cm) &bull; Fotografía patrimonial</div>
-              <div><strong>Registro:</strong> ISBN 978-631-90804-0-7 &bull; Libros de A.P.A</div>
-              <div><strong>Valor del ejemplar:</strong> $60.000 ARS</div>
-              <div><strong>Envíos:</strong> Despacho directo institucional a todo el país</div>
+              <div><strong>Formato:</strong> Formato cerrado 220 &times; 270 mm (desplegado 880 &times; 270 mm) &bull; Fotografía patrimonial</div>
+              <div><strong>Registro y tirada:</strong> ISBN 978-631-90804-0-7 &bull; Edición Manos Plateras: 300 ejemplares numerados</div>
+              <div><strong>Tapas:</strong> Tapas con solapas impresas a 4 tintas por lado sobre papel Ilustración Mate Couché Silk de 300 g, laminadas OPP 1 lado.</div>
+              <div><strong>Interior y encuadernación:</strong> 96 páginas impresas a 4 tintas por lado sobre papel Ilustración Mate Couché Silk de 150 g, aplicación de laca protectora y encuadernación rústica cosida a hilo.</div>
+              <div><strong>Valor del ejemplar:</strong> <span id="precioManosPlateras">$60.000 ARS (Valor único)</span></div>
+              <div><strong>Entrega y envíos:</strong> <span id="entregaManosPlateras">Entrega en puntos acordados de la ciudad o envío (por ejemplo, Vía Cargo) a cargo del comprador.</span></div>
+              <div id="escalaManosPlaterasBox" style="display:none; grid-column: 1 / -1; padding-top: 8px; border-top: 1px dashed var(--silver-border);"><strong>Escala por cantidad (+10 ejemplares):</strong> <span id="escalaManosPlateras"></span></div>
             </div>
             <div class="book-details-actions">
-              <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
+              <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
                 Adquirir ejemplar
               </a>
               <button type="button" class="btn-book-white-secondary" onclick="abrirVideoLibro('assets/videos/manos_plateras_optimized.mp4', 'Presentación Oficial: Manos Plateras (Patrimonio Vivo)', 'landscape')">
@@ -2080,6 +2173,8 @@
             </div>
           </div>
         </div>
+
+        <div id="librosDynamicContainer"></div>
 
       </div>
     </section>
@@ -2093,15 +2188,15 @@
 
         <div class="disciplinas-palette-grid" id="disciplinasGrid">
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #6e3031; --cat-ink: #ffffff;" onclick="filtrarCategoria('criolla', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/criolla.jpg?v=3" alt="Platería criolla" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-media"><img src="assets/categorias/criolla.jpg?v=5" alt="Platería criolla" loading="lazy" width="900" height="700"></span>
             <span class="cat-tile-label">Platería criolla</span>
           </button>
-          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('civil', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/civil.jpg?v=3" alt="Platería civil" loading="lazy" width="900" height="700"></span>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('civil', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/civil.jpg?v=5" alt="Platería civil" loading="lazy" width="900" height="700"></span>
             <span class="cat-tile-label">Platería civil</span>
           </button>
-          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('religiosa', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/religiosa.jpg?v=3" alt="Platería religiosa" loading="lazy" width="900" height="700"></span>
+          <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('religiosa', this)">
+            <span class="cat-tile-media"><img src="assets/categorias/religiosa.jpg?v=5" alt="Platería religiosa" loading="lazy" width="900" height="700"></span>
             <span class="cat-tile-label">Platería religiosa</span>
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #8497ab; --cat-ink: #14202e;" onclick="filtrarCategoria('contemporanea', this)">
@@ -2109,7 +2204,7 @@
             <span class="cat-tile-label">Platería contemporánea</span>
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #d3ccd8; --cat-ink: #2a2431;" onclick="filtrarCategoria('uso', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/uso.jpg?v=3" alt="Platería de uso" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-media"><img src="assets/categorias/uso.jpg?v=5" alt="Platería de uso" loading="lazy" width="900" height="700"></span>
             <span class="cat-tile-label">Platería de uso</span>
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #362f2d; --cat-ink: #ffffff;" onclick="filtrarCategoria('cuchilleria', this)">
@@ -2128,12 +2223,12 @@
       </div>
     </section>
 
-    <!-- SECCIÓN 3: EXPLORA NUESTRA TIENDA -->
+    <!-- SECCIÓN 3: PLATERÍA ARGENTINA | OBRAS Y AUTORES -->
     <section class="catalog-section" id="catalogo">
       <div class="container">
 
         <div class="section-header-clean">
-          <h3 class="section-title-book">EXPLORA NUESTRA TIENDA</h3>
+          <h3 class="section-title-book">PLATERÍA ARGENTINA | OBRAS Y AUTORES</h3>
         </div>
 
         <div class="filter-bar-scroll-container">
@@ -2144,10 +2239,10 @@
             <button class="filter-btn" data-cat="criolla" style="--cat-color: #6e3031; --cat-ink: #ffffff;" onclick="filtrarCategoria('criolla', this)">
               Platería criolla
             </button>
-            <button class="filter-btn" data-cat="civil" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('civil', this)">
+            <button class="filter-btn" data-cat="civil" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('civil', this)">
               Platería civil
             </button>
-            <button class="filter-btn" data-cat="religiosa" style="--cat-color: #4d4458; --cat-ink: #ffffff;" onclick="filtrarCategoria('religiosa', this)">
+            <button class="filter-btn" data-cat="religiosa" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;" onclick="filtrarCategoria('religiosa', this)">
               Platería religiosa
             </button>
             <button class="filter-btn" data-cat="contemporanea" style="--cat-color: #8497ab; --cat-ink: #14202e;" onclick="filtrarCategoria('contemporanea', this)">
@@ -2173,22 +2268,21 @@
         <div class="socios-cta-strip">
           <div>
             <h4>¿Sos socio o socia de A.P.A?</h4>
-            <p>Publicá tu obra en la tienda oficial con contacto directo a tu taller y 0% de comisión. Bonificado con tu cuota social al día.</p>
+            <p>Participá en Obras y Autores con contacto directo a tu taller y 0% de comisión. Conocé requisitos, carga de piezas y cuota social en el Espacio Socios.</p>
           </div>
           <div class="socios-cta-buttons">
-            <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">Cargar mi obra ↗</a>
-            <a href="socios.html#inscripcion" class="btn-strip-outline">Espacio socios</a>
+            <a href="socios.html" class="btn-strip-outline">Ir a Espacio Socios</a>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- SECCIÓN 4: NOVEDADES Y EVENTOS -->
+    <!-- SECCIÓN 4: APA: OFICIO Y CULTURA -->
     <section class="novedades-section" id="novedades">
       <div class="container">
         <div class="section-header-clean">
-          <h3 class="section-title-book">NOVEDADES Y EVENTOS</h3>
+          <h3 class="section-title-book">APA: OFICIO Y CULTURA</h3>
           <a href="https://instagram.com/apa.asoc.plater.arg" target="_blank" rel="noopener noreferrer" class="btn-strip-outline">
             Seguir en Instagram &#8599;
           </a>
@@ -2286,7 +2380,8 @@
           <p><a href="/">Inicio</a></p>
           <p><a href="#libros">Libros de A.P.A</a></p>
           <p><a href="#disciplinas">Categorías del oficio</a></p>
-          <p><a href="#catalogo">Explora nuestra tienda</a></p>
+          <p><a href="#catalogo">Obras y Autores</a></p>
+          <p><a href="#novedades">Oficio y Cultura</a></p>
           <p><a href="institucional.html">La Asociación</a></p>
           <p><a href="socios.html">Socios</a></p>
           <p><a href="qr.html">Código QR de Difusión</a></p>
@@ -2308,8 +2403,8 @@
   <script>
     const APA_PALETTE = {
       criolla:       { key: 'criolla',       label: 'Platería criolla',       color: '#6e3031', ink: '#ffffff' },
-      civil:         { key: 'civil',         label: 'Platería civil',         color: '#c8e1e5', ink: '#1d2733' },
-      religiosa:     { key: 'religiosa',     label: 'Platería religiosa',     color: '#4d4458', ink: '#ffffff' },
+      civil:         { key: 'civil',         label: 'Platería civil',         color: '#4d4458', ink: '#ffffff' },
+      religiosa:     { key: 'religiosa',     label: 'Platería religiosa',     color: '#c8e1e5', ink: '#1d2733' },
       contemporanea: { key: 'contemporanea', label: 'Platería contemporánea', color: '#8497ab', ink: '#14202e' },
       uso:           { key: 'uso',           label: 'Platería de uso',        color: '#d3ccd8', ink: '#2a2431' },
       cuchilleria:   { key: 'cuchilleria',   label: 'Cuchillería',            color: '#362f2d', ink: '#ffffff' },
@@ -2416,6 +2511,39 @@
       return '';
     }
 
+    function normalizarTelefonoWhatsAppAR(rawPhone) {
+      const stripTrunk15 = (rest) => {
+        if (rest.length !== 12) return rest;
+        if (rest.startsWith('1115')) return '11' + rest.slice(4);
+        if (/^[23]\d{2}15/.test(rest)) return rest.slice(0, 3) + rest.slice(5);
+        if (/^[23]\d{3}15/.test(rest)) return rest.slice(0, 4) + rest.slice(6);
+        return rest;
+      };
+
+      let digits = String(rawPhone || '').replace(/\D+/g, '').replace(/^00+/, '');
+      if (!digits) return '5492323331513';
+
+      if (digits.startsWith('549')) {
+        return '549' + stripTrunk15(digits.slice(3).replace(/^0+/, ''));
+      }
+      if (digits.startsWith('54')) {
+        const rest = stripTrunk15(digits.slice(2).replace(/^0+/, ''));
+        return (rest.length >= 10 && rest.length <= 11 ? '549' : '54') + rest;
+      }
+      if (digits.startsWith('9') && digits.length === 11) {
+        return '54' + digits;
+      }
+      if (digits.startsWith('0')) {
+        const rest = stripTrunk15(digits.slice(1));
+        if (rest.length === 10) return '549' + rest;
+      }
+      const normalizedLocal = stripTrunk15(digits);
+      if (normalizedLocal.length === 10) {
+        return normalizedLocal.startsWith('15') ? '54911' + normalizedLocal.slice(2) : '549' + normalizedLocal;
+      }
+      return digits;
+    }
+
     let currentFilterCat = 'todas';
 
     function renderizarGrillaTienda() {
@@ -2443,11 +2571,8 @@
               Se encuentra abierta la recepción de fichas técnicas y fotografías de obras para todos los plateros y plateras asociados del país. Cada socio con su cuota al día dispone de su <strong>1ª obra oficial bonificada</strong>, con enlace directo a su taller y <strong>0% de comisión</strong>.
             </p>
             <div class="catalog-launch-actions">
-              <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">
-                Soy Socio: Cargar mi Obra ↗
-              </a>
-              <a href="socios.html#inscripcion" class="btn-strip-outline">
-                Ver Pautas en Espacio Socios
+              <a href="socios.html" class="btn-strip-solid">
+                Ir a Espacio Socios
               </a>
               <a href="qr.html" class="btn-strip-outline">
                 Ver Código QR de Difusión
@@ -2466,7 +2591,7 @@
         const pal = APA_PALETTE[obra.catKey] || APA_PALETTE.civil;
         const imgClass = obra.fitMode === 'contain' ? 'piece-photo-fit' : 'piece-photo';
         const badgeLabel = obra.esExtra ? (obra.catLabel + ' • Extra') : obra.catLabel;
-        const safeImg = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_hd.webp';
+        const safeImg = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
 
         const catsList = obra.catKeys && obra.catKeys.length ? obra.catKeys : [obra.catKey];
         const dotsHtml = catsList.map(ck => {
@@ -2479,7 +2604,7 @@
           <button type="button" class="piece-card" data-category="${sanitizarHTML(catsList.join(','))}" onclick="abrirDetalleObra(${idx})">
             <div class="piece-photo-container">
               <div class="piece-category-dots">${dotsHtml}</div>
-              <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(obra.titulo)}" class="${imgClass}" loading="lazy" onerror="this.src='assets/logo_apa_hero_hd.webp'">
+              <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(obra.titulo)}" class="${imgClass}" loading="lazy" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=5'">
             </div>
             <div class="piece-body">
               <h4 class="piece-name">${sanitizarHTML(obra.titulo)}</h4>
@@ -2519,11 +2644,11 @@
           <span class="catalog-launch-kicker" style="background: ${pal.color}; color: ${pal.ink};">${sanitizarHTML(pal.label)}</span>
           <h4 class="catalog-launch-title">Aún no hay obras publicadas en esta categoría</h4>
           <p class="catalog-launch-copy">
-            ¿Trabajás esta disciplina? Cargá tu ficha técnica para estrenar esta sección de la vitrina federal.
+            Para conocer las pautas de participación en Obras y Autores, visitá la sección Socios.
           </p>
           <div class="catalog-launch-actions">
-            <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-strip-solid">Cargar mi Obra ↗</a>
-            <button type="button" class="btn-strip-outline" onclick="filtrarCategoria('todas')">Ver todas las obras</button>
+            <a href="socios.html" class="btn-strip-outline">Espacio Socios</a>
+            <button type="button" class="btn-strip-solid" onclick="filtrarCategoria('todas')">Ver todas las obras</button>
           </div>
         `;
         grid.appendChild(emptyEl);
@@ -2625,7 +2750,7 @@
       const socialsEl = document.getElementById('obraModalSocials');
       const waBtn = document.getElementById('obraModalWaBtn');
 
-      const img1 = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_hd.webp';
+      const img1 = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
       const img2Candidate = validarUrlSegura(obra.imgDetalle, false);
       const img2 = (img2Candidate && img2Candidate !== img1) ? img2Candidate : '';
 
@@ -2636,7 +2761,7 @@
         thumbsBox.style.display = 'flex';
         thumbsBox.innerHTML = `
           <button type="button" class="modal-obra-thumb active" data-img-src="${sanitizarHTML(img1)}">
-            <img src="${sanitizarHTML(img1)}" alt="Vista principal" onerror="this.src='assets/logo_apa_hero_hd.webp'">
+            <img src="${sanitizarHTML(img1)}" alt="Vista principal" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=5'">
             <span>1. Obra completa</span>
           </button>
           <button type="button" class="modal-obra-thumb" data-img-src="${sanitizarHTML(img2)}">
@@ -2688,8 +2813,8 @@
         socialsEl.innerHTML = '';
       }
 
-      const cleanPhone = String(obra.telefono || '').replace(/[^0-9]/g, '') || '5492323331513';
-      const msg = `Hola Maestro/a ${obra.autor}, vi su obra "${obra.titulo}" en la tienda oficial de A.P.A y quisiera consultar disponibilidad y valor.`;
+      const cleanPhone = normalizarTelefonoWhatsAppAR(obra.telefono);
+      const msg = `Hola Maestro/a ${obra.autor}, vi su obra "${obra.titulo}" en Obras y Autores de A.P.A y quisiera consultar disponibilidad y valor.`;
       waBtn.href = 'https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(msg);
       waBtn.textContent = 'Consultar al Taller · ' + obra.autor;
 
@@ -2723,8 +2848,8 @@
     }
 
     function abrirConsultaWhatsApp(obra, autor, telefono) {
-      const cleanPhone = String(telefono || '').replace(/[^0-9]/g, '') || '5492323331513';
-      const msg = `Hola Maestro/a ${autor}, vi su obra "${obra}" en la tienda oficial de A.P.A y quisiera consultar disponibilidad y valor.`;
+      const cleanPhone = normalizarTelefonoWhatsAppAR(telefono);
+      const msg = `Hola Maestro/a ${autor}, vi su obra "${obra}" en Obras y Autores de A.P.A y quisiera consultar disponibilidad y valor.`;
       window.open('https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
     }
 
@@ -2976,7 +3101,174 @@
       } catch (e) {}
     }
 
+    // Conexión sin código a Google Sheets (pestaña vinculada al Form privado "Gestión de Libros Oficiales")
+    // Soporta actualizar precios/envíos/WhatsApp de libros existentes y sumar libros nuevos automáticamente
+    const APA_PRECIOS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTrP9yhwTQ3ogaLCQ96X92uPyS_cckuUG3roD0RMCK8Ao5fjswfjfbrcmCrMexSQKBqJOIaHxRTkhnj/pub?gid=890532476&single=true&output=csv';
+
+    // Configuración centralizada de valores de libros físicos (respaldo automático con cambio de fecha 21/12)
+    const APA_PRECIOS_LIBROS = {
+      desdeElOrigenPreventa: '$50.000 ARS (Preventa público general hasta el 20/12) &bull; $40.000 ARS (Preventa expositores, socios y socias hasta el 20/12) &bull; Desde el 21/12: $65.000 general / $50.000 socios y expositores',
+      desdeElOrigenEscalaPreventa: '11 a 30 u.: $45.000 c/u &bull; 31 a 50 u.: $40.000 c/u &bull; 51 a 100 u.: $35.000 c/u &bull; Más de 100 u.: $30.000 c/u',
+      desdeElOrigenRegular: '$65.000 ARS (Público general) &bull; $50.000 ARS (Expositores, socios y socias de A.P.A)',
+      desdeElOrigenEscalaRegular: '11 a 49 u.: $60.000 c/u &bull; 50 a 99 u.: $55.000 c/u &bull; Más de 100 u.: $50.000 c/u',
+      manosPlaterasUnico: '$60.000 ARS (Valor único)',
+      fechaCortePreventaISO: '2026-12-21T00:00:00-03:00'
+    };
+
+    function actualizarPrecioLibrosPorFecha() {
+      const elOrigen = document.getElementById('precioDesdeElOrigen');
+      const elEscala = document.getElementById('escalaDesdeElOrigen');
+      const elManos = document.getElementById('precioManosPlateras');
+      if (elManos) elManos.textContent = APA_PRECIOS_LIBROS.manosPlaterasUnico;
+      const corteRegular = new Date(APA_PRECIOS_LIBROS.fechaCortePreventaISO).getTime();
+      const esRegular = Date.now() >= corteRegular;
+      if (elOrigen) {
+        elOrigen.innerHTML = esRegular
+          ? APA_PRECIOS_LIBROS.desdeElOrigenRegular
+          : APA_PRECIOS_LIBROS.desdeElOrigenPreventa;
+      }
+      if (elEscala) {
+        elEscala.innerHTML = esRegular
+          ? APA_PRECIOS_LIBROS.desdeElOrigenEscalaRegular
+          : APA_PRECIOS_LIBROS.desdeElOrigenEscalaPreventa;
+      }
+    }
+
+    function actualizarWhatsAppLibro(panelId, rawPhone, tituloLibro) {
+      if (!rawPhone) return;
+      const cleanPhone = normalizarTelefonoWhatsAppAR(rawPhone);
+      const waMsg = 'Hola, vi el portal oficial de A.P.A y quisiera adquirir un ejemplar del libro ' + tituloLibro;
+      const panel = document.getElementById(panelId);
+      const item = panel ? panel.closest('.book-showcase-item') : null;
+      if (!item) return;
+      item.querySelectorAll('.dorso-buy-btn, .btn-book-white-primary').forEach(a => {
+        a.href = 'https://wa.me/' + cleanPhone + '?text=' + encodeURIComponent(waMsg);
+      });
+    }
+
+    async function cargarLibrosYPreciosEnVivo() {
+      if (!APA_PRECIOS_CSV_URL) return;
+      try {
+        const res = await fetch(APA_PRECIOS_CSV_URL);
+        if (!res.ok) return;
+        const rows = parseCSV(await res.text());
+        if (!rows || rows.length <= 1) return;
+
+        const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        const headers = rows[0].map(norm);
+        const findCol = (patterns, fallbackIdx) => {
+          const found = headers.findIndex(h => patterns.some(p => h.includes(p)));
+          return found >= 0 ? found : fallbackIdx;
+        };
+
+        const hasTs = /^\d{1,2}\/\d{1,2}\/\d{2,4}/.test((rows[1][0] || '').trim()) || headers[0].includes('marca') || headers[0].includes('timestamp');
+        const cTitulo    = findCol(['titulo', 'libro', 'nombre'], hasTs ? 2 : 0);
+        const cPrecio    = findCol(['precio', 'valor'], hasTs ? 3 : 1);
+        const cEntrega   = findCol(['entrega', 'envio', 'condicion'], hasTs ? 4 : 2);
+        const cWa        = findCol(['whatsapp', 'telefono', 'contacto'], hasTs ? 5 : 3);
+        const cSubtitulo = findCol(['subtitulo', 'coleccion', 'edicion'], hasTs ? 6 : 4);
+        const cPrologo   = findCol(['prologo', 'resena', 'descripcion'], hasTs ? 7 : 5);
+        const cFicha     = findCol(['ficha', 'isbn', 'paginas', 'formato'], hasTs ? 8 : 6);
+        const cImagen    = findCol(['imagen', 'tapa', 'foto'], hasTs ? 9 : 7);
+        const cEscala    = findCol(['escala', 'cantidad', 'mayorista', 'descuento'], -1);
+
+        const nuevosLibros = new Map();
+        for (let i = 1; i < rows.length; i++) {
+          const r = rows[i];
+          const titulo = (r[cTitulo] || '').trim();
+          if (!titulo) continue;
+          const tNorm = norm(titulo);
+          const precio = (r[cPrecio] || '').trim();
+          const entrega = (r[cEntrega] || '').trim();
+          const wa = (r[cWa] || '').trim();
+          const escala = cEscala >= 0 ? (r[cEscala] || '').trim() : '';
+
+          if (tNorm.includes('origen')) {
+            if (precio) document.getElementById('precioDesdeElOrigen').textContent = precio;
+            if (entrega) document.getElementById('entregaDesdeElOrigen').textContent = entrega;
+            if (escala && document.getElementById('escalaDesdeElOrigen')) {
+              document.getElementById('escalaDesdeElOrigen').textContent = escala;
+            }
+            actualizarWhatsAppLibro('detalleLibroOrigen', wa, 'Desde el Origen');
+          } else if (tNorm.includes('manos')) {
+            if (precio) document.getElementById('precioManosPlateras').textContent = precio;
+            if (entrega) document.getElementById('entregaManosPlateras').textContent = entrega;
+            const boxManosEscala = document.getElementById('escalaManosPlaterasBox');
+            const txtManosEscala = document.getElementById('escalaManosPlateras');
+            if (escala && boxManosEscala && txtManosEscala) {
+              txtManosEscala.textContent = escala;
+              boxManosEscala.style.display = 'block';
+            }
+            actualizarWhatsAppLibro('detalleLibroManos', wa, 'Manos Plateras');
+          } else {
+            const prev = nuevosLibros.get(tNorm) || {};
+            nuevosLibros.set(tNorm, {
+              titulo,
+              precio: precio || prev.precio || 'Consultar valor',
+              entrega: entrega || prev.entrega || 'Retiro en puntos acordados o envío a cargo del comprador.',
+              wa: wa || prev.wa || '5491144485720',
+              subtitulo: (r[cSubtitulo] || '').trim() || prev.subtitulo || 'Libro Oficial A.P.A',
+              prologo: (r[cPrologo] || '').trim() || prev.prologo || '',
+              ficha: (r[cFicha] || '').trim() || prev.ficha || '',
+              imagen: obtenerUrlImagenDrive((r[cImagen] || '').trim()) || prev.imagen || 'assets/logo_apa_hero_translucent.webp?v=5',
+              escala: escala || prev.escala || ''
+            });
+          }
+        }
+
+        const dyn = document.getElementById('librosDynamicContainer');
+        if (dyn && nuevosLibros.size > 0) {
+          let idxBook = 0;
+          let dynHtml = '';
+          nuevosLibros.forEach((b) => {
+            idxBook++;
+            const pid = 'detalleLibroNuevo' + idxBook;
+            const phone = normalizarTelefonoWhatsAppAR(b.wa);
+            const waUrl = 'https://wa.me/' + phone + '?text=' + encodeURIComponent('Hola, vi el portal oficial de A.P.A y quisiera adquirir un ejemplar del libro ' + b.titulo);
+            const safeImg = validarUrlSegura(b.imagen, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
+            const prologoParagraphs = b.prologo
+              ? b.prologo.split(/\n+/).filter(Boolean).map(p => `<p>${sanitizarHTML(p)}</p>`).join('')
+              : '';
+            dynHtml += `
+              <div class="book-showcase-item">
+                <div class="book-details-panel open" id="${pid}" style="display:block; border-top-color: var(--apa-burgundy);">
+                  <div class="book-details-top">
+                    <div>
+                      <div class="book-details-kicker">Publicación Oficial A.P.A</div>
+                      <h4 class="book-details-title">${sanitizarHTML(b.titulo)}</h4>
+                      <div class="book-details-sub">${sanitizarHTML(b.subtitulo)}</div>
+                    </div>
+                  </div>
+                  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; align-items: start; margin-bottom: 18px;">
+                    <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(b.titulo)}" loading="lazy" style="width:100%; max-height:320px; object-fit:contain; border-radius:4px; background:#f8fafc; padding:10px; border:1px solid var(--silver-border);">
+                    <div>
+                      ${prologoParagraphs ? `<div class="book-prologue"><div class="book-prologue-heading">Reseña / Prólogo</div>${prologoParagraphs}</div>` : ''}
+                      <div class="book-specs-heading">Ficha Técnica</div>
+                      <div class="book-details-specs">
+                        ${b.ficha ? `<div><strong>Edición:</strong> ${sanitizarHTML(b.ficha)}</div>` : ''}
+                        <div><strong>Valor del ejemplar:</strong> ${sanitizarHTML(b.precio)}</div>
+                        <div><strong>Entrega y envíos:</strong> ${sanitizarHTML(b.entrega)}</div>
+                        ${b.escala ? `<div style="grid-column: 1 / -1; padding-top: 8px; border-top: 1px dashed var(--silver-border);"><strong>Escala por cantidad:</strong> ${sanitizarHTML(b.escala)}</div>` : ''}
+                      </div>
+                    </div>
+                  </div>
+                  <div class="book-details-actions">
+                    <a href="${sanitizarHTML(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary">
+                      Adquirir ejemplar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            `;
+          });
+          dyn.innerHTML = dynHtml;
+        }
+      } catch (e) {}
+    }
+
     document.addEventListener('DOMContentLoaded', function() {
+      actualizarPrecioLibrosPorFecha();
+      cargarLibrosYPreciosEnVivo();
       renderizarGrillaTienda();
       cargarCatalogoEnVivo();
       renderizarNovedades(APA_NOVEDADES_INICIAL);

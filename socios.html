@@ -4,13 +4,28 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://script.google.com https://script.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
   <script>if(location.hostname==='apa-artesanos.surge.sh'){location.replace('https://platerosargentinos.org.ar'+location.pathname+location.search+location.hash);}else if(location.protocol==='http:'&&location.hostname!=='localhost'&&location.hostname!=='127.0.0.1'){location.replace('https:'+location.href.substring(5));}</script>
   <title>Socios — Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</title>
-  <meta name="description" content="Espacio Socios de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Cargá tu obra en la tienda oficial y consultá los medios de cuota social.">
+  <meta name="description" content="Espacio Socios de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A). Cargá tu obra en Obras y Autores y consultá la cuota social y cuenta oficial del Banco Nación.">
   <link rel="canonical" href="https://platerosargentinos.org.ar/socios.html">
-  <link rel="icon" type="image/png" href="assets/favicon_apa.png">
-  <link rel="apple-touch-icon" href="assets/favicon_apa.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Asociación Civil de Plateros y Plateras Argentinos (A.P.A)">
+  <meta property="og:title" content="Espacio Socios — A.P.A Plateros y Plateras Argentinos">
+  <meta property="og:description" content="Registro de obras en Obras y Autores, cuota social vigente y datos bancarios oficiales de A.P.A.">
+  <meta property="og:url" content="https://platerosargentinos.org.ar/socios.html">
+  <meta property="og:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Espacio Socios — A.P.A Plateros y Plateras Argentinos">
+  <meta name="twitter:description" content="Registro de obras en Obras y Autores, cuota social vigente y datos bancarios oficiales de A.P.A.">
+  <meta name="twitter:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_16.png?v=6">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png?v=6">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png?v=6">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -257,25 +272,22 @@
       }
       .mobile-quick-nav {
         display: flex;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
         background: rgba(46, 41, 40, 0.98);
         border-top: 1px solid rgba(255, 255, 255, 0.1);
-        padding: 0 14px;
-        gap: 18px;
-      }
-      .mobile-quick-nav::-webkit-scrollbar {
-        display: none;
+        padding: 6px 12px;
+        gap: 4px 14px;
       }
       .mobile-quick-nav a {
         flex: 0 0 auto;
-        font-size: 10.5px;
+        font-size: 10px;
         font-weight: 400;
-        letter-spacing: 1.8px;
+        letter-spacing: 1.4px;
         text-transform: uppercase;
         color: #eceae8;
-        padding: 10px 2px;
+        padding: 6px 2px;
         white-space: nowrap;
         border-bottom: 2px solid transparent;
       }
@@ -287,17 +299,34 @@
 
     /* HERO LUMINOSO SOCIOS */
     .page-hero-light {
-      background: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #f1f5f9 65%, #e5ebf2 100%);
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 45%, rgba(248, 251, 253, 0.90) 0%, rgba(235, 242, 247, 0.84) 65%, rgba(220, 231, 239, 0.90) 100%);
       border-bottom: 1px solid var(--silver-border);
       padding: clamp(44px, 6vw, 72px) 0;
       text-align: center;
     }
 
+    .page-hero-light::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('assets/hero_socios_taller.webp') center center / cover no-repeat;
+      opacity: 0.25;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .page-hero-light .container {
+      position: relative;
+      z-index: 2;
+    }
+
     .page-hero-monogram {
-      width: 78px;
+      width: 112px;
       height: auto;
       margin-bottom: 14px;
-      opacity: 0.88;
+      opacity: 0.90;
     }
 
     .page-overline {
@@ -396,7 +425,7 @@
       line-height: 1.65;
     }
 
-    /* INSCRIPCIÓN EN TIENDA (ESTÉTICA BLANCA CONTEMPORÁNEA) */
+    /* INSCRIPCIÓN EN OBRAS Y AUTORES (ESTÉTICA BLANCA CONTEMPORÁNEA) */
     .inscription-panel {
       background: var(--bg-secondary);
       border: 1px solid var(--silver-border);
@@ -646,6 +675,229 @@
       border-color: var(--apa-plum);
     }
 
+    /* BENEFICIOS Y FORMULARIO PRIVADO DE PREINSCRIPCIÓN */
+    .join-section-wrap {
+      margin: 46px 0 56px;
+    }
+
+    .benefits-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--silver-border-strong);
+      border-left: 4px solid var(--apa-burgundy);
+      border-radius: 4px;
+      padding: clamp(22px, 3vw, 34px);
+      margin-bottom: 24px;
+    }
+
+    .benefits-panel h4 {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      margin-bottom: 10px;
+    }
+
+    .benefits-intro {
+      font-size: 14.5px;
+      color: var(--color-charcoal);
+      line-height: 1.66;
+      margin-bottom: 18px;
+    }
+
+    .fees-summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .fee-box {
+      background: #ffffff;
+      border: 1px solid var(--silver-border-strong);
+      border-radius: 4px;
+      padding: 12px 15px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--color-charcoal);
+    }
+
+    .fee-box strong {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      margin-bottom: 3px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+    }
+
+    .benefit-item {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 3px;
+      padding: 10px 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--color-charcoal);
+    }
+
+    .benefit-pct {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 3px 8px;
+      border-radius: 2px;
+      background: rgba(110, 48, 49, 0.10);
+      color: var(--apa-burgundy);
+    }
+
+    .join-form-panel {
+      background: #ffffff;
+      border: 1px solid var(--silver-border-strong);
+      border-top: 3px solid var(--apa-charcoal);
+      border-radius: 4px;
+      padding: clamp(22px, 3.5vw, 38px);
+    }
+
+    .form-block-heading {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--silver-main);
+      border-bottom: 1px solid var(--silver-border);
+      padding-bottom: 8px;
+      margin: 26px 0 16px;
+    }
+
+    .form-block-heading:first-of-type {
+      margin-top: 10px;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px 20px;
+    }
+
+    @media (max-width: 720px) {
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-grid-2 .form-field {
+      margin-bottom: 0;
+    }
+
+    .form-field label,
+    .form-group-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-cincel);
+      line-height: 1.4;
+    }
+
+    .req-star {
+      color: var(--apa-burgundy);
+      font-weight: 700;
+    }
+
+    .form-field input[type="text"],
+    .form-field input[type="email"],
+    .form-field input[type="tel"],
+    .form-field input[type="date"],
+    .form-field input[type="url"],
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      font-family: var(--font-book);
+      font-size: 14.5px;
+      color: var(--color-cincel);
+      background: #ffffff;
+      border: 1px solid var(--silver-border-strong);
+      border-radius: 3px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--apa-plum);
+      box-shadow: 0 0 0 3px rgba(77, 68, 88, 0.12);
+    }
+
+    .radio-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 6px 0;
+    }
+
+    .radio-option {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+      color: var(--color-charcoal);
+      cursor: pointer;
+    }
+
+    .conditional-box {
+      display: none;
+      background: var(--bg-secondary);
+      border-left: 3px solid var(--apa-steel);
+      padding: 14px 16px;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 16px;
+    }
+
+    .conditional-box.visible {
+      display: block;
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 4px;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .form-feedback.success {
+      display: block;
+      background: #eef7f2;
+      border: 1px solid #9fd3b8;
+      color: #154d33;
+    }
+
+    .form-feedback.error {
+      display: block;
+      background: #fdf2f2;
+      border: 1px solid #e6b3b3;
+      color: #7a1f1f;
+    }
+
     /* FOOTER UNIFICADO */
     footer {
       background: #2b2625;
@@ -714,7 +966,7 @@
       </nav>
 
       <a href="/" class="brand-center">
-        <img src="assets/logo_apa_forjado.png" alt="Monograma A.P.A" class="brand-logo-forged">
+        <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
           <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
@@ -722,7 +974,7 @@
       </a>
 
       <nav class="nav-group-right">
-        <a href="/#catalogo" class="nav-link">Tienda</a>
+        <a href="/#catalogo" class="nav-link">Obras y Autores</a>
         <a href="institucional.html" class="nav-link">La Asociación</a>
         <a href="socios.html" class="nav-link active">Socios</a>
       </nav>
@@ -737,7 +989,7 @@
       <a href="/">Inicio</a>
       <a href="/#libros">Libros</a>
       <a href="/#disciplinas">Categorías</a>
-      <a href="/#catalogo">Tienda</a>
+      <a href="/#catalogo">Obras y Autores</a>
       <a href="institucional.html">La Asociación</a>
       <a href="socios.html" class="active">Socios</a>
     </nav>
@@ -746,7 +998,8 @@
       <a href="/">Inicio</a>
       <a href="/#libros">Libros de A.P.A</a>
       <a href="/#disciplinas">Categorías del oficio</a>
-      <a href="/#catalogo">Explora nuestra tienda</a>
+      <a href="/#catalogo">Obras y Autores</a>
+      <a href="/#novedades">Oficio y Cultura</a>
       <a href="institucional.html">La Asociación</a>
       <a href="socios.html">Socios</a>
     </nav>
@@ -755,17 +1008,32 @@
   <!-- HERO LUMINOSO SOCIOS -->
   <section class="page-hero-light">
     <div class="container">
-      <img src="assets/logo_apa_hero_hd.webp" alt="Monograma A.P.A" class="page-hero-monogram">
+      <img src="assets/logo_apa_hero_translucent.webp?v=5" alt="Monograma A.P.A" class="page-hero-monogram">
       <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
       <h2>ESPACIO SOCIOS</h2>
       <p>
-        La tienda oficial de A.P.A reúne a los maestros y talleres del país con trato directo al autor y 0% de comisión.
+        La vitrina federal de Obras y Autores de A.P.A reúne a los maestros y talleres del país con trato directo al autor y 0% de comisión.
       </p>
     </div>
   </section>
 
   <!-- CONTENIDO SOCIOS -->
   <main class="container section-wrap">
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 38px;">
+      <a href="#asociarse" class="btn-method-solid" style="min-width: 215px; background: var(--apa-burgundy);">
+        Asociarse a A.P.A &darr;
+      </a>
+      <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer" class="btn-method-solid" style="min-width: 230px;">
+        Cargar mi Obra (Socios) ↗
+      </a>
+      <a href="#tesoreria" class="btn-wa-secretary" style="min-width: 230px; justify-content: center;">
+        Cuota Social y Datos Bancarios &darr;
+      </a>
+      <a href="#inscripcion" class="btn-method-outline" style="min-width: 215px;">
+        Carga Asistida / Adicionales &darr;
+      </a>
+    </div>
 
     <div class="section-header-clean">
       <h3 class="section-title-book">MODALIDAD DE PARTICIPACIÓN</h3>
@@ -776,7 +1044,7 @@
         <div class="step-number">Etapa 01</div>
         <h3>Cuota Social Mensual</h3>
         <p>
-          Estar al día con la cuota social de A.P.A habilita la exposición permanente de 1 obra destacada en la tienda oficial de la Asociación.
+          Estar al día con la cuota social de A.P.A habilita la exposición permanente de 1 obra destacada en la vitrina oficial de Obras y Autores.
         </p>
       </div>
 
@@ -792,14 +1060,14 @@
         <div class="step-number">Etapa 03</div>
         <h3>Contacto Directo al Taller</h3>
         <p>
-          Al hacer clic sobre la obra en la tienda se abre la ficha completa con enlace directo al WhatsApp personal del autor, con 0% de comisión.
+          Al hacer clic sobre la obra en Obras y Autores se abre la ficha completa con enlace directo al WhatsApp personal del autor, con 0% de comisión.
         </p>
       </div>
     </div>
 
     <div class="inscription-panel" id="inscripcion">
       <div class="section-header-clean" style="margin-bottom: 8px;">
-        <h3 class="section-title-book">CARGA DE OBRAS A LA TIENDA</h3>
+        <h3 class="section-title-book">CARGA DE OBRAS — OBRAS Y AUTORES</h3>
       </div>
       <p style="font-size: 15px; color: var(--color-text-muted);">
         Exclusivo para socios activos de A.P.A. Registrá tu taller y pieza para exhibirla ante coleccionistas, clientes y museos de todo el país.
@@ -825,9 +1093,9 @@
 
         <div class="method-card method-assisted">
           <div>
-            <span class="method-badge">Carga Asistida &bull; Bonificado en Lanzamiento</span>
+            <span class="method-badge">Carga Asistida &bull; Bonificado 30 días</span>
             <h4>Carga Asistida por WhatsApp</h4>
-            <p>Para socios que prefieran enviar sus datos y fotografías por WhatsApp (adjuntas como Documento). Incluye revisión de encuadre, ajuste de luz y carga técnica manual. Bonificado sin cargo durante la etapa de lanzamiento inicial.</p>
+            <p>Para socios que prefieran enviar sus datos y fotografías por WhatsApp (adjuntas como Documento). Incluye revisión de encuadre, ajuste de luz y carga técnica manual. <strong>Sin cargo ($0) durante los primeros 30 días corridos desde el aviso a socios</strong>; luego de ese plazo, abona <strong>$5.000 ARS por única vez por pieza</strong> (la carga autogestiva por formulario web sigue siendo siempre $0).</p>
           </div>
           <a href="https://wa.me/5492323331513?text=Hola%20Tom%C3%A1s%2C%20soy%20socio%20de%20A.P.A%20y%20quisiera%20solicitar%20el%20servicio%20de%20carga%20asistida%20de%20mi%20obra%20por%20WhatsApp." target="_blank" rel="noopener noreferrer" class="btn-method-outline">
             Solicitar Carga Asistida ↗
@@ -838,52 +1106,285 @@
 
     <div class="preferential-banner">
       <div style="max-width: 780px;">
-        <div class="preferential-title">Obras Adicionales en Tienda</div>
-        Cada socio al día cuenta con <strong>1 obra incluida</strong> con su cuota social. Para exhibir piezas adicionales, los talleres asociados disponen de abonos preferenciales de digitalización y exposición:
+        <div class="preferential-title">Obras Adicionales — Vitrina Extendida</div>
+        Cada socio al día cuenta con <strong>1 obra incluida</strong> (1 foto principal + 1 foto de detalle). Para exhibir piezas adicionales (2ª, 3ª obra, etc.), cada abono de Vitrina Extendida incluye 1 foto principal + 1 de detalle por pieza:
         <div class="preferential-rates">
           <span>&bull; <strong>Semestral (6 meses):</strong> $35.000 ARS</span>
           <span>&bull; <strong>Anual (12 meses):</strong> $55.000 ARS</span>
           <span>&bull; <strong>Mensual:</strong> $12.000 ARS</span>
         </div>
         <div class="preferential-note">
-          * Requisito obligatorio: mantener la cuota social de A.P.A al día.
+          * Carga por formulario web: <strong>$0</strong> (sin recargo). Carga asistida por WhatsApp (luego de los 30 días iniciales): plus único de $5.000 ARS por pieza.<br>
+          * Requisito obligatorio: mantener la cuota social de A.P.A al día para conservar publicadas las obras de la Vitrina Extendida, indistintamente del abono elegido.
         </div>
       </div>
       <div>
-        <a href="https://wa.me/5492323331513?text=Hola%20Tom%C3%A1s%2C%20quisiera%20solicitar%20la%20habilitaci%C3%B3n%20de%20una%20pieza%20adicional%20en%20la%20tienda%20web%20de%20A.P.A." target="_blank" rel="noopener noreferrer" class="btn-method-outline">
+        <a href="https://wa.me/5492323331513?text=Hola%20Tom%C3%A1s%2C%20quisiera%20solicitar%20la%20habilitaci%C3%B3n%20de%20una%20pieza%20adicional%20en%20Obras%20y%20Autores%20de%20A.P.A." target="_blank" rel="noopener noreferrer" class="btn-method-outline">
           Consultar Abono Adicional ↗
         </a>
       </div>
     </div>
 
-    <div class="section-header-clean">
+    <!-- SECCIÓN NUEVA: ASOCIARSE Y BENEFICIOS 2027 (FORMULARIO PRIVADO HTML) -->
+    <div class="join-section-wrap" id="asociarse">
+      <div class="section-header-clean">
+        <h3 class="section-title-book">ASOCIATE A A.P.A — PREINSCRIPCIÓN Y BENEFICIOS 2027</h3>
+      </div>
+
+      <div class="benefits-panel">
+        <h4>Fundamentación Institucional</h4>
+        <p class="benefits-intro">
+          La Asociación Civil de Plateros y Plateras Argentinos se constituye con el objetivo de representar e integrar a todos y todas las orfebres de la República Argentina; promover el desarrollo del oficio, difundir e investigar las técnicas artesanales de la platería a fines de su valoración; crear eventos que ofrezcan formación en el oficio; colaborar e interactuar con entidades gubernamentales en el desarrollo cultural; difundir y preservar el oficio como patrimonio inmaterial; promover políticas de protección del oficio y desarrollar un ambiente de cordialidad, solidaridad y mejoramiento intelectual y cultural entre sus asociados.
+        </p>
+
+        <h4>Aranceles Vigentes — Año 2027</h4>
+        <div class="fees-summary-strip">
+          <div class="fee-box">
+            <strong>Aporte Inicial Extraordinario</strong>
+            $16.000 ARS (equivale a 2 cuotas &bull; vigente desde enero 2027). Al inscribirse se abona junto con la primera cuota.
+          </div>
+          <div class="fee-box">
+            <strong>Cuota Social Mensual</strong>
+            $8.000 ARS por mes.
+          </div>
+          <div class="fee-box">
+            <strong>Pago Anual Bonificado</strong>
+            $80.000 ARS (año completo bonificado).
+          </div>
+        </div>
+
+        <h4>Beneficios para Socios — Año 2027</h4>
+        <div class="benefits-grid">
+          <div class="benefit-item"><span>Arwass</span><span class="benefit-pct">15%</span></div>
+          <div class="benefit-item"><span>FMR</span><span class="benefit-pct">15%</span></div>
+          <div class="benefit-item"><span>Bancos de Joyería (Joyero Ricardo)</span><span class="benefit-pct">15%</span></div>
+          <div class="benefit-item"><span>Herramientas y Accesorios Javier Giovanini</span><span class="benefit-pct">15%</span></div>
+          <div class="benefit-item"><span>Wasser</span><span class="benefit-pct">10%</span></div>
+          <div class="benefit-item"><span>Hojas de Cuchillos Manuel Tacus</span><span class="benefit-pct">10%</span></div>
+          <div class="benefit-item"><span>Mauricio Daletzky (Herramientas)</span><span class="benefit-pct">10%</span></div>
+          <div class="benefit-item"><span>Mario Domene</span><span class="benefit-pct">5%</span></div>
+          <div class="benefit-item"><span>Hojas de Cuchillos Acero al Carbono Luis Salinas</span><span class="benefit-pct">10%</span></div>
+          <div class="benefit-item"><span>Escuela Emilio Patarca (CABA)</span><span class="benefit-pct">10%</span></div>
+          <div class="benefit-item"><span>Taller de Dante Conti y Érica Hinostroza (Rosario)</span><span class="benefit-pct">10%</span></div>
+        </div>
+      </div>
+
+      <div class="join-form-panel">
+        <h4 style="font-size: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-cincel); margin-bottom: 6px;">
+          Solicitud de Preinscripción — Asociación Civil de Plateros y Plateras Argentinos
+        </h4>
+        <p style="font-size: 13.5px; color: var(--color-text-muted); margin-bottom: 18px;">
+          Tus datos se envían de forma privada a la Secretaría de A.P.A para procesar tu alta institucional. Los campos con <span class="req-star">*</span> son obligatorios.
+        </p>
+
+        <form id="apaAsociarseForm" novalidate>
+          <input type="text" name="website_hp" id="f_website_hp" autocomplete="off" tabindex="-1" style="position:absolute; left:-9999px; opacity:0; height:0;" aria-hidden="true">
+
+          <div class="form-block-heading">1. Datos Personales</div>
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="f_nombre">Nombre <span class="req-star">*</span></label>
+              <input type="text" id="f_nombre" name="nombre" required autocomplete="given-name">
+            </div>
+            <div class="form-field">
+              <label for="f_apellido">Apellido <span class="req-star">*</span></label>
+              <input type="text" id="f_apellido" name="apellido" required autocomplete="family-name">
+            </div>
+            <div class="form-field">
+              <label for="f_dni">DNI <span class="req-star">*</span></label>
+              <input type="text" id="f_dni" name="dni" required inputmode="numeric" placeholder="Sin puntos ni guiones">
+            </div>
+            <div class="form-field">
+              <label for="f_fecha_nac">Fecha de nacimiento <span class="req-star">*</span></label>
+              <input type="date" id="f_fecha_nac" name="fecha_nacimiento" required>
+            </div>
+          </div>
+
+          <div class="form-block-heading">2. Datos de Residencia</div>
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="f_direccion">Dirección <span class="req-star">*</span></label>
+              <input type="text" id="f_direccion" name="direccion" required autocomplete="street-address">
+            </div>
+            <div class="form-field">
+              <label for="f_localidad">Localidad <span class="req-star">*</span></label>
+              <input type="text" id="f_localidad" name="localidad" required autocomplete="address-level2">
+            </div>
+            <div class="form-field">
+              <label for="f_cp">Código Postal <span class="req-star">*</span></label>
+              <input type="text" id="f_cp" name="codigo_postal" required autocomplete="postal-code">
+            </div>
+            <div class="form-field">
+              <label for="f_provincia">Provincia <span class="req-star">*</span></label>
+              <select id="f_provincia" name="provincia" required>
+                <option value="">Seleccionar provincia…</option>
+                <option value="Ciudad Autónoma de Buenos Aires">Ciudad Autónoma de Buenos Aires (CABA)</option>
+                <option value="Buenos Aires">Buenos Aires</option>
+                <option value="Catamarca">Catamarca</option>
+                <option value="Chaco">Chaco</option>
+                <option value="Chubut">Chubut</option>
+                <option value="Córdoba">Córdoba</option>
+                <option value="Corrientes">Corrientes</option>
+                <option value="Entre Ríos">Entre Ríos</option>
+                <option value="Formosa">Formosa</option>
+                <option value="Jujuy">Jujuy</option>
+                <option value="La Pampa">La Pampa</option>
+                <option value="La Rioja">La Rioja</option>
+                <option value="Mendoza">Mendoza</option>
+                <option value="Misiones">Misiones</option>
+                <option value="Neuquén">Neuquén</option>
+                <option value="Río Negro">Río Negro</option>
+                <option value="Salta">Salta</option>
+                <option value="San Juan">San Juan</option>
+                <option value="San Luis">San Luis</option>
+                <option value="Santa Cruz">Santa Cruz</option>
+                <option value="Santa Fe">Santa Fe</option>
+                <option value="Santiago del Estero">Santiago del Estero</option>
+                <option value="Tierra del Fuego">Tierra del Fuego</option>
+                <option value="Tucumán">Tucumán</option>
+                <option value="Exterior del país">Exterior del país</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-block-heading">3. Datos de Contacto y Redes Profesionales</div>
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="f_telefono">Teléfono / WhatsApp <span class="req-star">*</span></label>
+              <input type="tel" id="f_telefono" name="telefono" required autocomplete="tel" placeholder="Ej: +54 9 11 …">
+            </div>
+            <div class="form-field">
+              <label for="f_email">Correo electrónico (Email) <span class="req-star">*</span></label>
+              <input type="email" id="f_email" name="email" required autocomplete="email">
+            </div>
+          </div>
+
+          <p style="font-size: 13px; color: var(--color-text-muted); margin: 14px 0 10px;">
+            ¿Tiene Instagram, Facebook o web profesional donde se puedan ver sus trabajos? (Opcional)
+          </p>
+          <div class="form-grid-2">
+            <div class="form-field">
+              <label for="f_instagram">Instagram</label>
+              <input type="text" id="f_instagram" name="instagram" placeholder="@usuario o enlace">
+            </div>
+            <div class="form-field">
+              <label for="f_facebook">Facebook</label>
+              <input type="text" id="f_facebook" name="facebook" placeholder="Nombre o enlace">
+            </div>
+          </div>
+          <div class="form-field" style="margin-top: 14px;">
+            <label for="f_web">Página Web</label>
+            <input type="url" id="f_web" name="pagina_web" placeholder="https://…">
+          </div>
+
+          <div class="form-block-heading">4. Experiencia en el Oficio</div>
+          <p style="font-size: 13.5px; color: var(--color-text-muted); margin-bottom: 14px;">
+            A continuación le pedimos nos confirme si es estudiante, aficionado/a u orfebre de oficio.
+          </p>
+
+          <div class="form-field">
+            <span class="form-group-label">¿Es estudiante de orfebrería? <span class="req-star">*</span></span>
+            <div class="radio-row">
+              <label class="radio-option"><input type="radio" name="es_estudiante" value="Sí" required onchange="toggleEscuelaField(true)"> Sí</label>
+              <label class="radio-option"><input type="radio" name="es_estudiante" value="No" required onchange="toggleEscuelaField(false)"> No</label>
+            </div>
+          </div>
+
+          <div class="conditional-box" id="escuelaConditionalBox">
+            <div class="form-field" style="margin-bottom: 0;">
+              <label for="f_escuela">Indique si se encuentra en nivel inicial o avanzado, y en qué Escuela o Taller toma clases <span class="req-star">*</span></label>
+              <textarea id="f_escuela" name="escuela_taller" rows="2" placeholder="Ej: Nivel inicial / avanzado — Escuela o Taller…"></textarea>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <span class="form-group-label">¿Trabaja en el oficio actualmente? <span class="req-star">*</span></span>
+            <div class="radio-row">
+              <label class="radio-option"><input type="radio" name="trabaja_oficio" value="Sí" required> Sí</label>
+              <label class="radio-option"><input type="radio" name="trabaja_oficio" value="No" required> No</label>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <span class="form-group-label">¿Se dedica al oficio como aficionado/a (hobby, disciplina alternativa), o es Orfebre de oficio (como trabajo principal)? <span class="req-star">*</span></span>
+            <div class="radio-row">
+              <label class="radio-option"><input type="radio" name="dedicacion" value="Aficionado/a (hobby, disciplina alternativa)" required> Aficionado/a (hobby / disciplina alternativa)</label>
+              <label class="radio-option"><input type="radio" name="dedicacion" value="Orfebre de oficio (trabajo principal)" required> Orfebre de oficio (trabajo principal)</label>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="f_formacion">¿Ha tenido alguna formación en el oficio? ¿Cuál? <span class="req-star">*</span></label>
+            <textarea id="f_formacion" name="formacion" rows="2" required></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="f_referencias">Mencione por favor dos orfebres que puedan referenciar su trabajo o estudio <span class="req-star">*</span></label>
+            <textarea id="f_referencias" name="referencias" rows="2" required placeholder="Nombre y apellido de dos colegas u orfebres de referencia"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="f_observaciones">Observaciones o sugerencias (opcional)</label>
+            <textarea id="f_observaciones" name="observaciones" rows="2"></textarea>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 20px;">
+            <button type="submit" class="btn-method-solid" id="btnEnviarAsociarse" style="background: var(--apa-burgundy); min-width: 240px;">
+              Enviar Solicitud de Preinscripción
+            </button>
+            <span style="font-size: 12.5px; color: var(--color-text-muted);">
+              Una vez enviada la ficha, podés abonar el aporte inicial + cuota abajo en <a href="#tesoreria" style="text-decoration:underline; color:var(--silver-main);">Tesorería</a>.
+            </span>
+          </div>
+
+          <div id="asociarseFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="section-header-clean" id="tesoreria">
       <h3 class="section-title-book">TESORERÍA Y CUOTA SOCIAL</h3>
     </div>
 
     <div class="treasury-panel" style="grid-template-columns: 1fr;">
       <div class="treasury-content">
-        <h3>PAGO DE CUOTA Y VERIFICACIÓN DE CUENTA OFICIAL</h3>
+        <h3>CUOTA SOCIAL VIGENTE Y CUENTA OFICIAL A.P.A</h3>
         <p>
-          Los aportes sociales se abonan exclusivamente a la cuenta institucional de la Asociación. Por seguridad patrimonial y prevención de estafas electrónicas, <strong>verificá siempre el CBU / Alias vigente directamente con Secretaría o Tesorería</strong> antes de transferir:
+          Los aportes sociales se abonan exclusivamente por transferencia a la cuenta institucional oficial de la Asociación en el <strong>Banco de la Nación Argentina (Banco Nación)</strong>. Luego de transferir, enviá tu comprobante por correo electrónico a <strong>asocplaterosarg@gmail.com</strong> para mantener un registro ordenado y acreditar tu estado al día:
         </p>
 
         <div class="bank-details-box">
-          <div><strong>Titular Oficial:</strong> Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</div>
-          <div><strong>CUIT Institucional:</strong> 30-71782956-1 (Personería Jurídica D.P.P.J. Matrícula 47515)</div>
-          <div><strong>CBU / Alias Vigente:</strong> Solicitar confirmación directa por canal oficial de Secretaría / Tesorería.</div>
-          <div><strong>Resguardo Anti-Fraude:</strong> A.P.A nunca solicita claves bancarias ni pagos a cuentas personales no autorizadas por Comisión Directiva.</div>
+          <div><strong>Cuota Social Vigente:</strong> $8.000 ARS mensuales &bull; <strong>Bonificación Pago Anual:</strong> $80.000 ARS (año completo)</div>
+          <div><strong>Aporte Inicial Extraordinario:</strong> Equivale a 2 cuotas = $16.000 ARS (aplicable a partir de enero de 2027).</div>
+          <div><strong>Banco:</strong> Banco de la Nación Argentina (Banco Nación)</div>
+          <div><strong>Razón Social:</strong> ASOCIACIÓN PLATEROS Y PLATERAS ARGENTINOS</div>
+          <div><strong>Nro. de Cuenta:</strong> CCE $ 22103270769976</div>
+          <div><strong>CUIT:</strong> 30-71782956-1 (Personería Jurídica D.P.P.J. Matrícula 47515)</div>
+          <div><strong>CBU (22 dígitos):</strong> <span class="alias-badge">0110327240032707699762</span></div>
+          <div><strong>Alias CBU:</strong> <span class="alias-badge">CUERPO.CRUZ.PALETA</span></div>
+          <div><strong>Modalidad:</strong> Pagos exclusivamente mediante transferencia por CBU o Alias oficial (sin QR por el momento).</div>
         </div>
 
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20soy%20socio%20de%20A.P.A%20y%20quisiera%20consultar%20el%20Alias%2FCBU%20oficial%20vigente%20y%20valor%20de%20la%20cuota%20social." target="_blank" rel="noopener noreferrer" class="btn-wa-secretary">
-            Consultar CBU / Cuota a Tesorería (+54 9 11 4023-6731)
+          <a href="mailto:asocplaterosarg@gmail.com?subject=Consulta%20Tesorer%C3%ADa%20A.P.A%20-%20Cuota%20Social%20y%20CBU&body=Hola%20Comisi%C3%B3n%20%2F%20Tesorer%C3%ADa%20de%20A.P.A%2C%0A%0ANombre%20y%20Apellido%3A%20%0ALocalidad%20%2F%20Provincia%3A%20%0AConsulta%20(cuota%20social%2C%20estado%20de%20socio%20o%20datos%20bancarios)%3A%20%0A" class="btn-wa-secretary">
+            Consultar CBU / Cuota por Mail
           </a>
-          <a href="https://wa.me/5491140236731?text=Hola%20Juan%2C%20acabo%20de%20abonar%20la%20cuota%20social%20de%20A.P.A.%20Adjunto%20comprobante%20para%20mantener%20activa%20la%20publicaci%C3%B3n%20de%20mi%20obra." target="_blank" rel="noopener noreferrer" class="btn-method-outline">
-            Informar Comprobante de Pago ↗
+          <a href="mailto:asocplaterosarg@gmail.com?subject=Comprobante%20de%20Pago%20Cuota%20Social%20A.P.A&body=Hola%20Tesorer%C3%ADa%20de%20A.P.A%2C%0A%0AAdjunto%20el%20comprobante%20de%20transferencia.%0A%0ANombre%20y%20Apellido%3A%20%0ALocalidad%20%2F%20Provincia%3A%20%0AMes%20%2F%20Per%C3%ADodo%20abonado%3A%20%0AMonto%20transferido%3A%20%0AN%C2%BA%20de%20operaci%C3%B3n%20%2F%20fecha%3A%20%0A" class="btn-method-outline">
+            Enviar Comprobante por Mail ↗
           </a>
         </div>
+        <p style="margin-top: 10px; font-size: 12.5px; color: var(--color-text-muted);">
+          Correo oficial de Tesorería: <a href="mailto:asocplaterosarg@gmail.com" style="color: var(--color-cincel); font-weight: 600; text-decoration: underline;">asocplaterosarg@gmail.com</a> (si usás correo web sin aplicación vinculada, copiá la dirección y adjuntá tu comprobante).
+        </p>
       </div>
     </div>
+
+    <p style="margin-top: 26px; text-align: center; font-size: 12.5px; color: var(--color-text-muted);">
+      Gestión interna de Comisión Directiva:
+      <a href="https://forms.gle/LVzukKKU6v7UpUg66" target="_blank" rel="noopener noreferrer" style="color: var(--silver-main); text-decoration: underline;">
+        cargar publicación en Oficio y Cultura ↗
+      </a>
+    </p>
 
   </main>
 
@@ -902,7 +1403,8 @@
           <p><a href="/">Inicio</a></p>
           <p><a href="/#libros">Libros de A.P.A</a></p>
           <p><a href="/#disciplinas">Categorías del oficio</a></p>
-          <p><a href="/#catalogo">Explora nuestra tienda</a></p>
+          <p><a href="/#catalogo">Obras y Autores</a></p>
+          <p><a href="/#novedades">Oficio y Cultura</a></p>
           <p><a href="institucional.html">La Asociación</a></p>
           <p><a href="socios.html">Socios</a></p>
           <p><a href="qr.html">Código QR de Difusión</a></p>
@@ -928,6 +1430,120 @@
       drawer.classList.toggle('open');
       icon.innerHTML = drawer.classList.contains('open') ? '&times;' : '&#9776;';
     }
+
+    // URL del Web App de Google Apps Script conectado a la planilla de Preinscripción de APA en Drive
+    const APA_ASOCIARSE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwf68d4XuGbHzCbvaJO3UMRhDjIkv32GCwm1CoFw9rsq7MfkFntXiQcWZz0OzSj8wF9/exec';
+
+    function toggleEscuelaField(isYes) {
+      const box = document.getElementById('escuelaConditionalBox');
+      const txt = document.getElementById('f_escuela');
+      if (!box || !txt) return;
+      if (isYes) {
+        box.classList.add('visible');
+        txt.setAttribute('required', 'required');
+      } else {
+        box.classList.remove('visible');
+        txt.removeAttribute('required');
+        txt.value = '';
+      }
+    }
+
+    (function initAsociarseForm() {
+      const form = document.getElementById('apaAsociarseForm');
+      const feedback = document.getElementById('asociarseFeedback');
+      const btn = document.getElementById('btnEnviarAsociarse');
+      if (!form || !feedback || !btn) return;
+
+      form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+        feedback.className = 'form-feedback';
+        feedback.innerHTML = '';
+
+        const hp = (document.getElementById('f_website_hp') || {}).value || '';
+        if (hp.trim() !== '') return;
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          feedback.className = 'form-feedback error';
+          feedback.textContent = 'Por favor completá todos los campos obligatorios marcados con *.';
+          return;
+        }
+
+        const fd = new FormData(form);
+        const emailVal = (fd.get('email') || '').toString().trim();
+        const detalleEstVal = (fd.get('escuela_taller') || '').toString().trim();
+        const trabajaVal = (fd.get('trabaja_oficio') || '').toString().trim();
+        const formacionVal = (fd.get('formacion') || '').toString().trim();
+        const referentesVal = (fd.get('referencias') || '').toString().trim();
+        const payload = {
+          website_hp: hp,
+          correo: emailVal,
+          nombre: (fd.get('nombre') || '').toString().trim(),
+          apellido: (fd.get('apellido') || '').toString().trim(),
+          dni: (fd.get('dni') || '').toString().trim(),
+          fecha_nacimiento: (fd.get('fecha_nacimiento') || '').toString().trim(),
+          direccion: (fd.get('direccion') || '').toString().trim(),
+          localidad: (fd.get('localidad') || '').toString().trim(),
+          codigo_postal: (fd.get('codigo_postal') || '').toString().trim(),
+          provincia: (fd.get('provincia') || '').toString().trim(),
+          telefono: (fd.get('telefono') || '').toString().trim(),
+          email: emailVal,
+          facebook: (fd.get('facebook') || '').toString().trim(),
+          instagram: (fd.get('instagram') || '').toString().trim(),
+          pagina_web: (fd.get('pagina_web') || '').toString().trim(),
+          es_estudiante: (fd.get('es_estudiante') || '').toString().trim(),
+          detalle_estudiante: detalleEstVal,
+          trabaja_actualmente: trabajaVal,
+          dedicacion: (fd.get('dedicacion') || '').toString().trim(),
+          formacion_previa: formacionVal,
+          referentes: referentesVal,
+          observaciones: (fd.get('observaciones') || '').toString().trim()
+        };
+
+        if (!APA_ASOCIARSE_SCRIPT_URL) {
+          const mailBody = [
+            'Solicitud de Preinscripción A.P.A',
+            'Nombre y Apellido: ' + payload.nombre + ' ' + payload.apellido,
+            'DNI: ' + payload.dni + ' | Fecha Nac: ' + payload.fecha_nacimiento,
+            'Domicilio: ' + payload.direccion + ', ' + payload.localidad + ' (CP ' + payload.codigo_postal + '), ' + payload.provincia,
+            'Teléfono: ' + payload.telefono + ' | Email: ' + payload.email,
+            'Instagram: ' + (payload.instagram || '-') + ' | Facebook: ' + (payload.facebook || '-') + ' | Web: ' + (payload.pagina_web || '-'),
+            '¿Estudiante?: ' + payload.es_estudiante + (payload.detalle_estudiante ? ' (' + payload.detalle_estudiante + ')' : ''),
+            '¿Trabaja en el oficio?: ' + payload.trabaja_actualmente,
+            'Dedicación: ' + payload.dedicacion,
+            'Formación: ' + payload.formacion_previa,
+            'Referencias: ' + payload.referentes,
+            'Observaciones: ' + (payload.observaciones || '-')
+          ].join('\n');
+          const mailHref = 'mailto:asocplaterosarg@gmail.com?subject=' + encodeURIComponent('Preinscripción Socio A.P.A - ' + payload.nombre + ' ' + payload.apellido) + '&body=' + encodeURIComponent(mailBody);
+          feedback.className = 'form-feedback success';
+          feedback.innerHTML = '<strong>Vista previa local lista.</strong> Falta pegar la URL <code>/exec</code> del Apps Script en <code>APA_ASOCIARSE_SCRIPT_URL</code> para guardarlo automático en la planilla de Drive; mientras tanto podés enviarlo directo por mail haciendo clic <a href="' + mailHref + '" style="text-decoration:underline; font-weight:700;">aquí (abrir correo a asocplaterosarg@gmail.com)</a>.';
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = 'Enviando solicitud…';
+        try {
+          const res = await fetch(APA_ASOCIARSE_SCRIPT_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+          const dataRes = await res.json().catch(() => ({ ok: res.ok }));
+          if (!res.ok || dataRes.ok === false) throw new Error(dataRes.error || ('HTTP ' + res.status));
+          form.reset();
+          toggleEscuelaField(false);
+          feedback.className = 'form-feedback success';
+          feedback.innerHTML = '<strong>¡Muchas gracias por su contacto!</strong> Su solicitud de preinscripción fue registrada correctamente para la Comisión Directiva de A.P.A. En breve nos comunicaremos para continuar con su afiliación. Recordá abonar el aporte inicial + cuota en <a href="#tesoreria" style="text-decoration:underline; font-weight:700;">Tesorería</a> y enviar el comprobante a <strong>asocplaterosarg@gmail.com</strong>.';
+        } catch (err) {
+          feedback.className = 'form-feedback error';
+          feedback.textContent = 'No pudimos confirmar el envío en este momento. Por favor reintentá en unos minutos o escribí directamente a asocplaterosarg@gmail.com.';
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Enviar Solicitud de Preinscripción';
+        }
+      });
+    })();
   </script>
 </body>
 </html>

@@ -7,11 +7,27 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
-  <script>if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') { location.replace('https:' + location.href.substring(5)); }</script>
+  <script>if (location.hostname === 'apa-artesanos.surge.sh') { location.replace('https://platerosargentinos.org.ar' + location.pathname + location.search + location.hash); } else if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') { location.replace('https:' + location.href.substring(5)); }</script>
   <title>La Asociación — Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</title>
+  <meta name="description" content="Historia, estatuto, objetivos federales y Comisión Directiva de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A).">
   <link rel="canonical" href="https://platerosargentinos.org.ar/institucional.html">
-  <link rel="icon" type="image/png" href="assets/favicon_apa.png">
-  <link rel="apple-touch-icon" href="assets/favicon_apa.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Asociación Civil de Plateros y Plateras Argentinos (A.P.A)">
+  <meta property="og:title" content="La Asociación — A.P.A Plateros y Plateras Argentinos">
+  <meta property="og:description" content="Historia, objetivos federales y Comisión Directiva de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A).">
+  <meta property="og:url" content="https://platerosargentinos.org.ar/institucional.html">
+  <meta property="og:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="La Asociación — A.P.A Plateros y Plateras Argentinos">
+  <meta name="twitter:description" content="Historia, objetivos federales y Comisión Directiva de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A).">
+  <meta name="twitter:image" content="https://platerosargentinos.org.ar/assets/hero_poster.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_16.png?v=6">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png?v=6">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png?v=6">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -268,27 +284,23 @@
 
       .mobile-quick-nav {
         display: flex;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
         background: rgba(46, 41, 40, 0.98);
         border-top: 1px solid rgba(255, 255, 255, 0.1);
-        padding: 0 14px;
-        gap: 18px;
-      }
-
-      .mobile-quick-nav::-webkit-scrollbar {
-        display: none;
+        padding: 6px 12px;
+        gap: 4px 14px;
       }
 
       .mobile-quick-nav a {
         flex: 0 0 auto;
-        font-size: 10.5px;
+        font-size: 10px;
         font-weight: 400;
-        letter-spacing: 1.8px;
+        letter-spacing: 1.4px;
         text-transform: uppercase;
         color: #eceae8;
-        padding: 10px 2px;
+        padding: 6px 2px;
         white-space: nowrap;
         border-bottom: 2px solid transparent;
       }
@@ -302,18 +314,33 @@
     /* ENCABEZADO DE PÁGINA LUMINOSO CONTEMPORÁNEO */
     .page-hero-light {
       position: relative;
-      background: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #f1f5f9 65%, #e5ebf2 100%);
+      background: linear-gradient(135deg, rgba(250, 246, 243, 0.94) 0%, rgba(242, 235, 232, 0.88) 55%, rgba(232, 223, 220, 0.92) 100%);
       border-bottom: 1px solid var(--silver-border);
       padding: clamp(44px, 6vw, 72px) 0;
       text-align: center;
       overflow: hidden;
     }
 
+    .page-hero-light::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('assets/hero_asociacion_fundadores.webp') center 26% / cover no-repeat;
+      opacity: 0.22;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .page-hero-light .container {
+      position: relative;
+      z-index: 2;
+    }
+
     .page-hero-monogram {
-      width: 78px;
+      width: 112px;
       height: auto;
       margin-bottom: 14px;
-      opacity: 0.88;
+      opacity: 0.90;
     }
 
     .page-overline {
@@ -621,7 +648,7 @@
       </nav>
 
       <a href="/" class="brand-center">
-        <img src="assets/logo_apa_forjado.png" alt="Monograma A.P.A" class="brand-logo-forged">
+        <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
           <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
@@ -629,7 +656,7 @@
       </a>
 
       <nav class="nav-group-right">
-        <a href="/#catalogo" class="nav-link">Tienda</a>
+        <a href="/#catalogo" class="nav-link">Obras y Autores</a>
         <a href="institucional.html" class="nav-link active">La Asociación</a>
         <a href="socios.html" class="nav-link">Socios</a>
       </nav>
@@ -644,7 +671,7 @@
       <a href="/">Inicio</a>
       <a href="/#libros">Libros</a>
       <a href="/#disciplinas">Categorías</a>
-      <a href="/#catalogo">Tienda</a>
+      <a href="/#catalogo">Obras y Autores</a>
       <a href="institucional.html" class="active">La Asociación</a>
       <a href="socios.html">Socios</a>
     </nav>
@@ -653,7 +680,8 @@
       <a href="/">Inicio</a>
       <a href="/#libros">Libros de A.P.A</a>
       <a href="/#disciplinas">Categorías del oficio</a>
-      <a href="/#catalogo">Explora nuestra tienda</a>
+      <a href="/#catalogo">Obras y Autores</a>
+      <a href="/#novedades">Oficio y Cultura</a>
       <a href="institucional.html">La Asociación</a>
       <a href="socios.html">Socios</a>
     </nav>
@@ -662,7 +690,7 @@
   <!-- HERO LUMINOSO INSTITUCIONAL -->
   <section class="page-hero-light">
     <div class="container">
-      <img src="assets/logo_apa_hero_hd.webp" alt="Monograma A.P.A" class="page-hero-monogram">
+      <img src="assets/logo_apa_hero_translucent.webp?v=5" alt="Monograma A.P.A" class="page-hero-monogram">
       <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
       <h2>LA ASOCIACIÓN</h2>
       <p>
@@ -766,27 +794,31 @@
 
         <div class="authority-row">
           <span class="authority-role">Presidente</span>
-          <span class="authority-name">Dino Rocco / Martín Viteri</span>
+          <span class="authority-name">Martín Viteri</span>
+        </div>
+        <div class="authority-row">
+          <span class="authority-role">Vicepresidente</span>
+          <span class="authority-name">Juan Monteverde</span>
         </div>
         <div class="authority-row">
           <span class="authority-role">Secretario</span>
-          <span class="authority-name">Martín Viteri / Adolfo Carnevale</span>
+          <span class="authority-name">Adolfo Carnevale</span>
         </div>
         <div class="authority-row">
-          <span class="authority-role">Tesorero</span>
-          <span class="authority-name">Juan Monteverde / Grisel Sala</span>
+          <span class="authority-role">Tesorería</span>
+          <span class="authority-name">Grisel Sala</span>
+        </div>
+
+        <div class="group-subheading">Vocales</div>
+        <div class="group-text">
+          <strong>Titulares:</strong> Gustavo Nawel &bull; Henia Chiazzaro<br>
+          <strong>Suplentes:</strong> David Esteban Saco &bull; Segundo Deferrari
         </div>
 
         <div class="group-subheading">Revisores de Cuentas</div>
         <div class="group-text">
-          <strong>Titulares:</strong> Grisel Sala &bull; David E. Sacco &bull; Gustavo Nahuel<br>
-          <strong>Suplente:</strong> Ismael Hamdouch
-        </div>
-
-        <div class="group-subheading">Vocales Institucionales</div>
-        <div class="group-text">
-          <strong>Titulares:</strong> José Nogueira &bull; Lucila Guglielmetti<br>
-          <strong>Suplente:</strong> Adolfo Carnevale
+          <strong>Titulares:</strong> Diego Zúcalo &bull; Dino Rocco &bull; Gonzalo Suárez Lopez<br>
+          <strong>Suplente:</strong> Ariel Guede
         </div>
       </div>
 
@@ -839,7 +871,8 @@
           <p><a href="/">Inicio</a></p>
           <p><a href="/#libros">Libros de A.P.A</a></p>
           <p><a href="/#disciplinas">Categorías del oficio</a></p>
-          <p><a href="/#catalogo">Explora nuestra tienda</a></p>
+          <p><a href="/#catalogo">Obras y Autores</a></p>
+          <p><a href="/#novedades">Oficio y Cultura</a></p>
           <p><a href="institucional.html">La Asociación</a></p>
           <p><a href="socios.html">Socios</a></p>
           <p><a href="qr.html">Código QR de Difusión</a></p>

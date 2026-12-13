@@ -339,7 +339,7 @@
       <span>Asociación Civil de Plateros y Plateras Argentinos</span>
     </a>
     <div class="topbar-actions">
-      <button type="button" class="btn-top" onclick="window.print()">Imprimir / Guardar PDF</button>
+      <button type="button" class="btn-top" onclick="window.pulseTrack?.('qr:imprimir'); window.print()">Imprimir / Guardar PDF</button>
       <a href="/" class="btn-top">&larr; Volver al Portal</a>
     </div>
   </div>
@@ -371,9 +371,9 @@
             <span style="font-size: 11px; color: var(--color-muted);">Dominio oficial institucional A.P.A</span>
           </div>
           <div class="qr-actions">
-            <a href="assets/qr_apa_web.png" download="QR_Portal_Oficial_APA.png" class="btn-dl">Descargar QR (PNG
+            <a href="assets/qr_apa_web.png" download="QR_Portal_Oficial_APA.png" class="btn-dl" data-pulse-event="qr:descarga_portal">Descargar QR (PNG
               HD)</a>
-            <a href="/" class="btn-dl-outline">Abrir Portal</a>
+            <a href="/" class="btn-dl-outline" data-pulse-event="qr:abrir_portal">Abrir Portal</a>
           </div>
         </div>
 
@@ -390,10 +390,10 @@
           </p>
           <div class="qr-url">Ficha Oficial de Socios</div>
           <div class="qr-actions">
-            <a href="assets/qr_formulario_socios.png" download="QR_Carga_Obras_Socios_APA.png" class="btn-dl">Descargar
+            <a href="assets/qr_formulario_socios.png" download="QR_Carga_Obras_Socios_APA.png" class="btn-dl" data-pulse-event="qr:descarga_socios">Descargar
               QR (PNG HD)</a>
             <a href="https://forms.gle/nonQphmDuYeTbw7M7" target="_blank" rel="noopener noreferrer"
-              class="btn-dl-outline">Abrir Ficha ↗</a>
+              class="btn-dl-outline" data-pulse-event="qr:abrir_ficha">Abrir Ficha ↗</a>
           </div>
         </div>
       </div>

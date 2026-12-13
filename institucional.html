@@ -875,16 +875,16 @@
           <p><a href="/#novedades">Oficio y Cultura</a></p>
           <p><a href="institucional.html">La Asociación</a></p>
           <p><a href="socios.html">Socios</a></p>
-          <p><a href="qr.html">Código QR de Difusión</a></p>
+          <p><a href="qr.html" data-pulse-event="footer:qr">Código QR de Difusión</a></p>
         </div>
         <div class="footer-col">
           <h4>Canales Oficiales</h4>
-          <p>Correo: <a href="mailto:asocplaterosarg@gmail.com" style="color: #ffffff;">asocplaterosarg@gmail.com</a>
+          <p>Correo: <a href="mailto:asocplaterosarg@gmail.com" style="color: #ffffff;" data-pulse-event="footer:mail">asocplaterosarg@gmail.com</a>
           </p>
           <p>Instagram: <a href="https://instagram.com/apa.asoc.plater.arg" target="_blank" rel="noopener noreferrer"
-              style="color: #ffffff;">@apa.asoc.plater.arg</a></p>
+              style="color: #ffffff;" data-pulse-event="footer:instagram">@apa.asoc.plater.arg</a></p>
           <p>Facebook: <a href="https://facebook.com/asociaciondeplaterosargentinos" target="_blank"
-              rel="noopener noreferrer" style="color: #ffffff;">Asociación Civil de Plateros y Plateras Argentinos</a>
+              rel="noopener noreferrer" style="color: #ffffff;" data-pulse-event="footer:facebook">Asociación Civil de Plateros y Plateras Argentinos</a>
           </p>
         </div>
       </div>
@@ -901,7 +901,11 @@
       const drawer = document.getElementById('mobileDrawer');
       const icon = document.getElementById('mobileMenuIcon');
       drawer.classList.toggle('open');
-      icon.innerHTML = drawer.classList.contains('open') ? '&times;' : '&#9776;';
+      const isOpen = drawer.classList.contains('open');
+      icon.innerHTML = isOpen ? '&times;' : '&#9776;';
+      if (isOpen) {
+        window.pulseTrack?.('nav:menu_movil');
+      }
     }
   </script>
 </body>

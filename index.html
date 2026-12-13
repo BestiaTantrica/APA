@@ -1744,7 +1744,7 @@
       transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
 
-    .obra-social-pill:hover {
+    a.obra-social-pill:hover {
       background: var(--apa-plum);
       border-color: var(--apa-plum);
       color: #ffffff;
@@ -2731,28 +2731,55 @@
         let href = '';
         let label = tok;
         let canal = '';
-        const lower = tok.toLowerCase();
+        const cleanTok = tok.replace(/^(?:instagram|insta|ig|facebook|fb|sitio\s*web|p[aá]gina\s*web|web|correo|e-?mail|mail)\s*[:\-–]\s*/i, '').trim();
+        const lower = cleanTok.toLowerCase();
+        const rawLower = tok.toLowerCase();
 
-        if (tok.startsWith('@')) {
-          const handle = tok.slice(1).replace(/[^a-zA-Z0-9._]/g, '');
-          href = 'https://instagram.com/' + handle;
-          label = 'Instagram · @' + handle + ' ↗';
-          canal = 'ig';
-        } else if (lower.includes('instagram.com')) {
-          href = tok.startsWith('http') ? tok : ('https://' + tok.replace(/^\/+/, ''));
-          const m = tok.match(/instagram\.com\/([^/?#\s]+)/i);
+        const igUrlMatch = cleanTok.match(/((?:https?:\/\/)?(?:www\.)?instagram\.com\/[^\s]+)/i);
+        const fbUrlMatch = cleanTok.match(/((?:https?:\/\/)?(?:www\.)?(?:facebook|fb)\.com\/[^\s]+)/i);
+        const igPrefixMatch = tok.match(/^(?:ig|insta(?:gram)?)\s*[:\-–\/]?\s*@?([a-zA-Z0-9._]{2,30})$/i);
+        const fbPrefixMatch = tok.match(/^(?:fb|facebook)\s*[:\-–\/]?\s*@?([a-zA-Z0-9._-]{2,50})$/i);
+        const emailMatch = cleanTok.match(/^([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})$/);
+
+        if (igUrlMatch) {
+          const urlPart = igUrlMatch[1];
+          href = /^https?:\/\//i.test(urlPart) ? urlPart : ('https://' + urlPart.replace(/^\/+/, ''));
+          const m = urlPart.match(/instagram\.com\/([^/?#\s]+)/i);
           label = m && m[1] ? ('Instagram · @' + m[1] + ' ↗') : 'Instagram ↗';
           canal = 'ig';
-        } else if (lower.includes('facebook.com')) {
-          href = tok.startsWith('http') ? tok : ('https://' + tok.replace(/^\/+/, ''));
+        } else if (cleanTok.startsWith('@')) {
+          const handle = cleanTok.slice(1).replace(/[^a-zA-Z0-9._]/g, '');
+          if (handle) {
+            href = 'https://instagram.com/' + handle;
+            label = 'Instagram · @' + handle + ' ↗';
+            canal = 'ig';
+          }
+        } else if (igPrefixMatch) {
+          const handle = igPrefixMatch[1].replace(/[^a-zA-Z0-9._]/g, '');
+          if (handle) {
+            href = 'https://instagram.com/' + handle;
+            label = 'Instagram · @' + handle + ' ↗';
+            canal = 'ig';
+          }
+        } else if (fbUrlMatch) {
+          const urlPart = fbUrlMatch[1];
+          href = /^https?:\/\//i.test(urlPart) ? urlPart : ('https://' + urlPart.replace(/^\/+/, ''));
           label = 'Facebook ↗';
           canal = 'fb';
-        } else if (tok.includes('@') && !tok.includes('/')) {
-          href = 'mailto:' + tok;
-          label = 'Correo · ' + tok;
+        } else if (fbPrefixMatch && !/^https?$/i.test(fbPrefixMatch[1])) {
+          href = 'https://facebook.com/' + fbPrefixMatch[1];
+          label = 'Facebook ↗';
+          canal = 'fb';
+        } else if (emailMatch) {
+          href = 'mailto:' + emailMatch[1];
+          label = 'Correo · ' + emailMatch[1];
           canal = 'mail';
-        } else if (/^(https?:\/\/|www\.)/i.test(tok) || /\.[a-z]{2,}(\/|$)/i.test(tok)) {
-          href = tok.startsWith('http') ? tok : ('https://' + tok);
+        } else if (cleanTok.includes('@') && !cleanTok.includes('/') && !/\s/.test(cleanTok)) {
+          href = 'mailto:' + cleanTok;
+          label = 'Correo · ' + cleanTok;
+          canal = 'mail';
+        } else if (/^(https?:\/\/|www\.)/i.test(cleanTok) || (/^[a-z0-9.-]+\.[a-z]{2,}(\/|$)/i.test(cleanTok) && !rawLower.startsWith('ig ') && !rawLower.startsWith('fb '))) {
+          href = /^https?:\/\//i.test(cleanTok) ? cleanTok : ('https://' + cleanTok);
           label = 'Sitio Web Oficial ↗';
           canal = 'web';
         }

@@ -314,20 +314,89 @@
     /* ENCABEZADO DE PÁGINA LUMINOSO CONTEMPORÁNEO */
     .page-hero-light {
       position: relative;
-      background: linear-gradient(135deg, rgba(250, 246, 243, 0.94) 0%, rgba(242, 235, 232, 0.88) 55%, rgba(232, 223, 220, 0.92) 100%);
+      background: #f5f0ed;
       border-bottom: 1px solid var(--silver-border);
       padding: clamp(44px, 6vw, 72px) 0;
       text-align: center;
       overflow: hidden;
     }
 
-    .page-hero-light::before {
-      content: '';
+    .page-hero-kenburns {
       position: absolute;
       inset: 0;
-      background: url('assets/hero_asociacion_fundadores.webp') center 26% / cover no-repeat;
-      opacity: 0.22;
       z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .page-hero-slide {
+      position: absolute;
+      inset: -4%;
+      width: 108%;
+      height: 108%;
+      background-size: cover;
+      background-position: center 26%;
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: asocHeroLoop 24s infinite ease-in-out;
+    }
+
+    .page-hero-slide.slide-1 {
+      background-image: url('assets/hero_asociacion_fundadores.webp?v=2');
+      animation-delay: -2s;
+    }
+    .page-hero-slide.slide-2 {
+      background-image: url('assets/hero_asociacion_encuentro.webp?v=1');
+      background-position: center 22%;
+      animation-delay: 6s;
+    }
+    .page-hero-slide.slide-3 {
+      background-image: url('assets/hero_macro_3.webp?v=4');
+      background-position: center center;
+      animation-delay: 14s;
+    }
+
+    @keyframes asocHeroLoop {
+      0% {
+        opacity: 0;
+        transform: scale(1.0) translate3d(0, 0, 0);
+      }
+      8% {
+        opacity: 0.48;
+      }
+      33% {
+        opacity: 0.48;
+      }
+      43% {
+        opacity: 0;
+        transform: scale(1.10) translate3d(-1%, -0.6%, 0);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(1.10) translate3d(-1%, -0.6%, 0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-slide {
+        animation: none !important;
+        opacity: 0;
+      }
+      .page-hero-slide.slide-1 {
+        opacity: 0.38;
+      }
+    }
+
+    .page-hero-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: radial-gradient(
+        ellipse at 50% 48%,
+        rgba(250, 246, 243, 0.74) 0%,
+        rgba(244, 238, 235, 0.44) 56%,
+        rgba(232, 223, 220, 0.25) 100%
+      );
       pointer-events: none;
     }
 
@@ -579,6 +648,59 @@
       line-height: 1.55;
     }
 
+    /* TESTIMONIOS Y RESEÑAS INSTITUCIONALES */
+    .testimonials-section-wrap {
+      margin-top: 64px;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    @media (max-width: 820px) {
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .testimonial-card {
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-top: 3px solid var(--quote-accent, var(--apa-steel));
+      border-radius: 4px;
+      padding: 26px 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .testimonial-quote {
+      font-size: 15px;
+      font-style: italic;
+      color: var(--color-charcoal);
+      line-height: 1.72;
+      margin: 0;
+    }
+
+    .testimonial-author {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-cincel);
+      padding-top: 12px;
+      border-top: 1px solid var(--silver-border);
+    }
+
     /* FOOTER UNIFICADO */
     footer {
       background: #2b2625;
@@ -689,6 +811,12 @@
 
   <!-- HERO LUMINOSO INSTITUCIONAL -->
   <section class="page-hero-light">
+    <div class="page-hero-kenburns" aria-hidden="true">
+      <div class="page-hero-slide slide-1"></div>
+      <div class="page-hero-slide slide-2"></div>
+      <div class="page-hero-slide slide-3"></div>
+    </div>
+    <div class="page-hero-veil" aria-hidden="true"></div>
     <div class="container">
       <img src="assets/logo_apa_hero_translucent.webp?v=5" alt="Monograma A.P.A" class="page-hero-monogram">
       <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
@@ -850,6 +978,42 @@
         </div>
       </div>
     </div>
+
+    <section class="testimonials-section-wrap" aria-label="Voces y reseñas sobre el oficio y A.P.A">
+      <div class="section-header-clean">
+        <h3 class="section-title-book">VOCES SOBRE EL OFICIO Y A.P.A</h3>
+      </div>
+
+      <div class="testimonials-grid">
+        <blockquote class="testimonial-card" style="--quote-accent: #6e3031;">
+          <p class="testimonial-quote">
+            &ldquo;Fortalezas que auguran mejores tiempos. En el presente el oficio brinda una especial vitalidad plasmada en la Asociación, un desafío que requiere del esfuerzo mancomunado de sus miembros y que, con pocos años de vida ya deja una huella que merece atención.&rdquo;
+          </p>
+          <div class="testimonial-author">Roberto Vega</div>
+        </blockquote>
+
+        <blockquote class="testimonial-card" style="--quote-accent: #8497ab;">
+          <p class="testimonial-quote">
+            &ldquo;La platería tiene profundas raíces en nuestra cultura y todos ustedes mantienen ese prestigio con entusiasmo y maestría.&rdquo;
+          </p>
+          <div class="testimonial-author">Guiomar de Urgell</div>
+        </blockquote>
+
+        <blockquote class="testimonial-card" style="--quote-accent: #4d4458;">
+          <p class="testimonial-quote">
+            &ldquo;El 10 de noviembre de 2021 sucedió el momento fundacional de la organización. Nació con la voluntad de saldar una deuda cultural y social ya que se inscribió con el nombre de Asociación de Plateros y Plateras de Argentina y dos artesanas integraron su primera comisión directiva de siete miembros.&rdquo;
+          </p>
+          <div class="testimonial-author">Roxana Amarilla</div>
+        </blockquote>
+
+        <blockquote class="testimonial-card" style="--quote-accent: #b9cbc4;">
+          <p class="testimonial-quote">
+            &ldquo;En un tiempo marcado por las pantallas y el consumo de objetos vacíos de historias, la labor artesanal aparece como un acto de resistencia y de afirmación identitaria. Los artesanos contemporáneos no solo preservan técnicas heredadas, sino que las reinterpretan en un diálogo entre tradición y contemporaneidad.&rdquo;
+          </p>
+          <div class="testimonial-author">Segundo Deferrari</div>
+        </blockquote>
+      </div>
+    </section>
 
   </main>
 

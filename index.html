@@ -366,7 +366,7 @@
       background-position: center;
       opacity: 0;
       will-change: transform, opacity;
-      animation: heroMacroLoop 28s infinite ease-in-out;
+      animation: heroMacroLoop 35s infinite ease-in-out;
     }
 
     .hero-macro-slide.slide-1 {
@@ -385,19 +385,23 @@
       background-image: url('assets/hero_macro_4.webp?v=4');
       animation-delay: 21s;
     }
+    .hero-macro-slide.slide-5 {
+      background-image: url('assets/hero_macro_5.webp?v=5');
+      animation-delay: 28s;
+    }
 
     @keyframes heroMacroLoop {
       0% {
         opacity: 0;
         transform: scale(1.0) translate3d(0, 0, 0);
       }
-      7% {
+      6% {
         opacity: 0.92;
       }
-      25% {
+      20% {
         opacity: 0.92;
       }
-      33% {
+      26% {
         opacity: 0;
         transform: scale(1.13) translate3d(-1.2%, -1%, 0);
       }
@@ -1701,6 +1705,10 @@
     .modal-meta-val {
       color: var(--color-cincel);
       font-weight: 500;
+      white-space: pre-line;
+      max-height: 170px;
+      overflow-y: auto;
+      padding-right: 4px;
     }
 
     .modal-obra-desc {
@@ -2019,6 +2027,7 @@
       <div class="hero-macro-slide slide-2"></div>
       <div class="hero-macro-slide slide-3"></div>
       <div class="hero-macro-slide slide-4"></div>
+      <div class="hero-macro-slide slide-5"></div>
     </div>
     <div class="hero-light-veil" aria-hidden="true"></div>
 
@@ -2208,7 +2217,7 @@
             <span class="cat-tile-label">Platería de uso</span>
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #362f2d; --cat-ink: #ffffff;" onclick="filtrarCategoria('cuchilleria', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/cuchilleria.jpg?v=3" alt="Cuchillería" loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-media"><img src="assets/categorias/cuchilleria.jpg?v=5" alt="Cuchillería" loading="lazy" width="900" height="700"></span>
             <span class="cat-tile-label">Cuchillería</span>
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #b9cbc4; --cat-ink: #1c2b27;" onclick="filtrarCategoria('mapuche', this)">

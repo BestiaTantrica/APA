@@ -7,7 +7,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy"
     content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com https://www.google-analytics.com https://*.clarity.ms; media-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
-  <script>if (location.hostname === 'apa-artesanos.surge.sh') { location.replace('https://platerosargentinos.org.ar' + location.pathname + location.search + location.hash); } else if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') { location.replace('https:' + location.href.substring(5)); }</script>
+  <script>if (location.hostname === 'apa-artesanos.surge.sh') { location.replace('https://platerosargentinos.org.ar' + location.pathname + location.search + location.hash); } else if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1' && !/^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)) { location.replace('https:' + location.href.substring(5)); }</script>
   <title>La Asociación — Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</title>
   <meta name="description" content="Historia, estatuto, objetivos federales y Comisión Directiva de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A).">
   <link rel="canonical" href="https://platerosargentinos.org.ar/institucional.html">
@@ -167,8 +167,8 @@
     }
 
     .brand-logo-forged {
-      width: 46px;
-      height: 46px;
+      width: 96px;
+      height: 62px;
       object-fit: contain;
       display: block;
       filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55));
@@ -261,8 +261,8 @@
       }
 
       .brand-logo-forged {
-        width: 38px;
-        height: 38px;
+        width: 76px;
+        height: 49px;
         flex-shrink: 0;
       }
 
@@ -331,29 +331,35 @@
 
     .page-hero-slide {
       position: absolute;
-      inset: -4%;
-      width: 108%;
-      height: 108%;
+      inset: -2.5%;
+      width: 105%;
+      height: 105%;
       background-size: cover;
       background-position: center 26%;
       opacity: 0;
       will-change: transform, opacity;
-      animation: asocHeroLoop 24s infinite ease-in-out;
+      animation: asocHeroLoop 32s infinite ease-in-out;
     }
 
     .page-hero-slide.slide-1 {
-      background-image: url('assets/hero_asociacion_fundadores.webp?v=2');
+      background-image: url('assets/hero_asociacion_3.webp?v=3');
+      background-position: center 24%;
       animation-delay: -2s;
     }
     .page-hero-slide.slide-2 {
-      background-image: url('assets/hero_asociacion_encuentro.webp?v=1');
-      background-position: center 22%;
+      background-image: url('assets/hero_asociacion_2.webp?v=3');
+      background-position: center 38%;
       animation-delay: 6s;
     }
     .page-hero-slide.slide-3 {
-      background-image: url('assets/hero_macro_3.webp?v=4');
-      background-position: center center;
+      background-image: url('assets/hero_asociacion_4.webp?v=3');
+      background-position: center 34%;
       animation-delay: 14s;
+    }
+    .page-hero-slide.slide-4 {
+      background-image: url('assets/hero_asociacion_5.webp?v=1');
+      background-position: center 34%;
+      animation-delay: 22s;
     }
 
     @keyframes asocHeroLoop {
@@ -361,19 +367,19 @@
         opacity: 0;
         transform: scale(1.0) translate3d(0, 0, 0);
       }
-      8% {
-        opacity: 0.48;
+      6% {
+        opacity: 0.68;
+      }
+      25% {
+        opacity: 0.68;
       }
       33% {
-        opacity: 0.48;
-      }
-      43% {
         opacity: 0;
-        transform: scale(1.10) translate3d(-1%, -0.6%, 0);
+        transform: scale(1.045) translate3d(-0.6%, -0.3%, 0);
       }
       100% {
         opacity: 0;
-        transform: scale(1.10) translate3d(-1%, -0.6%, 0);
+        transform: scale(1.045) translate3d(-0.6%, -0.3%, 0);
       }
     }
 
@@ -383,7 +389,7 @@
         opacity: 0;
       }
       .page-hero-slide.slide-1 {
-        opacity: 0.38;
+        opacity: 0.56;
       }
     }
 
@@ -393,9 +399,9 @@
       z-index: 1;
       background: radial-gradient(
         ellipse at 50% 48%,
-        rgba(250, 246, 243, 0.74) 0%,
-        rgba(244, 238, 235, 0.44) 56%,
-        rgba(232, 223, 220, 0.25) 100%
+        rgba(250, 246, 243, 0.56) 0%,
+        rgba(244, 238, 235, 0.30) 56%,
+        rgba(232, 223, 220, 0.16) 100%
       );
       pointer-events: none;
     }
@@ -406,10 +412,11 @@
     }
 
     .page-hero-monogram {
-      width: 112px;
+      width: 176px;
       height: auto;
-      margin-bottom: 14px;
-      opacity: 0.90;
+      margin-bottom: 12px;
+      opacity: 0.94;
+      filter: drop-shadow(0 6px 16px rgba(24, 30, 38, 0.22));
     }
 
     .page-overline {
@@ -770,7 +777,7 @@
       </nav>
 
       <a href="/" class="brand-center">
-        <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
+        <img src="assets/logo_apa_forjado_medallon.webp?v=2" alt="Monograma A.P.A" class="brand-logo-forged" width="288" height="185">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
           <span>A.P.A &bull; Patrimonio Cultural Vivo</span>
@@ -815,10 +822,11 @@
       <div class="page-hero-slide slide-1"></div>
       <div class="page-hero-slide slide-2"></div>
       <div class="page-hero-slide slide-3"></div>
+      <div class="page-hero-slide slide-4"></div>
     </div>
     <div class="page-hero-veil" aria-hidden="true"></div>
     <div class="container">
-      <img src="assets/logo_apa_hero_translucent.webp?v=5" alt="Monograma A.P.A" class="page-hero-monogram">
+      <img src="assets/logo_apa_hero_medallon.webp?v=4" alt="Monograma A.P.A" class="page-hero-monogram" width="1046" height="672">
       <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
       <h2>LA ASOCIACIÓN</h2>
       <p>

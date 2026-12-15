@@ -958,6 +958,21 @@
       box-shadow: 0 0 0 3px rgba(77, 68, 88, 0.12);
     }
 
+    .form-field input.field-invalid,
+    .form-field select.field-invalid,
+    .form-field textarea.field-invalid,
+    .radio-row.field-invalid {
+      border-color: #b3261e !important;
+      background-color: #fff7f7 !important;
+      box-shadow: 0 0 0 3px rgba(179, 38, 30, 0.12);
+    }
+
+    .radio-row.field-invalid {
+      padding: 6px 10px;
+      border: 1px solid #b3261e;
+      border-radius: 3px;
+    }
+
     .radio-row {
       display: flex;
       flex-wrap: wrap;
@@ -1440,7 +1455,7 @@
           </div>
           <div class="form-field" style="margin-top: 14px;">
             <label for="f_web">Página Web</label>
-            <input type="url" id="f_web" name="pagina_web" placeholder="https://…">
+            <input type="text" id="f_web" name="pagina_web" placeholder="Ej: https://… o tudominio.com">
           </div>
 
           <div class="form-block-heading">4. Experiencia en el Oficio</div>
@@ -1656,23 +1671,93 @@
       const btn = document.getElementById('btnEnviarAsociarse');
       if (!form || !feedback || !btn) return;
 
+      const limpiarErroresCampos = () => {
+        form.querySelectorAll('.field-invalid').forEach(el => el.classList.remove('field-invalid'));
+      };
+
+      form.addEventListener('input', e => {
+        const target = e.target;
+        if (target && target.classList) target.classList.remove('field-invalid');
+        const rr = target && target.closest ? target.closest('.radio-row') : null;
+        if (rr) rr.classList.remove('field-invalid');
+      });
+      form.addEventListener('change', e => {
+        const target = e.target;
+        if (target && target.classList) target.classList.remove('field-invalid');
+        const rr = target && target.closest ? target.closest('.radio-row') : null;
+        if (rr) rr.classList.remove('field-invalid');
+      });
+
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         feedback.className = 'form-feedback';
         feedback.innerHTML = '';
+        limpiarErroresCampos();
 
         const hp = (document.getElementById('f_website_hp') || {}).value || '';
         if (hp.trim() !== '') return;
 
         if (!form.checkValidity()) {
-          form.reportValidity();
+          const invalidList = [];
+          const seenGroups = new Set();
+          let firstInvalidEl = null;
+
+          form.querySelectorAll('input, select, textarea').forEach(el => {
+            if (el.id === 'f_website_hp' || el.disabled || el.checkValidity()) return;
+            if (!firstInvalidEl) firstInvalidEl = el;
+
+            if (el.type === 'radio') {
+              if (seenGroups.has(el.name)) return;
+              seenGroups.add(el.name);
+              const rr = el.closest('.radio-row');
+              if (rr) rr.classList.add('field-invalid');
+              const grp = el.closest('.form-field')?.querySelector('.form-group-label');
+              const lbl = (grp ? grp.textContent : el.name).replace(/\*/g, '').trim();
+              invalidList.push(lbl + ': elegí una opción');
+            } else {
+              el.classList.add('field-invalid');
+              const fieldWrap = el.closest('.form-field');
+              const lblEl = fieldWrap ? fieldWrap.querySelector('label') : null;
+              const lbl = (lblEl ? lblEl.textContent : (el.name || 'Campo')).replace(/\*/g, '').trim();
+              let motivo = 'completá este campo';
+              if (el.validity.typeMismatch && el.type === 'email') {
+                motivo = 'revisá el formato del email (ej: nombre@gmail.com)';
+              } else if (el.validity.badInput || (el.type === 'date' && el.validity.valueMissing)) {
+                motivo = 'completá día, mes y año';
+              } else if (el.validity.patternMismatch) {
+                motivo = 'revisá el formato ingresado';
+              }
+              invalidList.push(lbl + ': ' + motivo);
+            }
+          });
+
           feedback.className = 'form-feedback error';
-          feedback.textContent = 'Por favor completá todos los campos obligatorios marcados con *.';
+          const titleStrong = document.createElement('strong');
+          titleStrong.textContent = 'Revisá estos datos antes de enviar:';
+          feedback.appendChild(titleStrong);
+          const ul = document.createElement('ul');
+          ul.style.margin = '8px 0 0 18px';
+          invalidList.forEach(txt => {
+            const li = document.createElement('li');
+            li.textContent = txt;
+            ul.appendChild(li);
+          });
+          feedback.appendChild(ul);
+
+          if (firstInvalidEl) {
+            firstInvalidEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            firstInvalidEl.focus({ preventScroll: true });
+          }
+          form.reportValidity();
           return;
         }
 
         const fd = new FormData(form);
         const emailVal = (fd.get('email') || '').toString().trim();
+        let webVal = (fd.get('pagina_web') || '').toString().trim();
+        if (webVal && !/^https?:\/\//i.test(webVal) && /\./.test(webVal)) {
+          webVal = 'https://' + webVal.replace(/^\/+/, '');
+        }
         const detalleEstVal = (fd.get('escuela_taller') || '').toString().trim();
         const trabajaVal = (fd.get('trabaja_oficio') || '').toString().trim();
         const formacionVal = (fd.get('formacion') || '').toString().trim();
@@ -1692,7 +1777,7 @@
           email: emailVal,
           facebook: (fd.get('facebook') || '').toString().trim(),
           instagram: (fd.get('instagram') || '').toString().trim(),
-          pagina_web: (fd.get('pagina_web') || '').toString().trim(),
+          pagina_web: webVal,
           es_estudiante: (fd.get('es_estudiante') || '').toString().trim(),
           detalle_estudiante: detalleEstVal,
           trabaja_actualmente: trabajaVal,

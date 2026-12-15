@@ -344,6 +344,29 @@
       }
     }
 
+    @media (max-width: 640px) {
+      .header-atelier {
+        padding: 9px 14px;
+        gap: 10px;
+      }
+
+      .brand-logo-forged {
+        width: 64px;
+        height: 41px;
+      }
+
+      .brand-titles h1 {
+        font-size: 9.6px;
+        letter-spacing: 1px;
+        line-height: 1.24;
+      }
+
+      .brand-titles span {
+        font-size: 8.2px;
+        letter-spacing: 1.1px;
+      }
+    }
+
     /* =========================================================
        HERO LUMINOSO CON MOVIMIENTO CONTINUO DE PRIMEROS PLANOS
        (EFECTO SÍMIL VIDEO EN ZOOM + LOGO E INSCRIPCIONES GRANDES)
@@ -407,6 +430,20 @@
     .hero-macro-slide.slide-4 {
       background-image: url('assets/hero_macro_maestros.webp?v=3');
       animation-delay: 21s;
+    }
+
+    @media (max-width: 768px) {
+      .hero-macro-slide.slide-2 {
+        background-image: url('assets/hero_macro_cuchillos_mobile.webp?v=1');
+      }
+
+      .hero-macro-slide.slide-3 {
+        background-image: url('assets/hero_macro_rastras_mobile.webp?v=1');
+      }
+
+      .hero-macro-slide.slide-4 {
+        background-image: url('assets/hero_macro_maestros_mobile.webp?v=1');
+      }
     }
 
     @keyframes heroMacroLoop {
@@ -492,7 +529,8 @@
 
     @media (max-width: 640px) {
       .hero-monogram-large {
-        width: 248px;
+        width: 196px;
+        margin-bottom: 8px;
       }
 
       .hero-overline {
@@ -502,7 +540,7 @@
       }
 
       .hero-title-main {
-        font-size: clamp(25px, 7.2vw, 34px);
+        font-size: clamp(22px, 6.4vw, 31px);
         letter-spacing: 0.1em;
       }
     }

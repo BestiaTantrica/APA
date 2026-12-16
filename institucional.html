@@ -329,82 +329,36 @@
       pointer-events: none;
     }
 
-    .page-hero-slide {
-      position: absolute;
-      inset: -2.5%;
-      width: 105%;
-      height: 105%;
-      background-size: cover;
-      background-position: center 26%;
-      opacity: 0;
-      will-change: transform, opacity;
-      animation: asocHeroLoop 32s infinite ease-in-out;
+    .page-hero-filmstrip {
+      display: flex;
+      align-items: stretch;
+      width: max-content;
+      height: 100%;
+      opacity: 0.78;
+      will-change: transform;
+      animation: asocFilmstrip 44s linear infinite;
     }
 
-    .page-hero-slide.slide-1 {
-      background-image: url('assets/hero_asociacion_ok_1.webp?v=1');
-      background-position: center 24%;
-      animation-delay: -1.2s;
-    }
-    .page-hero-slide.slide-2 {
-      background-image: url('assets/hero_asociacion_ok_2.webp?v=1');
-      background-position: center 22%;
-      animation-delay: 6.8s;
-    }
-    .page-hero-slide.slide-3 {
-      background-image: url('assets/hero_asociacion_ok_3.webp?v=1');
-      background-position: center 36%;
-      animation-delay: 14.8s;
-    }
-    .page-hero-slide.slide-4 {
-      background-image: url('assets/hero_asociacion_ok_4.webp?v=1');
-      background-position: center 26%;
-      animation-delay: 22.8s;
+    .page-hero-filmstrip img {
+      height: 100%;
+      width: auto;
+      flex: 0 0 auto;
+      display: block;
+      margin-right: 4px;
     }
 
-    @media (max-width: 768px) {
-      .page-hero-slide.slide-1 {
-        background-image: url('assets/hero_asociacion_ok_1_mobile.webp?v=1');
-        background-position: center 26%;
-      }
-      .page-hero-slide.slide-2 {
-        background-image: url('assets/hero_asociacion_ok_2_mobile.webp?v=1');
-        background-position: 42% 22%;
-      }
-      .page-hero-slide.slide-3 {
-        background-image: url('assets/hero_asociacion_ok_3_mobile.webp?v=1');
-        background-position: center 36%;
-      }
-    }
-
-    @keyframes asocHeroLoop {
+    @keyframes asocFilmstrip {
       0% {
-        opacity: 0;
-        transform: scale(1.0) translate3d(0, 0, 0);
-      }
-      4% {
-        opacity: 0.68;
-      }
-      21% {
-        opacity: 0.68;
-      }
-      25% {
-        opacity: 0;
-        transform: scale(1.045) translate3d(-0.6%, -0.3%, 0);
+        transform: translate3d(0, 0, 0);
       }
       100% {
-        opacity: 0;
-        transform: scale(1.045) translate3d(-0.6%, -0.3%, 0);
+        transform: translate3d(-50%, 0, 0);
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .page-hero-slide {
-        animation: none !important;
-        opacity: 0;
-      }
-      .page-hero-slide.slide-1 {
-        opacity: 0.56;
+      .page-hero-filmstrip {
+        animation-play-state: paused;
       }
     }
 
@@ -414,9 +368,9 @@
       z-index: 1;
       background: radial-gradient(
         ellipse at 50% 48%,
-        rgba(250, 246, 243, 0.66) 0%,
-        rgba(244, 238, 235, 0.36) 56%,
-        rgba(232, 223, 220, 0.18) 100%
+        rgba(250, 246, 243, 0.78) 0%,
+        rgba(244, 238, 235, 0.36) 44%,
+        rgba(232, 223, 220, 0.08) 100%
       );
       pointer-events: none;
     }
@@ -836,10 +790,16 @@
   <!-- HERO LUMINOSO INSTITUCIONAL -->
   <section class="page-hero-light">
     <div class="page-hero-kenburns" aria-hidden="true">
-      <div class="page-hero-slide slide-1"></div>
-      <div class="page-hero-slide slide-2"></div>
-      <div class="page-hero-slide slide-3"></div>
-      <div class="page-hero-slide slide-4"></div>
+      <div class="page-hero-filmstrip">
+        <img src="assets/hero_asociacion_ok_1.webp?v=3" alt="" width="597" height="501" loading="eager">
+        <img src="assets/hero_asociacion_ok_2.webp?v=3" alt="" width="1056" height="720" loading="eager">
+        <img src="assets/hero_asociacion_ok_3.webp?v=3" alt="" width="960" height="720" loading="eager">
+        <img src="assets/hero_asociacion_ok_4.webp?v=3" alt="" width="1300" height="600" loading="eager">
+        <img src="assets/hero_asociacion_ok_1.webp?v=3" alt="" width="597" height="501" loading="eager">
+        <img src="assets/hero_asociacion_ok_2.webp?v=3" alt="" width="1056" height="720" loading="eager">
+        <img src="assets/hero_asociacion_ok_3.webp?v=3" alt="" width="960" height="720" loading="eager">
+        <img src="assets/hero_asociacion_ok_4.webp?v=3" alt="" width="1300" height="600" loading="eager">
+      </div>
     </div>
     <div class="page-hero-veil" aria-hidden="true"></div>
     <div class="container">

@@ -418,31 +418,31 @@
     }
 
     .hero-macro-slide.slide-2 {
-      background-image: url('assets/hero_macro_cuchillos.webp?v=3');
+      background-image: url('assets/hero_macro_medina.webp?v=1');
       animation-delay: 7s;
     }
 
     .hero-macro-slide.slide-3 {
-      background-image: url('assets/hero_macro_rastras.webp?v=3');
+      background-image: url('assets/hero_macro_fito.webp?v=1');
       animation-delay: 14s;
     }
 
     .hero-macro-slide.slide-4 {
-      background-image: url('assets/hero_macro_maestros.webp?v=3');
+      background-image: url('assets/hero_macro_chavez.webp?v=1');
       animation-delay: 21s;
     }
 
     @media (max-width: 768px) {
       .hero-macro-slide.slide-2 {
-        background-image: url('assets/hero_macro_cuchillos_mobile.webp?v=1');
+        background-image: url('assets/hero_macro_medina_mobile.webp?v=1');
       }
 
       .hero-macro-slide.slide-3 {
-        background-image: url('assets/hero_macro_rastras_mobile.webp?v=1');
+        background-image: url('assets/hero_macro_fito_mobile.webp?v=1');
       }
 
       .hero-macro-slide.slide-4 {
-        background-image: url('assets/hero_macro_maestros_mobile.webp?v=1');
+        background-image: url('assets/hero_macro_chavez_mobile.webp?v=1');
       }
     }
 
@@ -494,13 +494,13 @@
     }
 
     .hero-monogram-large {
-      width: clamp(295px, 36vw, 475px);
-      max-height: 43vh;
+      width: clamp(205px, 23vw, 285px);
+      max-height: 38vh;
       height: auto;
       object-fit: contain;
-      opacity: 0.94;
-      margin-bottom: clamp(8px, 1.3vw, 14px);
-      filter: drop-shadow(0 8px 20px rgba(24, 30, 38, 0.24));
+      opacity: 0.95;
+      margin-bottom: clamp(10px, 1.4vw, 16px);
+      filter: contrast(1.08) brightness(0.88) drop-shadow(0 8px 20px rgba(24, 30, 38, 0.24));
       user-select: none;
     }
 
@@ -529,8 +529,9 @@
 
     @media (max-width: 640px) {
       .hero-monogram-large {
-        width: 222px;
-        margin-bottom: 6px;
+        width: clamp(188px, 48vw, 224px);
+        max-height: 34vh;
+        margin-bottom: 10px;
       }
 
       .hero-overline {
@@ -2106,7 +2107,7 @@
     <div class="hero-light-veil" aria-hidden="true"></div>
 
     <div class="hero-content">
-      <img src="assets/logo_apa_hero_medallon.webp?v=4" alt="Monograma A.P.A" class="hero-monogram-large" width="1046" height="672" fetchpriority="high">
+      <img src="assets/logo_apa_hero_translucent.webp?v=6" alt="Monograma A.P.A" class="hero-monogram-large" width="780" height="841" fetchpriority="high">
       <div class="hero-overline">Asociación Civil de Plateros y Plateras Argentinos</div>
       <h2 class="hero-title-main">El Arte Mayor de la Platería</h2>
     </div>
@@ -2409,8 +2410,8 @@
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;"
             onclick="filtrarCategoria('joyeria', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/joyeria.jpg?v=5" alt="Orfebrería y joyería"
-                loading="lazy" width="900" height="700"></span>
+            <span class="cat-tile-media"><img src="assets/categorias/joyeria.jpg?v=6" alt="Orfebrería y joyería"
+                loading="lazy" width="900" height="700" style="object-position: center top;"></span>
             <span class="cat-tile-label">Orfebrería y joyería</span>
           </button>
         </div>

@@ -342,24 +342,39 @@
     }
 
     .page-hero-slide.slide-1 {
-      background-image: url('assets/hero_asociacion_3.webp?v=3');
+      background-image: url('assets/hero_asociacion_ok_1.webp?v=1');
       background-position: center 24%;
-      animation-delay: -2s;
+      animation-delay: -1.2s;
     }
     .page-hero-slide.slide-2 {
-      background-image: url('assets/hero_asociacion_2.webp?v=3');
-      background-position: center 38%;
-      animation-delay: 6s;
+      background-image: url('assets/hero_asociacion_ok_2.webp?v=1');
+      background-position: center 22%;
+      animation-delay: 6.8s;
     }
     .page-hero-slide.slide-3 {
-      background-image: url('assets/hero_asociacion_4.webp?v=3');
-      background-position: center 34%;
-      animation-delay: 14s;
+      background-image: url('assets/hero_asociacion_ok_3.webp?v=1');
+      background-position: center 36%;
+      animation-delay: 14.8s;
     }
     .page-hero-slide.slide-4 {
-      background-image: url('assets/hero_asociacion_5.webp?v=1');
-      background-position: center 34%;
-      animation-delay: 22s;
+      background-image: url('assets/hero_asociacion_ok_4.webp?v=1');
+      background-position: center 26%;
+      animation-delay: 22.8s;
+    }
+
+    @media (max-width: 768px) {
+      .page-hero-slide.slide-1 {
+        background-image: url('assets/hero_asociacion_ok_1_mobile.webp?v=1');
+        background-position: center 26%;
+      }
+      .page-hero-slide.slide-2 {
+        background-image: url('assets/hero_asociacion_ok_2_mobile.webp?v=1');
+        background-position: 42% 22%;
+      }
+      .page-hero-slide.slide-3 {
+        background-image: url('assets/hero_asociacion_ok_3_mobile.webp?v=1');
+        background-position: center 36%;
+      }
     }
 
     @keyframes asocHeroLoop {
@@ -367,13 +382,13 @@
         opacity: 0;
         transform: scale(1.0) translate3d(0, 0, 0);
       }
-      6% {
+      4% {
+        opacity: 0.68;
+      }
+      21% {
         opacity: 0.68;
       }
       25% {
-        opacity: 0.68;
-      }
-      33% {
         opacity: 0;
         transform: scale(1.045) translate3d(-0.6%, -0.3%, 0);
       }
@@ -399,9 +414,9 @@
       z-index: 1;
       background: radial-gradient(
         ellipse at 50% 48%,
-        rgba(250, 246, 243, 0.56) 0%,
-        rgba(244, 238, 235, 0.30) 56%,
-        rgba(232, 223, 220, 0.16) 100%
+        rgba(250, 246, 243, 0.66) 0%,
+        rgba(244, 238, 235, 0.36) 56%,
+        rgba(232, 223, 220, 0.18) 100%
       );
       pointer-events: none;
     }
@@ -412,11 +427,11 @@
     }
 
     .page-hero-monogram {
-      width: clamp(185px, 22vw, 236px);
+      width: clamp(140px, 16vw, 178px);
       height: auto;
       margin-bottom: 12px;
-      opacity: 0.94;
-      filter: drop-shadow(0 6px 16px rgba(24, 30, 38, 0.22));
+      opacity: 0.95;
+      filter: contrast(1.08) brightness(0.88) drop-shadow(0 6px 16px rgba(24, 30, 38, 0.24));
     }
 
     .page-overline {
@@ -444,7 +459,9 @@
 
     .page-hero-light p {
       font-size: 16px;
-      color: var(--color-text-muted);
+      color: #2b2625;
+      font-weight: 500;
+      text-shadow: 0 1px 10px rgba(255, 255, 255, 0.72);
       max-width: 700px;
       margin: 0 auto;
       line-height: 1.65;
@@ -826,7 +843,7 @@
     </div>
     <div class="page-hero-veil" aria-hidden="true"></div>
     <div class="container">
-      <img src="assets/logo_apa_hero_medallon.webp?v=4" alt="Monograma A.P.A" class="page-hero-monogram" width="1046" height="672">
+      <img src="assets/logo_apa_hero_translucent.webp?v=6" alt="Monograma A.P.A" class="page-hero-monogram" width="780" height="841">
       <div><span class="page-overline">Asociación Civil de Plateros y Plateras Argentinos</span></div>
       <h2>LA ASOCIACIÓN</h2>
       <p>

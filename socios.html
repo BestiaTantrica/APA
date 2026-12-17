@@ -1364,15 +1364,15 @@
           <div class="form-grid-2">
             <div class="form-field">
               <label for="f_nombre">Nombre <span class="req-star">*</span></label>
-              <input type="text" id="f_nombre" name="nombre" required autocomplete="given-name">
+              <input type="text" id="f_nombre" name="nombre" required maxlength="80" autocomplete="given-name">
             </div>
             <div class="form-field">
               <label for="f_apellido">Apellido <span class="req-star">*</span></label>
-              <input type="text" id="f_apellido" name="apellido" required autocomplete="family-name">
+              <input type="text" id="f_apellido" name="apellido" required maxlength="80" autocomplete="family-name">
             </div>
             <div class="form-field">
               <label for="f_dni">DNI <span class="req-star">*</span></label>
-              <input type="text" id="f_dni" name="dni" required inputmode="numeric" placeholder="Sin puntos ni guiones">
+              <input type="text" id="f_dni" name="dni" required maxlength="20" inputmode="numeric" placeholder="Sin puntos ni guiones">
             </div>
             <div class="form-field">
               <label for="f_fecha_nac">Fecha de nacimiento <span class="req-star">*</span></label>
@@ -1384,15 +1384,15 @@
           <div class="form-grid-2">
             <div class="form-field">
               <label for="f_direccion">Dirección <span class="req-star">*</span></label>
-              <input type="text" id="f_direccion" name="direccion" required autocomplete="street-address">
+              <input type="text" id="f_direccion" name="direccion" required maxlength="140" autocomplete="street-address">
             </div>
             <div class="form-field">
               <label for="f_localidad">Localidad <span class="req-star">*</span></label>
-              <input type="text" id="f_localidad" name="localidad" required autocomplete="address-level2">
+              <input type="text" id="f_localidad" name="localidad" required maxlength="80" autocomplete="address-level2">
             </div>
             <div class="form-field">
               <label for="f_cp">Código Postal <span class="req-star">*</span></label>
-              <input type="text" id="f_cp" name="codigo_postal" required autocomplete="postal-code">
+              <input type="text" id="f_cp" name="codigo_postal" required maxlength="15" autocomplete="postal-code">
             </div>
             <div class="form-field">
               <label for="f_provincia">Provincia <span class="req-star">*</span></label>
@@ -1431,12 +1431,12 @@
           <div class="form-grid-2">
             <div class="form-field">
               <label for="f_telefono">Teléfono / WhatsApp <span class="req-star">*</span></label>
-              <input type="tel" id="f_telefono" name="telefono" required autocomplete="tel"
+              <input type="tel" id="f_telefono" name="telefono" required maxlength="40" autocomplete="tel"
                 placeholder="Ej: +54 9 11 …">
             </div>
             <div class="form-field">
               <label for="f_email">Correo electrónico (Email) <span class="req-star">*</span></label>
-              <input type="email" id="f_email" name="email" required autocomplete="email">
+              <input type="email" id="f_email" name="email" required maxlength="120" autocomplete="email">
             </div>
           </div>
 
@@ -1446,16 +1446,16 @@
           <div class="form-grid-2">
             <div class="form-field">
               <label for="f_instagram">Instagram</label>
-              <input type="text" id="f_instagram" name="instagram" placeholder="@usuario o enlace">
+              <input type="text" id="f_instagram" name="instagram" maxlength="120" placeholder="@usuario o enlace">
             </div>
             <div class="form-field">
               <label for="f_facebook">Facebook</label>
-              <input type="text" id="f_facebook" name="facebook" placeholder="Nombre o enlace">
+              <input type="text" id="f_facebook" name="facebook" maxlength="120" placeholder="Nombre o enlace">
             </div>
           </div>
           <div class="form-field" style="margin-top: 14px;">
             <label for="f_web">Página Web</label>
-            <input type="text" id="f_web" name="pagina_web" placeholder="Ej: https://… o tudominio.com">
+            <input type="text" id="f_web" name="pagina_web" maxlength="200" placeholder="Ej: https://… o tudominio.com">
           </div>
 
           <div class="form-block-heading">4. Experiencia en el Oficio</div>
@@ -1477,7 +1477,7 @@
             <div class="form-field" style="margin-bottom: 0;">
               <label for="f_escuela">Indique si se encuentra en nivel inicial o avanzado, y en qué Escuela o Taller toma
                 clases <span class="req-star">*</span></label>
-              <textarea id="f_escuela" name="escuela_taller" rows="2"
+              <textarea id="f_escuela" name="escuela_taller" rows="2" maxlength="400"
                 placeholder="Ej: Nivel inicial / avanzado — Escuela o Taller…"></textarea>
             </div>
           </div>
@@ -1505,19 +1505,19 @@
           <div class="form-field">
             <label for="f_formacion">¿Ha tenido alguna formación en el oficio? ¿Cuál? <span
                 class="req-star">*</span></label>
-            <textarea id="f_formacion" name="formacion" rows="2" required></textarea>
+            <textarea id="f_formacion" name="formacion" rows="2" required maxlength="600"></textarea>
           </div>
 
           <div class="form-field">
             <label for="f_referencias">Mencione por favor dos orfebres que puedan referenciar su trabajo o estudio <span
                 class="req-star">*</span></label>
-            <textarea id="f_referencias" name="referencias" rows="2" required
+            <textarea id="f_referencias" name="referencias" rows="2" required maxlength="400"
               placeholder="Nombre y apellido de dos colegas u orfebres de referencia"></textarea>
           </div>
 
           <div class="form-field">
             <label for="f_observaciones">Observaciones o sugerencias (opcional)</label>
-            <textarea id="f_observaciones" name="observaciones" rows="2"></textarea>
+            <textarea id="f_observaciones" name="observaciones" rows="2" maxlength="800"></textarea>
           </div>
 
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 20px;">
@@ -1805,7 +1805,19 @@
           const mailHref = 'mailto:asocplaterosarg@gmail.com?subject=' + encodeURIComponent('Preinscripción Socio A.P.A - ' + payload.nombre + ' ' + payload.apellido) + '&body=' + encodeURIComponent(mailBody);
           window.pulseTrack?.('form:asociarse_mailto');
           feedback.className = 'form-feedback success';
-          feedback.innerHTML = '<strong>Vista previa local lista.</strong> Falta pegar la URL <code>/exec</code> del Apps Script en <code>APA_ASOCIARSE_SCRIPT_URL</code> para guardarlo automático en la planilla de Drive; mientras tanto podés enviarlo directo por mail haciendo clic <a href="' + mailHref + '" data-pulse-event="form:asociarse_mailto_clic" style="text-decoration:underline; font-weight:700;">aquí (abrir correo a asocplaterosarg@gmail.com)</a>.';
+          feedback.textContent = '';
+          const previewStrong = document.createElement('strong');
+          previewStrong.textContent = 'Vista previa local lista.';
+          feedback.appendChild(previewStrong);
+          feedback.appendChild(document.createTextNode(' Falta pegar la URL /exec del Apps Script en APA_ASOCIARSE_SCRIPT_URL para guardarlo automático en la planilla de Drive; mientras tanto podés enviarlo directo por mail haciendo clic '));
+          const mailAnchor = document.createElement('a');
+          mailAnchor.href = mailHref;
+          mailAnchor.setAttribute('data-pulse-event', 'form:asociarse_mailto_clic');
+          mailAnchor.style.textDecoration = 'underline';
+          mailAnchor.style.fontWeight = '700';
+          mailAnchor.textContent = 'aquí (abrir correo a asocplaterosarg@gmail.com)';
+          feedback.appendChild(mailAnchor);
+          feedback.appendChild(document.createTextNode('.'));
           return;
         }
 

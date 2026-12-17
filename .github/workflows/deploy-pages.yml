@@ -43,6 +43,8 @@ jobs:
             --exclude='videos/manos plateras presentacion.mp4' \
             --exclude='hero_atelier_loop.mp4' \
             --exclude='libro_desde_el_origen_completo*' \
+            --exclude='libro_desde_el_origen.png' \
+            --exclude='libro_manos_plateras.png' \
             --exclude='libro_*_old.png' \
             --exclude='foto_pieza_*_old*' \
             --exclude='*.pdf' \

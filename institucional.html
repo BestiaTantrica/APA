@@ -761,7 +761,7 @@
         <a href="socios.html" class="nav-link">Socios</a>
       </nav>
 
-      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú">
+      <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
         <span>Menú</span>
         <span id="mobileMenuIcon">&#9776;</span>
       </button>
@@ -940,7 +940,7 @@
 
         <div class="group-subheading">Revisores de Cuentas</div>
         <div class="group-text">
-          <strong>Titulares:</strong> Diego Zúcalo &bull; Dino Rocco &bull; Gonzalo Suárez Lopez<br>
+          <strong>Titulares:</strong> Diego Zúcalo &bull; Dino Rocco &bull; Gonzalo Suárez López<br>
           <strong>Suplente:</strong> Ariel Guede
         </div>
       </div>
@@ -1059,9 +1059,11 @@
     function toggleMobileMenu() {
       const drawer = document.getElementById('mobileDrawer');
       const icon = document.getElementById('mobileMenuIcon');
+      const btn = document.querySelector('.mobile-menu-toggle');
       drawer.classList.toggle('open');
       const isOpen = drawer.classList.contains('open');
       icon.innerHTML = isOpen ? '&times;' : '&#9776;';
+      if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       if (isOpen) {
         window.pulseTrack?.('nav:menu_movil');
       }

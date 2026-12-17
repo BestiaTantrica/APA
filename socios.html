@@ -1107,7 +1107,7 @@
         <a href="socios.html" class="nav-link active">Socios</a>
       </nav>
 
-      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú">
+      <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
         <span>Menú</span>
         <span id="mobileMenuIcon">&#9776;</span>
       </button>
@@ -1640,9 +1640,11 @@
     function toggleMobileMenu() {
       const drawer = document.getElementById('mobileDrawer');
       const icon = document.getElementById('mobileMenuIcon');
+      const btn = document.querySelector('.mobile-menu-toggle');
       drawer.classList.toggle('open');
       const isOpen = drawer.classList.contains('open');
       icon.innerHTML = isOpen ? '&times;' : '&#9776;';
+      if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       if (isOpen) {
         window.pulseTrack?.('nav:menu_movil');
       }
@@ -1829,8 +1831,14 @@
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
           });
-          const dataRes = await res.json().catch(() => ({ ok: res.ok }));
-          if (!res.ok || dataRes.ok === false) throw new Error(dataRes.error || ('HTTP ' + res.status));
+          let dataRes = null;
+          try {
+            dataRes = await res.json();
+          } catch (parseErr) {
+            dataRes = null;
+          }
+          const confirmedOk = dataRes && (dataRes.ok === true || dataRes.result === 'success' || dataRes.status === 'ok');
+          if (!res.ok || !confirmedOk) throw new Error((dataRes && dataRes.error) || ('HTTP ' + res.status));
           window.pulseTrack?.('form:asociarse_ok');
           form.reset();
           toggleEscuelaField(false);

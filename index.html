@@ -1468,7 +1468,7 @@
 
     .novedades-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 380px));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 380px));
       gap: 24px;
     }
 
@@ -2077,7 +2077,7 @@
         <a href="socios.html" class="nav-link">Socios</a>
       </nav>
 
-      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú">
+      <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
         <span>Menú</span>
         <span id="mobileMenuIcon">&#9776;</span>
       </button>
@@ -2435,39 +2435,39 @@
 
         <div class="filter-bar-scroll-container">
           <div class="filter-bar">
-            <button class="filter-btn active" data-cat="todas" style="--cat-color: #362f2d; --cat-ink: #ffffff;"
+            <button type="button" class="filter-btn active" data-cat="todas" style="--cat-color: #362f2d; --cat-ink: #ffffff;"
               onclick="filtrarCategoria('todas', this)">
               Todas las obras
             </button>
-            <button class="filter-btn" data-cat="criolla" style="--cat-color: #6e3031; --cat-ink: #ffffff;"
+            <button type="button" class="filter-btn" data-cat="criolla" style="--cat-color: #6e3031; --cat-ink: #ffffff;"
               onclick="filtrarCategoria('criolla', this)">
               Platería criolla
             </button>
-            <button class="filter-btn" data-cat="civil" style="--cat-color: #4d4458; --cat-ink: #ffffff;"
+            <button type="button" class="filter-btn" data-cat="civil" style="--cat-color: #4d4458; --cat-ink: #ffffff;"
               onclick="filtrarCategoria('civil', this)">
               Platería civil
             </button>
-            <button class="filter-btn" data-cat="religiosa" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;"
+            <button type="button" class="filter-btn" data-cat="religiosa" style="--cat-color: #c8e1e5; --cat-ink: #1d2733;"
               onclick="filtrarCategoria('religiosa', this)">
               Platería religiosa
             </button>
-            <button class="filter-btn" data-cat="contemporanea" style="--cat-color: #8497ab; --cat-ink: #14202e;"
+            <button type="button" class="filter-btn" data-cat="contemporanea" style="--cat-color: #8497ab; --cat-ink: #14202e;"
               onclick="filtrarCategoria('contemporanea', this)">
               Platería contemporánea
             </button>
-            <button class="filter-btn" data-cat="uso" style="--cat-color: #d3ccd8; --cat-ink: #2a2431;"
+            <button type="button" class="filter-btn" data-cat="uso" style="--cat-color: #d3ccd8; --cat-ink: #2a2431;"
               onclick="filtrarCategoria('uso', this)">
               Platería de uso
             </button>
-            <button class="filter-btn" data-cat="cuchilleria" style="--cat-color: #362f2d; --cat-ink: #ffffff;"
+            <button type="button" class="filter-btn" data-cat="cuchilleria" style="--cat-color: #362f2d; --cat-ink: #ffffff;"
               onclick="filtrarCategoria('cuchilleria', this)">
               Cuchillería
             </button>
-            <button class="filter-btn" data-cat="mapuche" style="--cat-color: #b9cbc4; --cat-ink: #1c2b27;"
+            <button type="button" class="filter-btn" data-cat="mapuche" style="--cat-color: #b9cbc4; --cat-ink: #1c2b27;"
               onclick="filtrarCategoria('mapuche', this)">
               Platería mapuche
             </button>
-            <button class="filter-btn" data-cat="joyeria" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;"
+            <button type="button" class="filter-btn" data-cat="joyeria" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;"
               onclick="filtrarCategoria('joyeria', this)">
               Orfebrería y joyería
             </button>
@@ -2572,7 +2572,7 @@
     <div class="modal-video-dialog" id="modalDialogLibro">
       <div class="modal-video-header">
         <div class="modal-video-title" id="modalVideoTitulo">Presentación Audiovisual</div>
-        <button class="modal-video-close" onclick="cerrarVideoLibro()" aria-label="Cerrar video">&times;</button>
+        <button type="button" class="modal-video-close" onclick="cerrarVideoLibro()" aria-label="Cerrar video">&times;</button>
       </div>
       <div class="modal-video-player-box">
         <video id="playerLibroModal" controls playsinline webkit-playsinline preload="metadata"></video>
@@ -2695,9 +2695,11 @@
     function toggleMobileMenu() {
       const drawer = document.getElementById('mobileDrawer');
       const icon = document.getElementById('mobileMenuIcon');
+      const btn = document.querySelector('.mobile-menu-toggle');
       drawer.classList.toggle('open');
       const isOpen = drawer.classList.contains('open');
       icon.innerHTML = isOpen ? '&times;' : '&#9776;';
+      if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       if (isOpen) {
         window.pulseTrack?.('nav:menu_movil');
       }
@@ -2706,8 +2708,10 @@
     function closeMobileMenu() {
       const drawer = document.getElementById('mobileDrawer');
       const icon = document.getElementById('mobileMenuIcon');
+      const btn = document.querySelector('.mobile-menu-toggle');
       if (drawer) drawer.classList.remove('open');
       if (icon) icon.innerHTML = '&#9776;';
+      if (btn) btn.setAttribute('aria-expanded', 'false');
     }
 
     function actualizarEstadoBotonesLibro(panelId, isOpen) {
@@ -2842,7 +2846,7 @@
         const pal = APA_PALETTE[obra.catKey] || APA_PALETTE.civil;
         const imgClass = obra.fitMode === 'contain' ? 'piece-photo-fit' : 'piece-photo';
         const badgeLabel = obra.esExtra ? (obra.catLabel + ' • Extra') : obra.catLabel;
-        const safeImg = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
+        const safeImg = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=6';
 
         const catsList = obra.catKeys && obra.catKeys.length ? obra.catKeys : [obra.catKey];
         const dotsHtml = catsList.map(ck => {
@@ -2855,7 +2859,7 @@
           <button type="button" class="piece-card" data-category="${sanitizarHTML(catsList.join(','))}" onclick="abrirDetalleObra(${idx})">
             <div class="piece-photo-container">
               <div class="piece-category-dots">${dotsHtml}</div>
-              <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(obra.titulo)}" class="${imgClass}" loading="lazy" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=5'">
+              <img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(obra.titulo)}" class="${imgClass}" loading="lazy" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=6'">
             </div>
             <div class="piece-body">
               <h4 class="piece-name">${sanitizarHTML(obra.titulo)}</h4>
@@ -3042,7 +3046,7 @@
       const socialsEl = document.getElementById('obraModalSocials');
       const waBtn = document.getElementById('obraModalWaBtn');
 
-      const img1 = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
+      const img1 = validarUrlSegura(obra.imgPrincipal, false) || 'assets/logo_apa_hero_translucent.webp?v=6';
       const img2Candidate = validarUrlSegura(obra.imgDetalle, false);
       const img2 = (img2Candidate && img2Candidate !== img1) ? img2Candidate : '';
 
@@ -3053,7 +3057,7 @@
         thumbsBox.style.display = 'flex';
         thumbsBox.innerHTML = `
           <button type="button" class="modal-obra-thumb active" data-img-src="${sanitizarHTML(img1)}">
-            <img src="${sanitizarHTML(img1)}" alt="Vista principal" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=5'">
+            <img src="${sanitizarHTML(img1)}" alt="Vista principal" onerror="this.src='assets/logo_apa_hero_translucent.webp?v=6'">
             <span>1. Obra completa</span>
           </button>
           <button type="button" class="modal-obra-thumb" data-img-src="${sanitizarHTML(img2)}">
@@ -3134,7 +3138,7 @@
 
     function cerrarDetalleObra(fromPopState) {
       const modal = document.getElementById('obraModal');
-      if (!modal || modal.style.display === 'none') return;
+      if (!modal || modal.style.display !== 'flex') return;
       modal.style.display = 'none';
       document.body.style.overflow = '';
       if (activeModalHistory === 'obra') {
@@ -3182,7 +3186,7 @@
 
     function cerrarVideoLibro(fromPopState) {
       const modal = document.getElementById('videoModalLibro');
-      if (!modal || modal.style.display === 'none') return;
+      if (!modal || modal.style.display !== 'flex') return;
       const player = document.getElementById('playerLibroModal');
       if (document.fullscreenElement && document.exitFullscreen) {
         document.exitFullscreen().catch(() => { });
@@ -3403,12 +3407,16 @@
           const r = rows[i];
           const titulo = (r && r[cTitulo] ? r[cTitulo] : '').trim();
           if (!titulo) continue;
+          let enlaceRaw = (r[cEnlace] || '').trim();
+          if (enlaceRaw && !/^https?:\/\//i.test(enlaceRaw) && /^[a-z0-9.-]+\.[a-z]{2,}(\/|$)/i.test(enlaceRaw)) {
+            enlaceRaw = 'https://' + enlaceRaw.replace(/^\/+/, '');
+          }
           items.push({
             fecha: (r[cFecha] || '').trim(),
             titulo,
             descripcion: (r[cDesc] || '').trim(),
             imagen: obtenerUrlImagenDrive(r[cImagen] || ''),
-            enlace: (r[cEnlace] || '').trim(),
+            enlace: enlaceRaw,
             textoEnlace: 'Ver publicación ↗'
           });
         }
@@ -3525,7 +3533,7 @@
               subtitulo: (r[cSubtitulo] || '').trim() || prev.subtitulo || 'Libro Oficial A.P.A',
               prologo: (r[cPrologo] || '').trim() || prev.prologo || '',
               ficha: (r[cFicha] || '').trim() || prev.ficha || '',
-              imagen: obtenerUrlImagenDrive((r[cImagen] || '').trim()) || prev.imagen || 'assets/logo_apa_hero_translucent.webp?v=5',
+              imagen: obtenerUrlImagenDrive((r[cImagen] || '').trim()) || prev.imagen || 'assets/logo_apa_hero_translucent.webp?v=6',
               escala: escala || prev.escala || ''
             });
           }
@@ -3540,7 +3548,7 @@
             const pid = 'detalleLibroNuevo' + idxBook;
             const phone = normalizarTelefonoWhatsAppAR(b.wa);
             const waUrl = 'https://wa.me/' + phone + '?text=' + encodeURIComponent('Hola, vi el portal oficial de A.P.A y quisiera adquirir un ejemplar del libro ' + b.titulo);
-            const safeImg = validarUrlSegura(b.imagen, false) || 'assets/logo_apa_hero_translucent.webp?v=5';
+            const safeImg = validarUrlSegura(b.imagen, false) || 'assets/logo_apa_hero_translucent.webp?v=6';
             const prologoParagraphs = b.prologo
               ? b.prologo.split(/\n+/).filter(Boolean).map(p => `<p>${sanitizarHTML(p)}</p>`).join('')
               : '';

@@ -407,8 +407,9 @@
       height: 100%;
       background-size: cover;
       background-position: center;
+      transform-origin: center center;
       opacity: 0;
-      will-change: opacity;
+      will-change: transform, opacity;
       animation: heroMacroLoop 28s infinite ease-in-out;
     }
 
@@ -449,6 +450,7 @@
     @keyframes heroMacroLoop {
       0% {
         opacity: 0;
+        transform: scale(1.0) translate3d(0, 0, 0);
       }
 
       3% {
@@ -461,10 +463,12 @@
 
       31% {
         opacity: 0;
+        transform: scale(1.10) translate3d(0, -0.6%, 0);
       }
 
       100% {
         opacity: 0;
+        transform: scale(1.10) translate3d(0, -0.6%, 0);
       }
     }
 
@@ -1527,6 +1531,7 @@
       font-size: 14.5px;
       color: var(--color-text-muted);
       line-height: 1.65;
+      white-space: pre-line;
       flex: 1;
     }
 
@@ -2408,7 +2413,7 @@
           </button>
           <button type="button" class="cat-tile visual-category-card" style="--cat-color: #c8b9b9; --cat-ink: #2b2326;"
             onclick="filtrarCategoria('joyeria', this)">
-            <span class="cat-tile-media"><img src="assets/categorias/joyeria.jpg?v=6" alt="Orfebrería y joyería"
+            <span class="cat-tile-media"><img src="assets/categorias/joyeria.jpg?v=7" alt="Orfebrería y joyería"
                 loading="lazy" width="900" height="700" style="object-position: center top;"></span>
             <span class="cat-tile-label">Orfebrería y joyería</span>
           </button>
@@ -3369,16 +3374,31 @@
         if (!res.ok) return;
         const rows = parseCSV(await res.text());
         if (!rows || rows.length <= 1) return;
+
+        const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        const headers = rows[0].map(norm);
+        const findCol = (patterns, fallbackIdx) => {
+          const found = headers.findIndex(h => patterns.some(p => h.includes(p)));
+          return found >= 0 ? found : fallbackIdx;
+        };
+
+        const cTitulo = findCol(['titulo'], 1);
+        const cFecha = findCol(['fecha', 'lugar'], 2);
+        const cImagen = findCol(['imagen', 'flyer', 'foto'], 3);
+        const cEnlace = findCol(['enlace', 'link', 'url'], 4);
+        const cDesc = findCol(['descripcion', 'resena', 'texto', 'detalle'], 5);
+
         const items = [];
         for (let i = 1; i < rows.length; i++) {
           const r = rows[i];
-          if (!r || !r[1]) continue;
+          const titulo = (r && r[cTitulo] ? r[cTitulo] : '').trim();
+          if (!titulo) continue;
           items.push({
-            fecha: (r[2] || '').trim(),
-            titulo: (r[1] || '').trim(),
-            descripcion: (r[3] || '').trim(),
-            imagen: obtenerUrlImagenDrive(r[4] || ''),
-            enlace: (r[5] || '').trim(),
+            fecha: (r[cFecha] || '').trim(),
+            titulo,
+            descripcion: (r[cDesc] || '').trim(),
+            imagen: obtenerUrlImagenDrive(r[cImagen] || ''),
+            enlace: (r[cEnlace] || '').trim(),
             textoEnlace: 'Ver publicación ↗'
           });
         }

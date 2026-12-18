@@ -67,7 +67,11 @@
     body {
       scroll-behavior: smooth;
       max-width: 100%;
-      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
+    section[id] {
+      scroll-margin-top: 92px;
     }
 
     body {
@@ -282,6 +286,10 @@
         flex-shrink: 0;
       }
 
+      section[id] {
+        scroll-margin-top: 152px;
+      }
+
       .mobile-quick-nav {
         display: flex;
         flex-wrap: wrap;
@@ -289,18 +297,21 @@
         align-items: center;
         background: rgba(46, 41, 40, 0.98);
         border-top: 1px solid rgba(255, 255, 255, 0.1);
-        padding: 6px 12px;
-        gap: 4px 14px;
+        padding: 4px 8px;
+        gap: 2px 4px;
       }
 
       .mobile-quick-nav a {
         flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
         font-size: 10px;
         font-weight: 400;
-        letter-spacing: 1.4px;
+        letter-spacing: 1.3px;
         text-transform: uppercase;
         color: #eceae8;
-        padding: 6px 2px;
+        padding: 8px 9px;
         white-space: nowrap;
         border-bottom: 2px solid transparent;
       }
@@ -731,9 +742,28 @@
       font-size: 12.5px;
       color: #9e9896;
     }
+
+    .footer-bottom-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-credit-link {
+      color: #cbc6c4;
+      text-decoration: underline;
+      text-decoration-color: rgba(255, 255, 255, 0.25);
+      text-underline-offset: 3px;
+      transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    }
+
+    .footer-credit-link:hover {
+      color: #ffffff;
+      text-decoration-color: rgba(255, 255, 255, 0.75);
+    }
   </style>
-  <script src="assets/js/apa-analytics.js?v=2" defer></script>
-  <script defer src="https://ecomarvex.com/pulse/tracker.js" data-site="platerosargentinos"></script>
+  <script src="assets/js/apa-analytics.js?v=3" defer></script>
 </head>
 
 <body>
@@ -742,12 +772,12 @@
   <header>
     <div class="header-atelier">
       <nav class="nav-group-left">
-        <a href="/" class="nav-link">Inicio</a>
-        <a href="/#libros" class="nav-link">Libros</a>
-        <a href="/#disciplinas" class="nav-link">Categorías</a>
+        <a href="/" class="nav-link" data-pulse-event="nav:inicio">Inicio</a>
+        <a href="/#libros" class="nav-link" data-pulse-event="nav:libros">Libros</a>
+        <a href="/#novedades" class="nav-link" data-pulse-event="nav:novedades">Oficio y Cultura</a>
       </nav>
 
-      <a href="/" class="brand-center">
+      <a href="/" class="brand-center" data-pulse-event="nav:brand">
         <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
@@ -756,9 +786,9 @@
       </a>
 
       <nav class="nav-group-right">
-        <a href="/#catalogo" class="nav-link">Obras y Autores</a>
-        <a href="institucional.html" class="nav-link active">La Asociación</a>
-        <a href="socios.html" class="nav-link">Socios</a>
+        <a href="/#catalogo" class="nav-link" data-pulse-event="nav:catalogo">Obras y Autores</a>
+        <a href="institucional.html" class="nav-link active" data-pulse-event="nav:institucional">La Asociación</a>
+        <a href="socios.html" class="nav-link" data-pulse-event="nav:socios">Socios</a>
       </nav>
 
       <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
@@ -768,22 +798,22 @@
     </div>
 
     <nav class="mobile-quick-nav" aria-label="Navegación rápida">
-      <a href="/">Inicio</a>
-      <a href="/#libros">Libros</a>
-      <a href="/#disciplinas">Categorías</a>
-      <a href="/#catalogo">Obras y Autores</a>
-      <a href="institucional.html" class="active">La Asociación</a>
-      <a href="socios.html">Socios</a>
+      <a href="/" data-pulse-event="nav_movil:inicio">Inicio</a>
+      <a href="/#libros" data-pulse-event="nav_movil:libros">Libros</a>
+      <a href="/#novedades" data-pulse-event="nav_movil:novedades">Oficio y Cultura</a>
+      <a href="/#catalogo" data-pulse-event="nav_movil:catalogo">Obras y Autores</a>
+      <a href="institucional.html" class="active" data-pulse-event="nav_movil:institucional">La Asociación</a>
+      <a href="socios.html" data-pulse-event="nav_movil:socios">Socios</a>
     </nav>
 
     <nav class="mobile-drawer" id="mobileDrawer">
-      <a href="/">Inicio</a>
-      <a href="/#libros">Libros de A.P.A</a>
-      <a href="/#disciplinas">Categorías del oficio</a>
-      <a href="/#catalogo">Obras y Autores</a>
-      <a href="/#novedades">Oficio y Cultura</a>
-      <a href="institucional.html">La Asociación</a>
-      <a href="socios.html">Socios</a>
+      <a href="/" data-pulse-event="drawer:inicio">Inicio</a>
+      <a href="/#libros" data-pulse-event="drawer:libros">Libros de A.P.A</a>
+      <a href="/#disciplinas" data-pulse-event="drawer:disciplinas">Categorías del oficio</a>
+      <a href="/#catalogo" data-pulse-event="drawer:catalogo">Obras y Autores</a>
+      <a href="/#novedades" data-pulse-event="drawer:novedades">Oficio y Cultura</a>
+      <a href="institucional.html" data-pulse-event="drawer:institucional">La Asociación</a>
+      <a href="socios.html" data-pulse-event="drawer:socios">Socios</a>
     </nav>
   </header>
 
@@ -1050,7 +1080,12 @@
       <div class="footer-bottom">
         <div>&copy; 2026 Asociación Civil de Plateros y Plateras Argentinos (A.P.A) &bull; Las Flores, República
           Argentina</div>
-        <div>Patrimonio Cultural Vivo</div>
+        <div class="footer-bottom-meta">
+          <span>Patrimonio Cultural Vivo</span>
+          <span aria-hidden="true">&bull;</span>
+          <a href="https://bestiatantrica.github.io/?utm_source=platerosargentinos&utm_medium=footer&utm_campaign=credito_web"
+            target="_blank" rel="noopener" data-pulse-event="credito:bestiat" class="footer-credit-link">Desarrollo web: Tomás Reis</a>
+        </div>
       </div>
     </div>
   </footer>

@@ -82,7 +82,11 @@
     html {
       scroll-behavior: smooth;
       max-width: 100%;
-      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
+    section[id] {
+      scroll-margin-top: 88px;
     }
 
     body {
@@ -93,7 +97,7 @@
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       max-width: 100%;
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
     h1,
@@ -315,6 +319,10 @@
         flex-shrink: 0;
       }
 
+      section[id] {
+        scroll-margin-top: 148px;
+      }
+
       .mobile-quick-nav {
         display: flex;
         flex-wrap: wrap;
@@ -322,18 +330,21 @@
         align-items: center;
         background: rgba(46, 41, 40, 0.98);
         border-top: 1px solid rgba(255, 255, 255, 0.1);
-        padding: 6px 12px;
-        gap: 4px 14px;
+        padding: 4px 8px;
+        gap: 2px 4px;
       }
 
       .mobile-quick-nav a {
         flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
         font-size: 10px;
         font-weight: 400;
-        letter-spacing: 1.4px;
+        letter-spacing: 1.3px;
         text-transform: uppercase;
         color: #eceae8;
-        padding: 6px 2px;
+        padding: 8px 9px;
         white-space: nowrap;
         border-bottom: 2px solid transparent;
       }
@@ -555,7 +566,7 @@
       z-index: 10;
       background-color: #ffffff;
       box-shadow: 0 -18px 46px rgba(20, 28, 40, 0.10);
-      overflow-x: hidden;
+      overflow-x: clip;
     }
 
     /* ENCABEZADOS DE SECCIÓN CON LA TIPOGRAFÍA DE LAS TAPAS (MAYÚSCULAS, SIN PUNTO FINAL) */
@@ -1508,6 +1519,18 @@
       display: block;
     }
 
+    .novedad-media-link {
+      cursor: pointer;
+    }
+
+    .novedad-media-link img {
+      transition: transform 0.28s ease;
+    }
+
+    .novedad-media-link:hover img {
+      transform: scale(1.02);
+    }
+
     .novedad-body {
       padding: 22px 24px 24px;
       display: flex;
@@ -1529,6 +1552,18 @@
       font-weight: 700;
       color: var(--color-cincel);
       line-height: 1.3;
+    }
+
+    .novedad-title-link {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .novedad-title-link:hover {
+      color: var(--apa-burgundy);
+      text-decoration: underline;
+      text-underline-offset: 3px;
     }
 
     .novedad-desc {
@@ -1638,6 +1673,7 @@
     }
 
     .modal-obra-main-frame {
+      position: relative;
       width: 100%;
       aspect-ratio: 1 / 1;
       background: #ffffff;
@@ -1654,6 +1690,104 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      cursor: zoom-in;
+    }
+
+    .modal-obra-zoom-btn {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 2;
+      background: rgba(24, 30, 38, 0.78);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-family: var(--font-book);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .modal-obra-zoom-btn:hover {
+      background: var(--apa-charcoal);
+      transform: translateY(-1px);
+    }
+
+    .lightbox-obra-backdrop {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      background: rgba(8, 10, 14, 0.94);
+      backdrop-filter: blur(6px);
+      z-index: 2300;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: max(18px, env(safe-area-inset-top)) 16px max(18px, env(safe-area-inset-bottom));
+    }
+
+    .lightbox-obra-close {
+      position: absolute;
+      top: max(14px, env(safe-area-inset-top));
+      right: 16px;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #ffffff;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 26px;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lightbox-obra-close:hover {
+      background: var(--crimson-seal);
+      border-color: var(--crimson-seal);
+    }
+
+    .lightbox-obra-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      max-width: 94vw;
+      max-height: 90dvh;
+    }
+
+    .lightbox-obra-stage img {
+      max-width: 94vw;
+      max-height: 82dvh;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 4px;
+      background: #ffffff;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      display: block;
+    }
+
+    .lightbox-obra-caption {
+      color: #e2e8f0;
+      font-size: 13px;
+      letter-spacing: 0.4px;
+      text-align: center;
+      max-width: 90vw;
     }
 
     .modal-obra-thumbs {
@@ -2047,9 +2181,28 @@
       font-size: 12.5px;
       color: #9e9896;
     }
+
+    .footer-bottom-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-credit-link {
+      color: #cbc6c4;
+      text-decoration: underline;
+      text-decoration-color: rgba(255, 255, 255, 0.25);
+      text-underline-offset: 3px;
+      transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    }
+
+    .footer-credit-link:hover {
+      color: #ffffff;
+      text-decoration-color: rgba(255, 255, 255, 0.75);
+    }
   </style>
-  <script src="assets/js/apa-analytics.js?v=2" defer></script>
-  <script defer src="https://ecomarvex.com/pulse/tracker.js" data-site="platerosargentinos"></script>
+  <script src="assets/js/apa-analytics.js?v=3" defer></script>
 </head>
 
 <body>
@@ -2058,12 +2211,12 @@
   <header>
     <div class="header-atelier">
       <nav class="nav-group-left">
-        <a href="/" class="nav-link active">Inicio</a>
-        <a href="#libros" class="nav-link">Libros</a>
-        <a href="#novedades" class="nav-link">Oficio y Cultura</a>
+        <a href="/" class="nav-link active" data-pulse-event="nav:inicio">Inicio</a>
+        <a href="#libros" class="nav-link" data-pulse-event="nav:libros">Libros</a>
+        <a href="#novedades" class="nav-link" data-pulse-event="nav:novedades">Oficio y Cultura</a>
       </nav>
 
-      <a href="/" class="brand-center">
+      <a href="/" class="brand-center" data-pulse-event="nav:brand">
         <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A" class="brand-logo-forged">
         <div class="brand-titles">
           <h1>Asociación Civil de Plateros y Plateras Argentinos</h1>
@@ -2072,9 +2225,9 @@
       </a>
 
       <nav class="nav-group-right">
-        <a href="#catalogo" class="nav-link">Obras y Autores</a>
-        <a href="institucional.html" class="nav-link">La Asociación</a>
-        <a href="socios.html" class="nav-link">Socios</a>
+        <a href="#catalogo" class="nav-link" data-pulse-event="nav:catalogo">Obras y Autores</a>
+        <a href="institucional.html" class="nav-link" data-pulse-event="nav:institucional">La Asociación</a>
+        <a href="socios.html" class="nav-link" data-pulse-event="nav:socios">Socios</a>
       </nav>
 
       <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Abrir menú" aria-expanded="false">
@@ -2084,21 +2237,21 @@
     </div>
 
     <nav class="mobile-quick-nav" aria-label="Navegación rápida">
-      <a href="/" class="active">Inicio</a>
-      <a href="#libros">Libros</a>
-      <a href="#novedades">Oficio y Cultura</a>
-      <a href="#catalogo">Obras y Autores</a>
-      <a href="institucional.html">La Asociación</a>
-      <a href="socios.html">Socios</a>
+      <a href="/" class="active" data-pulse-event="nav_movil:inicio">Inicio</a>
+      <a href="#libros" data-pulse-event="nav_movil:libros">Libros</a>
+      <a href="#novedades" data-pulse-event="nav_movil:novedades">Oficio y Cultura</a>
+      <a href="#catalogo" data-pulse-event="nav_movil:catalogo">Obras y Autores</a>
+      <a href="institucional.html" data-pulse-event="nav_movil:institucional">La Asociación</a>
+      <a href="socios.html" data-pulse-event="nav_movil:socios">Socios</a>
     </nav>
 
     <nav class="mobile-drawer" id="mobileDrawer">
-      <a href="/" onclick="closeMobileMenu()">Inicio</a>
-      <a href="#libros" onclick="closeMobileMenu()">Libros de A.P.A</a>
-      <a href="#novedades" onclick="closeMobileMenu()">Oficio y Cultura</a>
-      <a href="#catalogo" onclick="closeMobileMenu()">Obras y Autores</a>
-      <a href="institucional.html">La Asociación</a>
-      <a href="socios.html">Socios</a>
+      <a href="/" onclick="closeMobileMenu()" data-pulse-event="drawer:inicio">Inicio</a>
+      <a href="#libros" onclick="closeMobileMenu()" data-pulse-event="drawer:libros">Libros de A.P.A</a>
+      <a href="#novedades" onclick="closeMobileMenu()" data-pulse-event="drawer:novedades">Oficio y Cultura</a>
+      <a href="#catalogo" onclick="closeMobileMenu()" data-pulse-event="drawer:catalogo">Obras y Autores</a>
+      <a href="institucional.html" data-pulse-event="drawer:institucional">La Asociación</a>
+      <a href="socios.html" data-pulse-event="drawer:socios">Socios</a>
     </nav>
   </header>
 
@@ -2140,7 +2293,7 @@
             <div class="dorso-actions-group">
               <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen"
                 target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn"
-                data-pulse-event="libro:origen:wa">
+                data-pulse-event="libro:origen:wa_dorso">
                 Adquirir ejemplar
               </a>
               <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroOrigen"
@@ -2236,7 +2389,7 @@
             <div class="book-details-actions">
               <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Desde%20el%20Origen"
                 target="_blank" rel="noopener noreferrer" class="btn-book-white-primary"
-                data-pulse-event="libro:origen:wa">
+                data-pulse-event="libro:origen:wa_detalle">
                 Adquirir ejemplar
               </a>
               <button type="button" class="btn-book-white-secondary"
@@ -2256,7 +2409,7 @@
             <div class="dorso-actions-group">
               <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras"
                 target="_blank" rel="noopener noreferrer" class="btn-dorso-primary dorso-buy-btn"
-                data-pulse-event="libro:manos:wa">
+                data-pulse-event="libro:manos:wa_dorso">
                 Adquirir ejemplar
               </a>
               <button type="button" class="dorso-details-btn" data-book-toggle="detalleLibroManos"
@@ -2349,7 +2502,7 @@
             <div class="book-details-actions">
               <a href="https://wa.me/5491144485720?text=Hola%20Mart%C3%ADn%2C%20vi%20el%20portal%20oficial%20de%20A.P.A%20y%20quisiera%20adquirir%20un%20ejemplar%20del%20libro%20Manos%20Plateras"
                 target="_blank" rel="noopener noreferrer" class="btn-book-white-primary"
-                data-pulse-event="libro:manos:wa">
+                data-pulse-event="libro:manos:wa_detalle">
                 Adquirir ejemplar
               </a>
               <button type="button" class="btn-book-white-secondary"
@@ -2483,7 +2636,7 @@
               de piezas y cuota social en el Espacio Socios.</p>
           </div>
           <div class="socios-cta-buttons">
-            <a href="socios.html" class="btn-strip-outline">Ir a Espacio Socios</a>
+            <a href="socios.html" class="btn-strip-outline" data-pulse-event="catalogo:ir_socios">Ir a Espacio Socios</a>
           </div>
         </div>
 
@@ -2522,6 +2675,10 @@
       <div class="modal-obra-gallery">
         <div class="modal-obra-main-frame">
           <img id="obraModalMainImg" src="" alt="">
+          <button type="button" class="modal-obra-zoom-btn" id="obraModalZoomBtn"
+            aria-label="Ampliar fotografía de la obra">
+            Ampliar &#x2922;
+          </button>
         </div>
         <div class="modal-obra-thumbs" id="obraModalThumbs"></div>
       </div>
@@ -2564,6 +2721,17 @@
           <div class="modal-obra-note">Contacto directo por WhatsApp con el autor &bull; 0% comisión</div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX DE FOTOGRAFÍA AMPLIADA DE OBRA -->
+  <div class="lightbox-obra-backdrop" id="obraLightbox" role="dialog" aria-modal="true"
+    aria-label="Fotografía ampliada de la obra">
+    <button type="button" class="lightbox-obra-close" id="obraLightboxClose"
+      aria-label="Cerrar imagen ampliada">&times;</button>
+    <div class="lightbox-obra-stage" id="obraLightboxStage">
+      <img id="obraLightboxImg" src="" alt="">
+      <div class="lightbox-obra-caption" id="obraLightboxCaption"></div>
     </div>
   </div>
 
@@ -2623,7 +2791,12 @@
       <div class="footer-bottom">
         <div>&copy; 2026 Asociación Civil de Plateros y Plateras Argentinos (A.P.A) &bull; Las Flores, República
           Argentina</div>
-        <div>Patrimonio Cultural Vivo</div>
+        <div class="footer-bottom-meta">
+          <span>Patrimonio Cultural Vivo</span>
+          <span aria-hidden="true">&bull;</span>
+          <a href="https://bestiatantrica.github.io/?utm_source=platerosargentinos&utm_medium=footer&utm_campaign=credito_web"
+            target="_blank" rel="noopener" data-pulse-event="credito:bestiat" class="footer-credit-link">Desarrollo web: Tomás Reis</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -2826,10 +2999,10 @@
               Se encuentra abierta la recepción de fichas técnicas y fotografías de obras para todos los plateros y plateras asociados del país. Cada socio con su cuota al día dispone de su <strong>1ª obra oficial bonificada</strong>, con enlace directo a su taller y <strong>0% de comisión</strong>.
             </p>
             <div class="catalog-launch-actions">
-              <a href="socios.html" class="btn-strip-solid">
+              <a href="socios.html" class="btn-strip-solid" data-pulse-event="catalogo:vacio_ir_socios">
                 Ir a Espacio Socios
               </a>
-              <a href="qr.html" class="btn-strip-outline">
+              <a href="qr.html" class="btn-strip-outline" data-pulse-event="catalogo:vacio_ver_qr">
                 Ver Código QR de Difusión
               </a>
             </div>
@@ -2902,7 +3075,7 @@
             Para conocer las pautas de participación en Obras y Autores, visitá la sección Socios.
           </p>
           <div class="catalog-launch-actions">
-            <a href="socios.html" class="btn-strip-outline">Espacio Socios</a>
+            <a href="socios.html" class="btn-strip-outline" data-pulse-event="catalogo:sin_obras_ir_socios">Espacio Socios</a>
             <button type="button" class="btn-strip-solid" onclick="filtrarCategoria('todas')">Ver todas las obras</button>
           </div>
         `;
@@ -2938,7 +3111,55 @@
     }
 
     let activeModalHistory = null;
+    let suppressNextPopState = false;
     let currentObraAutorSlug = '';
+
+    function abrirLightboxObra() {
+      const mainImg = document.getElementById('obraModalMainImg');
+      const lb = document.getElementById('obraLightbox');
+      const lbImg = document.getElementById('obraLightboxImg');
+      const lbCap = document.getElementById('obraLightboxCaption');
+      const titleEl = document.getElementById('obraModalTitle');
+      const authorEl = document.getElementById('obraModalAuthor');
+      if (!mainImg || !lb || !lbImg || !mainImg.src) return;
+
+      lbImg.src = mainImg.currentSrc || mainImg.src;
+      lbImg.alt = mainImg.alt || 'Fotografía ampliada de obra';
+      if (lbCap) {
+        const t = titleEl ? titleEl.textContent.trim() : '';
+        const a = authorEl ? authorEl.textContent.trim() : '';
+        lbCap.textContent = t && a ? (t + ' — ' + a) : (t || a);
+      }
+
+      window.pulseTrack?.('obra:zoom');
+      if (typeof window.apaTrack === 'function') {
+        window.apaTrack('obra_zoom', {
+          obra: titleEl ? titleEl.textContent.trim() : '',
+          autor: currentObraAutorSlug || ''
+        });
+      }
+
+      lb.style.display = 'flex';
+      if (activeModalHistory !== 'lightbox') {
+        activeModalHistory = 'lightbox';
+        try { history.pushState({ apaModal: 'lightbox' }, ''); } catch (e) { }
+      }
+    }
+
+    function cerrarLightboxObra(fromPopState) {
+      const lb = document.getElementById('obraLightbox');
+      if (!lb || lb.style.display !== 'flex') return false;
+      lb.style.display = 'none';
+      if (activeModalHistory === 'lightbox') {
+        const modal = document.getElementById('obraModal');
+        activeModalHistory = (modal && modal.style.display === 'flex') ? 'obra' : null;
+        if (!fromPopState) {
+          suppressNextPopState = true;
+          try { history.back(); } catch (e) { suppressNextPopState = false; }
+        }
+      }
+      return true;
+    }
 
     function cambiarImagenModalObra(src, thumbBtn) {
       const mainImg = document.getElementById('obraModalMainImg');
@@ -3137,6 +3358,7 @@
     }
 
     function cerrarDetalleObra(fromPopState) {
+      cerrarLightboxObra(true);
       const modal = document.getElementById('obraModal');
       if (!modal || modal.style.display !== 'flex') return;
       modal.style.display = 'none';
@@ -3210,7 +3432,13 @@
     }
 
     window.addEventListener('popstate', function () {
-      if (activeModalHistory === 'video') {
+      if (suppressNextPopState) {
+        suppressNextPopState = false;
+        return;
+      }
+      if (activeModalHistory === 'lightbox') {
+        cerrarLightboxObra(true);
+      } else if (activeModalHistory === 'video') {
         cerrarVideoLibro(true);
       } else if (activeModalHistory === 'obra') {
         cerrarDetalleObra(true);
@@ -3367,14 +3595,24 @@
       grid.innerHTML = items.map(item => {
         const safeImg = validarUrlSegura(item.imagen, false);
         const safeLink = validarUrlSegura(item.enlace, false);
+        const pulseEv = ('novedad:link:' + slugPulse(item.titulo, 60)).slice(0, 80);
+        const safePulse = sanitizarHTML(pulseEv);
+        const mediaHtml = safeImg
+          ? (safeLink
+            ? `<a href="${sanitizarHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="novedad-media novedad-media-link" data-pulse-event="${safePulse}" aria-label="${sanitizarHTML('Abrir novedad: ' + item.titulo)}"><img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(item.titulo)}" loading="lazy"></a>`
+            : `<div class="novedad-media"><img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(item.titulo)}" loading="lazy"></div>`)
+          : '';
+        const titleHtml = safeLink
+          ? `<h4 class="novedad-title"><a href="${sanitizarHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="novedad-title-link" data-pulse-event="${safePulse}">${sanitizarHTML(item.titulo)}</a></h4>`
+          : `<h4 class="novedad-title">${sanitizarHTML(item.titulo)}</h4>`;
         return `
           <article class="novedad-card">
-            ${safeImg ? `<div class="novedad-media"><img src="${sanitizarHTML(safeImg)}" alt="${sanitizarHTML(item.titulo)}" loading="lazy"></div>` : ''}
+            ${mediaHtml}
             <div class="novedad-body">
               <div class="novedad-meta">${sanitizarHTML(item.fecha || 'Novedad A.P.A')}</div>
-              <h4 class="novedad-title">${sanitizarHTML(item.titulo)}</h4>
+              ${titleHtml}
               <p class="novedad-desc">${sanitizarHTML(item.descripcion)}</p>
-              ${safeLink ? `<a href="${sanitizarHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="novedad-link" data-pulse-event="novedad:link">${sanitizarHTML(item.textoEnlace || 'Ver publicación ↗')}</a>` : ''}
+              ${safeLink ? `<a href="${sanitizarHTML(safeLink)}" target="_blank" rel="noopener noreferrer" class="novedad-link" data-pulse-event="${safePulse}">${sanitizarHTML(item.textoEnlace || 'Ver publicación ↗')}</a>` : ''}
             </div>
           </article>
         `;
@@ -3576,7 +3814,7 @@
                     </div>
                   </div>
                   <div class="book-details-actions">
-                    <a href="${sanitizarHTML(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary" data-pulse-event="${sanitizarHTML(('libro:' + slugLibroPulse(b.titulo) + ':wa').slice(0, 80))}">
+                    <a href="${sanitizarHTML(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn-book-white-primary" data-pulse-event="${sanitizarHTML(('libro:' + slugLibroPulse(b.titulo) + ':wa_detalle').slice(0, 80))}">
                       Adquirir ejemplar
                     </a>
                   </div>
@@ -3596,10 +3834,27 @@
       cargarCatalogoEnVivo();
       renderizarNovedades(APA_NOVEDADES_INICIAL);
       cargarNovedadesEnVivo();
+
+      const obraMainImg = document.getElementById('obraModalMainImg');
+      const obraZoomBtn = document.getElementById('obraModalZoomBtn');
+      const obraLightbox = document.getElementById('obraLightbox');
+      const obraLightboxStage = document.getElementById('obraLightboxStage');
+      const obraLightboxClose = document.getElementById('obraLightboxClose');
+      if (obraMainImg) obraMainImg.addEventListener('click', abrirLightboxObra);
+      if (obraZoomBtn) obraZoomBtn.addEventListener('click', abrirLightboxObra);
+      if (obraLightboxClose) obraLightboxClose.addEventListener('click', function () { cerrarLightboxObra(false); });
+      if (obraLightbox) {
+        obraLightbox.addEventListener('click', function (e) {
+          if (e.target === obraLightbox || e.target === obraLightboxStage) {
+            cerrarLightboxObra(false);
+          }
+        });
+      }
     });
 
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') {
+        if (cerrarLightboxObra(false)) return;
         cerrarDetalleObra();
         cerrarVideoLibro();
         closeMobileMenu();

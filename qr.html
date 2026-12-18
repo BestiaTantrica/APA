@@ -308,6 +308,19 @@
       color: var(--color-muted);
     }
 
+    .poster-credit-link {
+      color: var(--color-muted);
+      text-decoration: underline;
+      text-decoration-color: rgba(92, 104, 120, 0.35);
+      text-underline-offset: 3px;
+      transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    }
+
+    .poster-credit-link:hover {
+      color: var(--color-cincel);
+      text-decoration-color: var(--color-cincel);
+    }
+
     @media print {
       body {
         background: #ffffff;
@@ -329,19 +342,18 @@
       }
     }
   </style>
-  <script src="assets/js/apa-analytics.js?v=2" defer></script>
-  <script defer src="https://ecomarvex.com/pulse/tracker.js" data-site="platerosargentinos"></script>
+  <script src="assets/js/apa-analytics.js?v=3" defer></script>
 </head>
 
 <body>
   <div class="topbar">
-    <a href="/" class="topbar-brand">
+    <a href="/" class="topbar-brand" data-pulse-event="qr:brand_portal">
       <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A">
       <span>Asociación Civil de Plateros y Plateras Argentinos</span>
     </a>
     <div class="topbar-actions">
       <button type="button" class="btn-top" onclick="window.pulseTrack?.('qr:imprimir'); window.print()">Imprimir / Guardar PDF</button>
-      <a href="/" class="btn-top">&larr; Volver al Portal</a>
+      <a href="/" class="btn-top" data-pulse-event="qr:volver_portal">&larr; Volver al Portal</a>
     </div>
   </div>
 
@@ -401,7 +413,9 @@
 
       <div class="poster-foot">
         Asociación Civil de Plateros y Plateras Argentinos &bull; Personería Jurídica D.P.P.J. Matrícula 47515 &bull;
-        Patrimonio Cultural Vivo
+        Patrimonio Cultural Vivo &bull;
+        <a href="https://bestiatantrica.github.io/?utm_source=platerosargentinos&utm_medium=footer&utm_campaign=credito_web"
+          target="_blank" rel="noopener" data-pulse-event="credito:bestiat" class="poster-credit-link">Desarrollo web: Tomás Reis</a>
       </div>
     </div>
   </main>

@@ -27,12 +27,39 @@ window.APA_ANALYTICS_CONFIG = {
   var gaId = String(cfg.ga4MeasurementId || '').trim();
   var clarityId = String(cfg.clarityProjectId || '').trim();
 
-  var isGa4Active = /^(G|GTM|GT)-[A-Z0-9]+$/i.test(gaId) && !/^(G|GTM|GT)-X+$/i.test(gaId);
-  var isClarityActive = Boolean(clarityId) && !/^X+$/i.test(clarityId);
+  var hostname = String(window.location.hostname || '').toLowerCase();
+  var isProductionHost = hostname === 'platerosargentinos.org.ar' || hostname === 'www.platerosargentinos.org.ar';
+  var forceTrack = false;
+  try {
+    var trackParam = new URLSearchParams(window.location.search).get('track');
+    if (trackParam === '1') {
+      window.sessionStorage.setItem('apa_force_track', '1');
+      forceTrack = true;
+    } else if (trackParam === '0') {
+      window.sessionStorage.removeItem('apa_force_track');
+      forceTrack = false;
+    } else {
+      forceTrack = window.sessionStorage.getItem('apa_force_track') === '1';
+    }
+  } catch (e) {
+    forceTrack = /[?&]track=1(?:&|$)/.test(window.location.search);
+  }
+  var shouldTrackExternal = isProductionHost || forceTrack;
+
+  var isGa4Active = shouldTrackExternal && /^(G|GTM|GT)-[A-Z0-9]+$/i.test(gaId) && !/^(G|GTM|GT)-X+$/i.test(gaId);
+  var isClarityActive = shouldTrackExternal && Boolean(clarityId) && !/^X+$/i.test(clarityId);
+  var isPulseActive = shouldTrackExternal;
 
   // --------------------------------------------------------------------------
-  // 1. INICIALIZACIÓN DE PROVEEDORES EXTERNOS (GA4 + MICROSOFT CLARITY)
+  // 1. INICIALIZACIÓN DE PROVEEDORES EXTERNOS (GA4 + MICROSOFT CLARITY + PULSE)
   // --------------------------------------------------------------------------
+  if (isPulseActive && !document.querySelector('script[data-site="platerosargentinos"]')) {
+    var pulseScript = document.createElement('script');
+    pulseScript.defer = true;
+    pulseScript.src = 'https://ecomarvex.com/pulse/tracker.js';
+    pulseScript.setAttribute('data-site', 'platerosargentinos');
+    document.head.appendChild(pulseScript);
+  }
   if (isGa4Active) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () {
@@ -605,10 +632,13 @@ window.APA_ANALYTICS_CONFIG = {
     if (statusEl) {
       statusEl.innerHTML = [
         '<span class="apa-badge ' + (isGa4Active ? 'apa-badge-ok' : 'apa-badge-local') + '">',
-        '  GA4: ' + (isGa4Active ? 'Conectado (' + escHtml(gaId) + ')' : 'Modo Prueba Local'),
+        '  GA4: ' + (isGa4Active ? 'Conectado (' + escHtml(gaId) + ')' : (shouldTrackExternal ? 'Modo Prueba Local' : 'Aislado (Staging/Local)')),
         '</span>',
         '<span class="apa-badge ' + (isClarityActive ? 'apa-badge-ok' : 'apa-badge-local') + '">',
-        '  Clarity: ' + (isClarityActive ? 'Conectado' : 'Modo Prueba Local'),
+        '  Clarity: ' + (isClarityActive ? 'Conectado' : (shouldTrackExternal ? 'Modo Prueba Local' : 'Aislado (Staging/Local)')),
+        '</span>',
+        '<span class="apa-badge ' + (isPulseActive ? 'apa-badge-ok' : 'apa-badge-local') + '">',
+        '  Pulse: ' + (isPulseActive ? 'Conectado' : 'Aislado (Staging/Local)'),
         '</span>'
       ].join('');
     }

@@ -114,32 +114,34 @@
       width: 100%;
       max-width: 1340px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 clamp(14px, 2vw, 28px);
       height: 78px;
       display: grid;
-      grid-template-columns: 1fr auto 1fr;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
       align-items: center;
-      gap: 16px;
+      gap: clamp(10px, 1.4vw, 20px);
     }
 
     .nav-group-left {
       display: flex;
-      gap: 18px;
+      gap: clamp(10px, 1.4vw, 22px);
       align-items: center;
       justify-content: flex-start;
+      min-width: 0;
     }
 
     .nav-group-right {
       display: flex;
-      gap: 18px;
+      gap: clamp(10px, 1.4vw, 22px);
       align-items: center;
       justify-content: flex-end;
+      min-width: 0;
     }
 
     .nav-link {
-      font-size: 11px;
+      font-size: clamp(9.5px, 0.82vw, 11.5px);
       font-weight: 400;
-      letter-spacing: 1.8px;
+      letter-spacing: clamp(1px, 0.14vw, 2px);
       text-transform: uppercase;
       color: #e6e3e1;
       padding: 6px 0;
@@ -179,9 +181,9 @@
     }
 
     .brand-titles h1 {
-      font-size: 12.5px;
+      font-size: clamp(10.5px, 0.92vw, 12.5px);
       font-weight: 700;
-      letter-spacing: 2px;
+      letter-spacing: clamp(1.1px, 0.14vw, 2px);
       color: #ffffff;
       text-transform: uppercase;
       line-height: 1.25;
@@ -189,9 +191,9 @@
 
     .brand-titles span {
       display: block;
-      font-size: 9.8px;
+      font-size: clamp(8.5px, 0.72vw, 9.8px);
       font-weight: 400;
-      letter-spacing: 2.2px;
+      letter-spacing: clamp(1.2px, 0.15vw, 2.2px);
       color: #d3cfd2;
       text-transform: uppercase;
       margin-top: 2px;
@@ -242,7 +244,7 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    @media (max-width: 1260px) {
+    @media (max-width: 1100px) {
       .header-atelier {
         height: auto;
         min-height: 62px;
@@ -290,7 +292,38 @@
         scroll-margin-top: 78px;
       }
 
-      .mobile-quick-nav {
+      .mobile-quick-nav.open {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        background: rgba(46, 41, 40, 0.98);
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 6px 8px;
+        gap: 2px 4px;
+      }
+
+      .mobile-quick-nav a {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        font-size: 10px;
+        font-weight: 400;
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+        color: #eceae8;
+        padding: 8px 9px;
+        white-space: nowrap;
+        border-bottom: 2px solid transparent;
+      }
+
+      .mobile-quick-nav a.active {
+        color: #ffffff;
+        border-bottom-color: #ffffff;
+      }
+
+      .mobile-drawer {
         display: none !important;
       }
     }
@@ -1065,12 +1098,13 @@
 
   <script>
     function toggleMobileMenu() {
-      const drawer = document.getElementById('mobileDrawer');
+      const quickNav = document.querySelector('.mobile-quick-nav');
       const icon = document.getElementById('mobileMenuIcon');
       const btn = document.querySelector('.mobile-menu-toggle');
-      drawer.classList.toggle('open');
-      const isOpen = drawer.classList.contains('open');
-      icon.innerHTML = isOpen ? '&times;' : '&#9776;';
+      if (!quickNav) return;
+      quickNav.classList.toggle('open');
+      const isOpen = quickNav.classList.contains('open');
+      if (icon) icon.innerHTML = isOpen ? '&times;' : '&#9776;';
       if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       if (isOpen) {
         window.pulseTrack?.('nav:menu_movil');

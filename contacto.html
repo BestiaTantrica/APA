@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.google-analytics.com https://*.clarity.ms; connect-src 'self' https://docs.google.com https://*.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <script>if (location.hostname === 'apa-artesanos.surge.sh') { location.replace('https://platerosargentinos.org.ar' + location.pathname + location.search + location.hash); } else if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1' && !/^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname)) { location.replace('https:' + location.href.substring(5)); }</script>
+  <title>Consulta de Obra — Asociación Civil de Plateros y Plateras Argentinos (A.P.A)</title>
+  <meta name="description" content="Canal oficial de consulta de obras de los libros digitales de la Asociación Civil de Plateros y Plateras Argentinos (A.P.A).">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_16.png?v=6">
+  <link rel="icon" type="image/png" href="assets/favicon_apa.png?v=6">
+  <link rel="apple-touch-icon" href="assets/favicon_apa.png?v=6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-cincel: #181e26;
+      --color-charcoal: #2c3542;
+      --color-muted: #5c6878;
+      --silver-border: #e3e8ef;
+      --apa-charcoal: #362f2d;
+      --apa-burgundy: #6e3031;
+      --wa-green: #166534;
+      --wa-green-hover: #14532d;
+      --font-book: 'Whitney', 'Lato', 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-book);
+      background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, #f1f5f9 65%, #e4ebf3 100%);
+      color: var(--color-charcoal);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      background: rgba(54, 47, 45, 0.97);
+      color: #ffffff;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .topbar-brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+
+    .btn-top {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      padding: 8px 14px;
+      border-radius: 2px;
+    }
+
+    .btn-top:hover { background: rgba(255, 255, 255, 0.22); }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 16px;
+    }
+
+    .bridge-card {
+      width: 100%;
+      max-width: 460px;
+      background: #ffffff;
+      border: 1px solid var(--silver-border);
+      border-radius: 4px;
+      padding: 32px 24px;
+      box-shadow: 0 12px 32px rgba(24, 30, 38, 0.08);
+      text-align: center;
+    }
+
+    .bridge-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--apa-burgundy);
+      margin-bottom: 10px;
+    }
+
+    .bridge-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--color-cincel);
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .bridge-meta {
+      font-size: 14px;
+      color: var(--color-muted);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    .bridge-note {
+      background: #f8fafc;
+      border: 1px solid var(--silver-border);
+      border-radius: 3px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--color-charcoal);
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      background: var(--wa-green);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 15px 18px;
+      border-radius: 3px;
+      transition: background 0.15s ease;
+    }
+
+    .btn-wa:hover { background: var(--wa-green-hover); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin-top: 10px;
+      background: transparent;
+      border: 1px solid var(--silver-border);
+      color: var(--color-charcoal);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 3px;
+    }
+
+    .btn-secondary:hover { background: #f8fafc; }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      color: var(--color-muted);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <a href="/" class="topbar-brand" data-pulse-event="puente:brand_portal">
+      <img src="assets/logo_apa_forjado.png?v=4" alt="Monograma A.P.A">
+      <span>A.P.A &bull; Plateros Argentinos</span>
+    </a>
+    <a href="/" class="btn-top" data-pulse-event="puente:volver_portal">Ir al Portal</a>
+  </header>
+
+  <main>
+    <section class="bridge-card" aria-live="polite">
+      <div class="bridge-kicker" id="bridgeKicker">Edición Digital Oficial</div>
+      <h1 class="bridge-title" id="bridgeTitle">Buscando contacto del taller...</h1>
+      <p class="bridge-meta" id="bridgeMeta">Verificando disponibilidad en la nómina oficial de A.P.A.</p>
+      <div class="bridge-note" id="bridgeNote" hidden></div>
+      <a id="bridgeBtn" class="btn-wa" href="https://wa.me/5491144485720" target="_blank" rel="noopener" data-pulse-event="puente:whatsapp_apa">
+        Consultar por WhatsApp
+      </a>
+      <a href="/#catalogo" class="btn-secondary" data-pulse-event="puente:ver_catalogo">
+        Ver catálogo completo de obras
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    Asociación Civil de Plateros y Plateras Argentinos (A.P.A) &bull; platerosargentinos.org.ar
+  </footer>
+
+  <script>
+    (function () {
+      const APA_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTrP9yhwTQ3ogaLCQ96X92uPyS_cckuUG3roD0RMCK8Ao5fjswfjfbrcmCrMexSQKBqJOIaHxRTkhnj/pub?gid=748503928&single=true&output=csv';
+      const APA_WA_NUMBER = '5491144485720';
+
+      const params = new URLSearchParams(window.location.search);
+      const autorParam = (params.get('autor') || '').trim();
+      const libroParam = (params.get('libro') || '').trim().toLowerCase();
+      const obraParam = (params.get('obra') || '').trim();
+
+      const libroNombre = libroParam === 'manos'
+        ? 'Manos Plateras'
+        : (libroParam === 'origen' ? 'Desde el Origen' : 'Libro Oficial A.P.A');
+
+      const kickerEl = document.getElementById('bridgeKicker');
+      const titleEl = document.getElementById('bridgeTitle');
+      const metaEl = document.getElementById('bridgeMeta');
+      const noteEl = document.getElementById('bridgeNote');
+      const btnEl = document.getElementById('bridgeBtn');
+
+      kickerEl.textContent = 'Edición Digital · ' + libroNombre;
+
+      function slugify(str) {
+        return String(str || '')
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '');
+      }
+
+      function parseCSV(text) {
+        const lines = [];
+        let row = [''];
+        let inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const c = text[i];
+          const next = text[i + 1];
+          if (c === '"') {
+            if (inQuotes && next === '"') { row[row.length - 1] += '"'; i++; }
+            else { inQuotes = !inQuotes; }
+          } else if (c === ',' && !inQuotes) {
+            row.push('');
+          } else if ((c === '\r' || c === '\n') && !inQuotes) {
+            if (c === '\r' && next === '\n') { i++; }
+            if (row.length > 1 || row[0] !== '') lines.push(row);
+            row = [''];
+          } else {
+            row[row.length - 1] += c;
+          }
+        }
+        if (row.length > 1 || row[0] !== '') lines.push(row);
+        return lines;
+      }
+
+      function buildWaUrl(rawPhone, message) {
+        const digits = String(rawPhone || '').replace(/\D/g, '');
+        if (digits.length < 8 || digits.length > 15) return null;
+        return 'https://wa.me/' + digits + '?text=' + encodeURIComponent(message);
+      }
+
+      function setFallbackAPA(displayAutor) {
+        const autorTxt = displayAutor || 'un taller de la edición';
+        const obraTxt = obraParam ? ' ("' + obraParam + '")' : '';
+        const msg = 'Hola A.P.A, vi una obra de ' + autorTxt + obraTxt + ' en el libro ' + libroNombre + ' y quisiera consultar por ella.';
+        titleEl.textContent = 'Consulta gestionada por A.P.A';
+        metaEl.textContent = 'Para consultar por esta obra, comunicate directamente con Secretaría de la Asociación.';
+        noteEl.hidden = false;
+        noteEl.textContent = 'A.P.A canaliza tu consulta con el taller correspondiente.';
+        btnEl.href = 'https://wa.me/' + APA_WA_NUMBER + '?text=' + encodeURIComponent(msg);
+        btnEl.textContent = 'Consultar con Secretaría A.P.A';
+        btnEl.setAttribute('data-pulse-event', 'puente:whatsapp_apa');
+      }
+
+      async function resolverContacto() {
+        const targetSlug = slugify(autorParam);
+        if (!targetSlug) {
+          setFallbackAPA('');
+          return;
+        }
+
+        try {
+          const res = await fetch(APA_CSV_URL);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const rows = parseCSV(await res.text());
+
+          for (let i = 1; i < rows.length; i++) {
+            const r = rows[i];
+            if (!r || r.length < 13) continue;
+            const nombre = (r[1] || '').trim();
+            const cuota = (r[12] || '').trim().toLowerCase();
+            const nombreSinApodo = nombre.replace(/\([^)]*\)/g, '').trim();
+            const matchAutor = slugify(nombre) === targetSlug || slugify(nombreSinApodo) === targetSlug;
+            if ((cuota !== 'si' && cuota !== 'sí') || !matchAutor) continue;
+
+            const localidad = (r[2] || 'República Argentina').trim();
+            const telefono = (r[3] || '').trim();
+            const obraTxt = obraParam ? ' ("' + obraParam + '")' : '';
+            const msg = 'Hola ' + nombre + ', vi tu obra' + obraTxt + ' en el libro oficial ' + libroNombre + ' de A.P.A y quisiera consultar por ella.';
+            const waUrl = buildWaUrl(telefono, msg);
+
+            if (waUrl) {
+              titleEl.textContent = nombre;
+              metaEl.textContent = localidad + ' · Socio/a activo/a de A.P.A';
+              noteEl.hidden = true;
+              btnEl.href = waUrl;
+              btnEl.textContent = 'Consultar por WhatsApp';
+              btnEl.setAttribute('data-pulse-event', 'puente:whatsapp_socio');
+              return;
+            }
+          }
+
+          setFallbackAPA(autorParam.replace(/-/g, ' '));
+        } catch (e) {
+          setFallbackAPA(autorParam.replace(/-/g, ' '));
+        }
+      }
+
+      resolverContacto();
+    })();
+  </script>
+  <script src="assets/js/apa-analytics.js" defer></script>
+</body>
+
+</html>
+

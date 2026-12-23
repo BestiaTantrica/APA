@@ -27,7 +27,7 @@ jobs:
           rm -rf _site
           mkdir -p _site
 
-          for f in index.html institucional.html socios.html qr.html CNAME robots.txt sitemap.xml; do
+          for f in index.html institucional.html socios.html qr.html contacto.html CNAME robots.txt sitemap.xml; do
             if [ -f "$f" ]; then
               cp "$f" _site/
             fi

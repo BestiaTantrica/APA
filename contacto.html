@@ -199,7 +199,7 @@
       <h1 class="bridge-title" id="bridgeTitle">Buscando contacto del taller...</h1>
       <p class="bridge-meta" id="bridgeMeta">Verificando disponibilidad en la nómina oficial de A.P.A.</p>
       <div class="bridge-note" id="bridgeNote" hidden></div>
-      <a id="bridgeBtn" class="btn-wa" href="https://wa.me/5491144485720" target="_blank" rel="noopener" data-pulse-event="puente:whatsapp_apa">
+      <a id="bridgeBtn" class="btn-wa" href="https://wa.me/5491144485720?text=Hola%20A.P.A%2C%20quisiera%20consultar%20por%20una%20obra%20de%20la%20edici%C3%B3n%20digital." target="_blank" rel="noopener" data-pulse-event="puente:whatsapp_apa" hidden>
         Consultar por WhatsApp
       </a>
       <a href="/#catalogo" class="btn-secondary" data-pulse-event="puente:ver_catalogo">
@@ -267,8 +267,41 @@
         return lines;
       }
 
+      function normalizarTelefonoWhatsAppAR(rawPhone) {
+        const stripTrunk15 = (rest) => {
+          if (rest.length !== 12) return rest;
+          if (rest.startsWith('1115')) return '11' + rest.slice(4);
+          if (/^[23]\d{2}15/.test(rest)) return rest.slice(0, 3) + rest.slice(5);
+          if (/^[23]\d{3}15/.test(rest)) return rest.slice(0, 4) + rest.slice(6);
+          return rest;
+        };
+
+        const digits = String(rawPhone || '').replace(/\D+/g, '').replace(/^00+/, '');
+        if (!digits) return '';
+
+        if (digits.startsWith('549')) {
+          return '549' + stripTrunk15(digits.slice(3).replace(/^0+/, ''));
+        }
+        if (digits.startsWith('54')) {
+          const rest = stripTrunk15(digits.slice(2).replace(/^0+/, ''));
+          return (rest.length >= 10 && rest.length <= 11 ? '549' : '54') + rest;
+        }
+        if (digits.startsWith('9') && digits.length === 11) {
+          return '54' + digits;
+        }
+        if (digits.startsWith('0')) {
+          const rest = stripTrunk15(digits.slice(1));
+          if (rest.length === 10) return '549' + rest;
+        }
+        const normalizedLocal = stripTrunk15(digits);
+        if (normalizedLocal.length === 10) {
+          return normalizedLocal.startsWith('15') ? '54911' + normalizedLocal.slice(2) : '549' + normalizedLocal;
+        }
+        return digits;
+      }
+
       function buildWaUrl(rawPhone, message) {
-        const digits = String(rawPhone || '').replace(/\D/g, '');
+        const digits = normalizarTelefonoWhatsAppAR(rawPhone);
         if (digits.length < 8 || digits.length > 15) return null;
         return 'https://wa.me/' + digits + '?text=' + encodeURIComponent(message);
       }
@@ -284,6 +317,7 @@
         btnEl.href = 'https://wa.me/' + APA_WA_NUMBER + '?text=' + encodeURIComponent(msg);
         btnEl.textContent = 'Consultar con Secretaría A.P.A';
         btnEl.setAttribute('data-pulse-event', 'puente:whatsapp_apa');
+        btnEl.hidden = false;
       }
 
       async function resolverContacto() {
@@ -320,6 +354,7 @@
               btnEl.href = waUrl;
               btnEl.textContent = 'Consultar por WhatsApp';
               btnEl.setAttribute('data-pulse-event', 'puente:whatsapp_socio');
+              btnEl.hidden = false;
               return;
             }
           }

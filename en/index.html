@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://ecomarvex.com https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://www.google-analytics.com https://*.clarity.ms; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://ecomarvex.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <script>if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') { location.replace('https:' + location.href.substring(5)); }</script>
+
+  <title>Argentine Silversmithing Books — Official Digital Editions | A.P.A.</title>
+  <meta name="description"
+    content="Official digital editions published by the Association of Argentine Silversmiths (A.P.A.): Desde el Origen and Manos Plateras. High-resolution 300 DPI interactive reference volumes documenting traditional Creole and contemporary silversmithing from Argentina.">
+  <link rel="canonical" href="https://platerosargentinos.org.ar/en/">
+  <link rel="alternate" hreflang="en" href="https://platerosargentinos.org.ar/en/">
+  <link rel="alternate" hreflang="es" href="https://platerosargentinos.org.ar/">
+  <link rel="alternate" hreflang="x-default" href="https://platerosargentinos.org.ar/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)">
+  <meta property="og:title" content="Argentine Silversmithing Books — Official Digital Editions | A.P.A.">
+  <meta property="og:description"
+    content="Explore official 300 DPI digital books on traditional Creole and contemporary Argentine silversmithing by A.P.A. Instant licensed PDF delivery worldwide.">
+  <meta property="og:url" content="https://platerosargentinos.org.ar/en/">
+  <meta property="og:image" content="https://platerosargentinos.org.ar/assets/og_apa_preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Argentine Silversmithing Books — Official Digital Editions | A.P.A.">
+  <meta name="twitter:description"
+    content="Official digital publications from the Association of Argentine Silversmiths (A.P.A.).">
+  <meta name="twitter:image" content="https://platerosargentinos.org.ar/assets/og_apa_preview.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon_32.png?v=6">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon_16.png?v=6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)",
+        "url": "https://platerosargentinos.org.ar/",
+        "email": "apa@platerosargentinos.org.ar",
+        "logo": "https://platerosargentinos.org.ar/assets/logo_apa_forjado.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Las Flores",
+          "addressRegion": "Buenos Aires",
+          "addressCountry": "AR"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "Desde el Origen — Contemporary Argentine Silversmithing",
+        "alternateName": "Desde el Origen — Platería Argentina Contemporánea",
+        "isbn": "978-631-90804-1-4",
+        "inLanguage": "es",
+        "numberOfPages": 122,
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://platerosargentinos.org.ar/assets/libro_desde_el_origen_spread.jpg",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "25.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://editorial.platerosargentinos.org.ar/?lang=en"
+        }
+      },
+      {
+        "@type": "Book",
+        "name": "Manos Plateras — Living Heritage",
+        "alternateName": "Manos Plateras — Patrimonio Vivo",
+        "isbn": "978-631-90804-0-7",
+        "inLanguage": "es",
+        "numberOfPages": 96,
+        "bookFormat": "https://schema.org/EBook",
+        "image": "https://platerosargentinos.org.ar/assets/libro_manos_plateras_spread.jpg",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-topbar: #363231;
+      --apa-burgundy: #6e3031;
+      --dorso-blue: #1b3556;
+      --dorso-blue-hover: #254875;
+      --ink: #181e26;
+      --charcoal: #2c3542;
+      --muted: #5c6878;
+      --surface: #ffffff;
+      --canvas: #f6f8fb;
+      --border: #e3e8ef;
+      --border-strong: #cbd5e1;
+      --font-book: 'Lora', Georgia, serif;
+      --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--canvas);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { font-family: var(--font-book); font-weight: 600; color: var(--ink); }
+    a { color: var(--dorso-blue); }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+
+    /* TOPBAR */
+    .topbar {
+      background: var(--bg-topbar);
+      color: #ffffff;
+      border-bottom: 3px solid var(--apa-burgundy);
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .brand img { width: 40px; height: 40px; object-fit: contain; flex-shrink: 0; }
+    .brand-title { font-size: 11.5px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; line-height: 1.25; }
+    .brand-sub { font-size: 11px; color: #c8e1e5; letter-spacing: 0.6px; display: block; margin-top: 2px; }
+    .topbar-links { display: flex; align-items: center; gap: 10px; }
+    .pill-link {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid rgba(255,255,255,0.32);
+      padding: 6px 13px;
+      border-radius: 3px;
+      transition: background 0.15s ease;
+    }
+    .pill-link:hover { background: rgba(255,255,255,0.12); }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(180deg, #ffffff 0%, #f1f4f8 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 46px 0 38px;
+      text-align: center;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--apa-burgundy);
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.18;
+      margin-bottom: 14px;
+      max-width: 780px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 16px;
+      color: var(--charcoal);
+      max-width: 680px;
+      margin: 0 auto 20px;
+    }
+    .trust-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .trust-strip strong { color: var(--ink); }
+
+    /* BOOKS */
+    .section { padding: 42px 0; }
+    .book-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      box-shadow: 0 4px 20px rgba(24, 30, 38, 0.045);
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+    .book-visual {
+      width: 100%;
+      background: #eceff3;
+      border-bottom: 1px solid var(--border);
+      display: block;
+    }
+    .book-visual img {
+      width: 100%;
+      max-height: 410px;
+      object-fit: cover;
+      display: block;
+    }
+    .book-body {
+      padding: 28px 30px;
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 820px) {
+      .book-body { grid-template-columns: 1fr; padding: 22px; gap: 20px; }
+    }
+    .book-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--apa-burgundy);
+      margin-bottom: 6px;
+    }
+    .book-body h2 { font-size: 28px; line-height: 1.2; margin-bottom: 4px; }
+    .book-sub { font-size: 15px; color: var(--muted); font-style: italic; font-family: var(--font-book); margin-bottom: 14px; }
+    .book-copy { font-size: 15px; color: var(--charcoal); margin-bottom: 14px; }
+    .edition-badge {
+      display: inline-block;
+      background: #f8fafc;
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--apa-burgundy);
+      padding: 8px 12px;
+      font-size: 13px;
+      color: var(--charcoal);
+      border-radius: 3px;
+      margin-bottom: 14px;
+    }
+    .specs {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--charcoal);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .cta-box {
+      background: #f8fafc;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      padding: 20px;
+      text-align: center;
+    }
+    .cta-price-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .cta-price {
+      font-family: var(--font-book);
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--dorso-blue);
+      line-height: 1.15;
+    }
+    .cta-price-note { font-size: 12.2px; color: var(--muted); margin-bottom: 16px; }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      background: var(--dorso-blue);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 13px 16px;
+      border-radius: 3px;
+      transition: background 0.15s ease;
+    }
+    .btn-primary:hover { background: var(--dorso-blue-hover); }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      background: #ffffff;
+      color: var(--dorso-blue);
+      border: 1px solid var(--dorso-blue);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.8px;
+      padding: 11px 16px;
+      border-radius: 3px;
+      transition: background 0.15s ease;
+    }
+    .btn-secondary:hover { background: #eef3f9; }
+    .cta-fine { font-size: 11.8px; color: var(--muted); margin-top: 10px; line-height: 1.45; }
+
+    /* FAQ */
+    .faq-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 42px 0;
+    }
+    .faq-section h2 { font-size: 24px; text-align: center; margin-bottom: 24px; }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 720px) { .faq-grid { grid-template-columns: 1fr; } }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 18px 20px;
+      background: #fbfcfe;
+    }
+    .faq-item h3 { font-size: 16px; margin-bottom: 6px; color: var(--dorso-blue); }
+    .faq-item p { font-size: 14px; color: var(--charcoal); }
+
+    /* FOOTER */
+    footer {
+      background: var(--bg-topbar);
+      color: #d7dbe0;
+      padding: 32px 0;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    footer a { color: #ffffff; }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-col { max-width: 560px; }
+    .footer-col h4 { color: #ffffff; font-family: var(--font-sans); font-size: 13px; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 8px; }
+  </style>
+  <script src="../assets/js/apa-analytics.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../" class="brand">
+        <img src="../assets/logo_apa_forjado.png?v=4" alt="A.P.A. Monogram">
+        <div>
+          <span class="brand-title">Asociación Civil de Plateros y Plateras Argentinos</span>
+          <span class="brand-sub">A.P.A. &bull; Living Cultural Heritage</span>
+        </div>
+      </a>
+      <div class="topbar-links">
+        <a class="pill-link" href="../" hreflang="es">Versión en Español</a>
+        <a class="pill-link" href="mailto:apa@platerosargentinos.org.ar">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Official International Publications</div>
+      <h1>Argentine Silversmithing Books</h1>
+      <p>
+        Official digital reference editions published by the non-profit <strong>Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)</strong>, documenting traditional Creole, civil, and religious silverwork, bladesmithing, and contemporary studio silversmithing across Argentina.
+      </p>
+      <div class="trust-strip">
+        <span><strong>Non-profit association:</strong> D.P.P.J. Matrícula 47515</span>
+        <span><strong>ISBN-registered</strong> official volumes</span>
+        <span><strong>Direct worldwide</strong> PDF delivery</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <!-- BOOK 1: DESDE EL ORIGEN -->
+      <article class="book-card" id="desde-el-origen">
+        <div class="book-visual">
+          <img src="../assets/libro_desde_el_origen_spread.jpg" alt="Desde el Origen — Contemporary Argentine Silversmithing book spread">
+        </div>
+        <div class="book-body">
+          <div>
+            <div class="book-kicker">2nd Official Book &bull; National Exhibition</div>
+            <h2>Desde el Origen</h2>
+            <div class="book-sub">Contemporary Argentine Silversmithing</div>
+            <div class="edition-badge">
+              <strong>Official Spanish Edition</strong> &mdash; Richly illustrated 300 DPI interactive visual catalog &amp; reference for silversmiths, collectors, galleries, and researchers.
+            </div>
+            <p class="book-copy">
+              Bringing together <strong>102 artisans from across Argentina</strong> &mdash; 33 renowned master silversmiths and 69 contemporary makers &mdash; alongside historical essays, national curation, and museum-grade photography.
+            </p>
+            <ul class="specs">
+              <li><strong>ISBN:</strong> 978-631-90804-1-4</li>
+              <li><strong>Format:</strong> Interactive RGB 300 DPI PDF &bull; 122 pages</li>
+              <li><strong>Navigation:</strong> Interactive index, makers directory, works &amp; direct artisan contact</li>
+              <li><strong>License:</strong> Personalized nominal copy with AES-256 protection (instant delivery)</li>
+            </ul>
+          </div>
+          <div class="cta-box">
+            <div class="cta-price-label">Digital Edition &bull; Worldwide</div>
+            <div class="cta-price">USD 25</div>
+            <div class="cta-price-note">One-time payment &bull; Official A.P.A. license</div>
+            <a id="buyOrigenBtn" class="btn-primary"
+              href="https://editorial.platerosargentinos.org.ar/?lang=en"
+              data-pulse-event="en:origen:buy_click">
+              Buy Digital Edition &rarr;
+            </a>
+            <p class="cta-fine">
+              Pay securely with <strong>PayPal or Debit / Credit Card</strong> (no PayPal account required). Immediate personalized download link sent to your email.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- BOOK 2: MANOS PLATERAS -->
+      <article class="book-card" id="manos-plateras">
+        <div class="book-visual">
+          <img src="../assets/libro_manos_plateras_spread.jpg" alt="Manos Plateras — Living Heritage book spread">
+        </div>
+        <div class="book-body">
+          <div>
+            <div class="book-kicker">1st Official Book &bull; Foundational Edition</div>
+            <h2>Manos Plateras</h2>
+            <div class="book-sub">Living Heritage</div>
+            <div class="edition-badge">
+              <strong>Official Spanish Edition</strong> &mdash; Foundational visual monograph documenting Argentine silversmithing workshops nationwide.
+            </div>
+            <p class="book-copy">
+              A.P.A.&rsquo;s first official volume records the living craft of Creole, civil, and religious silverwork, bladesmithing, and studio silversmithing across Argentina, tracing the tradition from 18th-century guilds to contemporary regional makers.
+            </p>
+            <ul class="specs">
+              <li><strong>ISBN:</strong> 978-631-90804-0-7</li>
+              <li><strong>Interior:</strong> 96 pages (98 pages including covers) &bull; Heritage photography</li>
+              <li><strong>Prologue:</strong> Guiomar Urgell</li>
+              <li><strong>Print reference:</strong> 300 numbered copies (220 &times; 270 mm)</li>
+            </ul>
+          </div>
+          <div class="cta-box">
+            <div class="cta-price-label">Digital Edition</div>
+            <div class="cta-price" style="font-size:22px;padding:6px 0;">Coming Soon</div>
+            <div class="cta-price-note">Finalizing international release</div>
+            <a class="btn-secondary"
+              href="mailto:apa@platerosargentinos.org.ar?subject=Manos%20Plateras%20Digital%20Edition%20%E2%80%94%20Notify%20Me"
+              data-pulse-event="en:manos:waitlist_email">
+              Notify Me on Release
+            </a>
+            <p class="cta-fine">
+              Museums, libraries, and collectors may also inquire about print availability or upcoming digital bundles.
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <section class="faq-section">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Are the books written in English?</h3>
+          <p>Both publications are <strong>Official Spanish Editions</strong>. They are richly visual 300 DPI photography and reference volumes widely collected by international silversmiths, jewelers, historians, and libraries.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I receive my digital copy?</h3>
+          <p>Right after checkout is confirmed, our official licensing system stamps your name onto the PDF and provides an immediate download link (plus a backup email valid for 7 days / up to 5 downloads).</p>
+        </div>
+        <div class="faq-item">
+          <h3>How can I pay from outside Argentina?</h3>
+          <p>International orders are processed in USD via <strong>PayPal or major Debit / Credit Cards</strong> (no PayPal account needed). Purchasing from inside Argentina? Please visit our <a href="../" hreflang="es">Spanish portal</a> for ARS bank transfer.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who publishes these editions?</h3>
+          <p>All titles are official, ISBN-registered publications of the <strong>Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)</strong>, a registered non-profit cultural association based in Las Flores, Buenos Aires Province, Argentina.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Asociación Civil de Plateros y Plateras Argentinos (A.P.A.)</h4>
+        <p>
+          Non-profit civil association &bull; Legal Registration D.P.P.J. Matrícula 47515 (File 260555) &bull; CUIT 30-71782956-1. Headquarters in Las Flores, Buenos Aires Province, Argentina. Dedicated to protecting, dignifying, and promoting the craft of silversmithing nationwide.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Official Links</h4>
+        <p><a href="../" hreflang="es">Official Portal (Spanish)</a></p>
+        <p><a href="mailto:apa@platerosargentinos.org.ar">apa@platerosargentinos.org.ar</a></p>
+        <p><a href="https://www.linkedin.com/company/platerosargentinos" target="_blank" rel="noopener noreferrer">LinkedIn</a> &bull; <a href="https://www.pinterest.com/platerosargentinos" target="_blank" rel="noopener noreferrer">Pinterest</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Preserva UTMs desde Pinterest/LinkedIn/Google hacia el checkout internacional
+      var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
+      var saved = {};
+      try { saved = JSON.parse(sessionStorage.getItem('apa_utm') || '{}') || {}; } catch (e) {}
+      try {
+        var sp = new URLSearchParams(window.location.search);
+        var updated = false;
+        keys.forEach(function (k) {
+          var v = (sp.get(k) || '').trim();
+          if (v) { saved[k] = v.slice(0, 80); updated = true; }
+        });
+        if (updated) sessionStorage.setItem('apa_utm', JSON.stringify(saved));
+      } catch (e) {}
+
+      var btn = document.getElementById('buyOrigenBtn');
+      if (btn) {
+        try {
+          var dest = new URL(btn.href);
+          dest.searchParams.set('lang', 'en');
+          keys.forEach(function (k) {
+            if (saved[k]) dest.searchParams.set(k, saved[k]);
+          });
+          btn.href = dest.toString();
+        } catch (e) {}
+      }
+    })();
+  </script>
+</body>
+</html>

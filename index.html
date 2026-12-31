@@ -3522,7 +3522,17 @@
         const rows = parseCSV(text);
         if (!rows || rows.length <= 1) return;
 
+        const normAutorKey = (s) => (s || '')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase()
+          .replace(/\(\s*/g, '(')
+          .replace(/\s*\)/g, ')')
+          .replace(/\s+/g, ' ')
+          .trim();
+
         const autoresAlDia = new Set();
+        const autoresPrincipales = new Set();
         const piezasPrincipales = [];
         const piezasExtras = [];
 
@@ -3530,24 +3540,32 @@
           const r = rows[i];
           if (!r || r.length < 12) continue;
           const nombre = (r[1] || '').trim();
+          const autorKey = normAutorKey(nombre);
           const cuota = (r[12] || '').trim().toLowerCase();
+          const pagoExtra = (r[15] || '').trim().toLowerCase();
           const tipo = (r[11] || '').trim();
           const esPrimera = !tipo || tipo.toLowerCase().includes('1ª obra');
+          const cuotaOk = (cuota === 'si' || cuota === 'sí');
+          const extraOk = (pagoExtra === 'si' || pagoExtra === 'sí');
 
-          if (esPrimera && (cuota === 'si' || cuota === 'sí')) {
-            autoresAlDia.add(nombre.toLowerCase());
-            piezasPrincipales.push(r);
-          } else if (!esPrimera) {
-            const pagoExtra = ((r[15] !== undefined && r[15] !== '') ? r[15] : r[12] || '').trim().toLowerCase();
-            if (pagoExtra === 'si' || pagoExtra === 'sí') {
+          if (esPrimera && cuotaOk) {
+            autoresAlDia.add(autorKey);
+            if (!autoresPrincipales.has(autorKey)) {
+              autoresPrincipales.add(autorKey);
+              piezasPrincipales.push(r);
+            } else if (extraOk) {
+              // Si un mismo socio carga varias "1ª Obra Oficial" con M=si,
+              // solo sale la primera; las demás exigen Columna P=si.
               piezasExtras.push(r);
             }
+          } else if (extraOk) {
+            // 2ª/3ª obra: exige estrictamente Columna P=si (sin fallback a Columna M)
+            piezasExtras.push(r);
           }
         }
 
         const piezasExtrasValidas = piezasExtras.filter(r => {
-          const nombre = (r[1] || '').trim().toLowerCase();
-          return autoresAlDia.has(nombre);
+          return autoresAlDia.has(normAutorKey(r[1]));
         });
 
         if (piezasPrincipales.length === 0 && piezasExtrasValidas.length === 0) return;
